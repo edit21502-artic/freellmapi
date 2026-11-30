@@ -30,7 +30,7 @@ Outliers vs channel median: "Nobody Could Lie Except You" 69x, "Rewind Time" 26x
 
 ## Style question still open
 
-A 3D "Raph Explores" style test was made (three.js, white sphere heads, felt badges, DOF). User has
+A 3D "Raph Explores" style test was made (files in `.claude/youtube/raph/`) (three.js, white sphere heads, felt badges, DOF). User has
 not decided whether to switch. Until they say yes, use the 2D IFDAYX style from CLAUDE.md.
 
 ## Tech
