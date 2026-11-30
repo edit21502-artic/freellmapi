@@ -55,7 +55,7 @@ tier ~10 requests/day/model) - batch many lines per request, 2 speakers per requ
 ## Stage 5 - animation
 
 `shots.js` = one shot per script beat, 5-7 s each, wide shots with small characters mixed with
-close-ups, many locations, speech bubbles instead of subtitles, physics motion (gravity, squash and
+close-ups, many locations, bottom captions with the current word in yellow (like the blink video), physics motion (gravity, squash and
 stretch, anticipation). Reuse helpers in `kit.js` / `bg.js` / `bg2.js`; add new backgrounds to a new
 `bgN.js`. Style rules are in CLAUDE.md (the "$1 every blink" style, reference `.claude/youtube/style_reference.jpg`).
 Check stills BEFORE the full render: `node r3.js stills t1,t2,...` and look at every one. If
