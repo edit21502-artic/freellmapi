@@ -34,3 +34,5 @@ reporter Aoede, old lady Sulafat, shop owner Orus (map in `pipeline/tts_gem.py`)
 per request to stay inside the free daily limit. Kokoro only as fallback if Gemini fails.
 Thumbnails: competitor style (glossy illustrated, huge white/yellow text) generated as an image.
 Answer the user in short, plain Russian.
+
+Coding tasks: use the `ponytail` skill (full level) by default: smallest complete change, name what was skipped.
