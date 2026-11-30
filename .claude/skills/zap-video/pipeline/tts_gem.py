@@ -1,0 +1,97 @@
+"""Gemini multi-speaker TTS for the blink video.
+Groups script lines into a few big requests (free tier = 10 requests/day/model).
+Usage: python3 tts_gem.py plan   |   python3 tts_gem.py run <job_name|all>
+"""
+import os, re, sys, json, base64, wave, urllib.request, urllib.error
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+MODEL = os.environ.get("TTS_MODEL", "gemini-3.1-flash-tts-preview")
+VOICE = {"O": "Gacrux", "N": "Charon", "Z": "Puck", "M": "Kore", "B": "Algenib", "L": "Achird",
+         "R": "Aoede", "K": "Sulafat", "C": "Orus"}
+NAME = {"O": "OldZap", "N": "Narrator", "Z": "Zap", "M": "Mom", "B": "Brock", "L": "Leo",
+        "R": "Reporter", "K": "Rosa", "C": "Patel"}
+STYLE = {
+    "O": "a warm, wise 60-year-old man with a soft, slightly raspy voice",
+    "N": "a warm, cinematic storyteller for a kids animated What If video: punchy, curious, with dramatic pauses",
+    "Z": "an excited, funny 10-year-old boy",
+    "M": "a loving but tired and worried mom",
+    "B": "a big tough school bully, cocky",
+    "L": "a goofy, friendly 10-year-old best friend",
+    "R": "an energetic TV news reporter",
+    "K": "a kind, sad 80-year-old grandmother",
+    "C": "a friendly but tired corner-store owner",
+}
+
+
+def parse():
+    out, sec = [], None
+    for l in open(os.path.join(HERE, "script.md")):
+        m = re.match(r"^## (s\d\d)", l)
+        if m:
+            sec = m.group(1)
+            continue
+        m = re.match(r"^([NZOMLBCRK]): (.+)", l.strip())
+        if m:
+            out.append({"i": len(out), "sec": sec, "sp": m.group(1), "text": m.group(2).strip()})
+    return out
+
+
+def jobs(lines):
+    nz = [x for x in lines if x["sp"] in "NZ"]
+    # 4 chunks of narrator+zap, split on section boundaries
+    secs = sorted({x["sec"] for x in nz})
+    parts = [secs[0:4], secs[4:8], secs[8:11], secs[11:]]
+    J = {}
+    for k, ps in enumerate(parts):
+        J[f"nz{k}"] = (["N", "Z"], [x for x in nz if x["sec"] in ps])
+    J["ok"] = (["O", "K"], [x for x in lines if x["sp"] in "OK"])
+    J["mc"] = (["M", "C"], [x for x in lines if x["sp"] in "MC"])
+    J["lb"] = (["L", "B"], [x for x in lines if x["sp"] in "LB"])
+    J["r"] = (["R", "N"], [x for x in lines if x["sp"] in "R"])
+    return J
+
+
+def call(spk, items, out):
+    style = " ".join(f"{NAME[s]} sounds like {STYLE[s]}." for s in spk)
+    text = ("Read this script aloud. " + style +
+            " Leave a short natural pause between lines.\n\n" +
+            "\n".join(f"{NAME[x['sp']]}: {x['text']}" for x in items))
+    body = {"contents": [{"parts": [{"text": text}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                "multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+                    {"speaker": NAME[s], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE[s]}}}
+                    for s in spk]}}}}
+    r = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+        data=json.dumps(body).encode(),
+        headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
+    try:
+        d = json.load(urllib.request.urlopen(r, timeout=600))
+    except urllib.error.HTTPError as e:
+        print("ERR", e.code, e.read().decode()[:600])
+        return False
+    pcm = b"".join(base64.b64decode(p["inlineData"]["data"])
+                   for p in d["candidates"][0]["content"]["parts"] if "inlineData" in p)
+    with wave.open(out, "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+    print("OK", out, round(len(pcm) / 48000, 1), "s", d["candidates"][0].get("finishReason"))
+    return True
+
+
+if __name__ == "__main__":
+    L = parse()
+    J = jobs(L)
+    json.dump(L, open(os.path.join(HERE, "lines.json"), "w"), indent=1)
+    if sys.argv[1] == "plan":
+        for k, (s, it) in J.items():
+            print(k, s, len(it), "lines", sum(len(x["text"].split()) for x in it), "words")
+    else:
+        os.makedirs(os.path.join(HERE, "vo"), exist_ok=True)
+        names = list(J) if sys.argv[2] == "all" else sys.argv[2].split(",")
+        for k in names:
+            out = os.path.join(HERE, "vo", f"{k}.wav")
+            if os.path.exists(out):
+                print("skip", k); continue
+            json.dump([x["i"] for x in J[k][1]], open(os.path.join(HERE, "vo", f"{k}.json"), "w"))
+            if not call(*J[k], out):
+                break
