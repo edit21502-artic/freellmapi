@@ -53,7 +53,7 @@ not decided whether to switch. User decided: keep the "$1 every blink" 2D style 
   "no ElevenLabs" rule was seen). Do not spend more without asking.
 - Gemini can "watch" a YouTube URL (fileData fileUri, model gemini-3.5-flash) - yt-dlp single-video
   download is blocked by bot check, do not bypass.
-- Environment: freellmapi-voice. Branch: claude/claude-rc-6zgyfp.
+- Environment: freellmapi-voice. Branch with all skills: claude/kind-ride-tp45re (not yet in main).
 
 ## Archive
 `.claude/youtube/archive/`: blink v2 data (lines, words, timeline, events, youtube.txt), blink v1
