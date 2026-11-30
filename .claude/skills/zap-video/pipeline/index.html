@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000}svg{display:block}</style></head><body><div id="st"></div>
+<script src="data.js"></script><script src="kit.js"></script><script src="bg.js"></script><script src="bg2.js"></script><script src="shots.js"></script>
+<script>
+const SEPIA=`<filter id="sepia"><feColorMatrix type="matrix" values="0.393 0.769 0.189 0 0 0.349 0.686 0.168 0 0 0.272 0.534 0.131 0 0 0 0 0 1 0"/></filter>`;
+window.renderAt=(t)=>{
+  let k=0;for(let i=0;i<SH.length;i++)if(SH[i].a<=t)k=i;
+  const S=SH[k];const r=S.fn(t,t-S.a)||{};
+  let out='';
+  if(r.w){
+    const [cx,cy,z]=r.cam||[960,540,1];
+    const sh=r.shake||0;
+    const hx=Math.sin(t*1.3)*2.2+Math.sin(t*0.7)*1.5+(sh?Math.sin(t*93)*sh:0);
+    const hy=Math.sin(t*1.7)*1.8+(sh?Math.cos(t*81)*sh:0);
+    out+=`<g ${r.sepia?'filter="url(#sepia)"':''} transform="translate(${(960+hx).toFixed(1)} ${(540+hy).toFixed(1)}) scale(${z.toFixed(4)}) translate(${(-cx).toFixed(1)} ${(-cy).toFixed(1)})">${r.w}</g>`;
+    out+=`<rect width="1920" height="1080" fill="url(#shadeL)" style="mix-blend-mode:multiply"/>`;
+    out+=`<rect width="1920" height="1080" fill="#ff9a50" opacity=".05" style="mix-blend-mode:screen"/>`;
+  }
+  if(r.ov && !r.w){const sh=r.shake||0;out+=`<g transform="translate(${sh?(Math.sin(t*93)*sh).toFixed(1):0} ${sh?(Math.cos(t*81)*sh).toFixed(1):0})">${r.ov}</g>`;}
+  if(r.grade)out+=`<rect width="1920" height="1080" fill="${r.grade}" opacity=".25" style="mix-blend-mode:multiply"/>`;
+  if(r.sepia)out+=`<rect width="1920" height="1080" fill="#3a2010" opacity=".18"/>`;
+  out+=`<rect width="1920" height="1080" fill="url(#vig)"/>`;
+  if(r.ovUnder)out+=r.ovUnder;
+  if(r.ov && r.w)out+=r.ov;
+  if(r.hud)out+=hud2(r.hud);
+  out+=subtitles(t);
+  if(r.flash)out+=`<rect width="1920" height="1080" fill="#fff" opacity=".6"/>`;
+  if(r.fade)out+=`<rect width="1920" height="1080" fill="#000" opacity="${r.fade.toFixed(3)}"/>`;
+  // short dip between shots for smoother cuts
+  const into=t-S.a;if(k>0&&into<0.06)out+=`<rect width="1920" height="1080" fill="#000" opacity="${(0.25*(1-into/0.06)).toFixed(3)}"/>`;
+  document.getElementById('st').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${DEFS.replace('</defs>',SEPIA+'</defs>')}${out}</svg>`;
+  return true};
+window.ready=true;
+</script></body></html>
