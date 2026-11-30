@@ -37,6 +37,9 @@ audience: kids and teens in the US.
   Speaker letters map to voices in `tts_gem.py` (N Charon, Z Puck, M Kore, O Gacrux, L Achird,
   B Algenib, R Aoede, K Sulafat, C Orus). Add new letters there if needed.
 
+Then run `humanizer` on the spoken lines so the narration sounds like a person, not AI
+(keep every fact, name and number).
+
 ## Stage 3 - voiceover (Gemini TTS only)
 
 `python3 tts_gem.py plan` then `run all`. Key is env `GEMINI_API_KEY`, header `x-goog-api-key`,
@@ -74,7 +77,7 @@ no black frames. If a part is weak, redo it - do not ship "good enough".
   white/yellow 2-3 word text, characters in the channel's stickman style). Generate with Figma
   `generate_image` (Gemini image quota is 0). Keep it non-sexualized - young audience.
 - `/yt-package` (`title.py`): thumbnail text must NOT repeat the title.
-- `/yt-seo` description + tags, `/yt-chapters` from timeline.json, pinned comment with a question.
+- `/yt-seo` description + tags, `/yt-chapters` from timeline.json, `humanizer` pass on the description, pinned comment with a question.
 - Save all to `youtube.txt`.
 
 ## Deliver
