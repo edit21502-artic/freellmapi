@@ -11,5 +11,8 @@
         ]
       }
     ]
-  }
+  },
+  "model": "sonnet",
+  "advisorModel": "opus",
+  "autoCompactWindow": 200000
 }
