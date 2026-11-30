@@ -3,11 +3,10 @@
 **Video:** `aquarium_s1e2.mp4` (6:38, 1280x720, 24 fps)
 **Thumbnail:** `thumb_aquarium_s1e2.png` (1920x1080). Thumbnail text: "DAY 4 / HE NEVER LEFT". It does not repeat the title.
 
-## Title (pick one)
+## Title
+We Crawled Through a Drain Pipe Under 100 Zombies
 
-1. We Crawled Through a Drain Pipe Past Zombies (Trapped in an Aquarium, Ep. 2)
-2. Trapped in an Aquarium During a Zombie Outbreak: Day 4 (Episode 2)
-3. The Zombie Was Hiding Inside the Aquarium the Whole Time (Ep. 2)
+(title.py: 98/100 with thumbnail text "HE NEVER LEFT". Runner-ups: "I Crawled Through a Drain Pipe to Survive Day 4", "Trapped in an Aquarium During a Zombie Outbreak (Ep. 2)".)
 
 ## Description
 
