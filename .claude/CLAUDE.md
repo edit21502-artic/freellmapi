@@ -28,7 +28,7 @@ Video style (CURRENT, chosen by the user: the "$1 every blink" video style). Loo
   squash and stretch, anticipation; bills flutter down and land.
 - Code: `.claude/skills/zap-video/pipeline/` (kit.js characters/money/HUD/subtitles, bg.js, bg2.js
   backgrounds, shots.js shot list, r3.js render). Copy it for every new video and reuse helpers.
-Voiceover: ONLY Gemini TTS (gemini-3.1-flash-tts-preview; 2.5 quota spent, key in env var GEMINI_API_KEY, header
+Voiceover: ONLY Gemini TTS (gemini-3.8-flash-tts first, then 3.1-flash-tts-preview / 2.5-flash; 10 req/day per model, key in env var GEMINI_API_KEY, header
 x-goog-api-key, environment "freellmapi-voice"). Voices: narrator Charon, Zap Puck, Mom Kore, old Zap Gacrux, best friend Leo Achird, bully Algenib,
 reporter Aoede, old lady Sulafat, shop owner Orus (map in `pipeline/tts_gem.py`). Batch many lines
 per request to stay inside the free daily limit. Kokoro only as fallback if Gemini fails.

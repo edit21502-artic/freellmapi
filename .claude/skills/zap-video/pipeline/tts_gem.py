@@ -56,11 +56,18 @@ def call(spk, items, out):
     text = ("Read this script aloud. " + style +
             " Leave a short natural pause between lines.\n\n" +
             "\n".join(f"{NAME[x['sp']]}: {x['text']}" for x in items))
-    body = {"contents": [{"parts": [{"text": text}]}],
+    if "3.8" in MODEL:
+        contents = [{"role": "user", "parts": [{"text": x["text"], "speechMetadata": {"speaker": NAME[x["sp"]]}} for x in items]}]
+        sysi = {"parts": [{"text": "Voice this kids animated YouTube story. " + style + " Leave a short natural pause between lines."}]}
+    else:
+        contents = [{"parts": [{"text": text}]}]
+        sysi = None
+    body = {"contents": contents,
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
                 "multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
                     {"speaker": NAME[s], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE[s]}}}
                     for s in spk]}}}}
+    pass
     r = urllib.request.Request(
         f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
         data=json.dumps(body).encode(),

@@ -24,6 +24,15 @@ Outliers vs channel median: "Nobody Could Lie Except You" 69x, "Rewind Time" 26x
 
 ## Done videos
 
+- "What If Your IQ DOUBLED Every Night?" (8:09, made 2026-11-30): IQ doubles each night, school
+  test in 4 s, Brock "physics" bonk, Mom's taxes, news + talk show, chicken joke callback, real
+  fact (brain = 2% of weight, ~20% of energy), losing Leo, day-30 energy limit, reset machine,
+  twist: Leo's IQ 200 -> part 2 "Leo's turn". Hook scored 86 STRONG. Thumbnail "IQ / 52 MILLION".
+  Sources in `.claude/youtube/archive/iq_doubled/` (bg3.js has garage, machine, TV studio, phone,
+  brain, graph, chicken/penguin/dog/robot/cat props; popText override keeps labels on screen).
+  Research behind the topic (Nov 2026): "Born With Infinite IQ" 1.76M in 2 weeks, IFOLOGY "Stop
+  Time" 846k, DOOMPERK "Rates You 1 to 10" 658k, "IQ Doubled Every Day" 147k in 6 days.
+
 - "What If You Got $1 Every Time You Blinked?" v2 (8:47): money falls on the ground, town,
   school, inflation, Germany 1923, year 50, gold-coin cliffhanger. Thumbnail text "$16,000 A DAY".
   Pipeline saved in `.claude/skills/zap-video/pipeline/`.
@@ -35,7 +44,13 @@ not decided whether to switch. User decided: keep the "$1 every blink" 2D style 
 
 ## Tech
 
-- Gemini TTS: use gemini-3.1-flash-tts-preview (2.5 quotas spent). ~10 requests/day/model.
+- Gemini TTS: free tier = 10 requests/day PER MODEL. Models: gemini-3.8-flash-tts (best, used for
+  the IQ video), gemini-3.8-flash-lite-tts, gemini-3.1-flash-tts-preview, gemini-2.5-flash-preview-tts.
+  3.8 needs `speechMetadata.speaker` on every text part and no systemInstruction (tts_gem.py handles
+  it: `TTS_MODEL=gemini-3.8-flash-tts`). 2.5 multi-speaker once returned 4 min of garbage after
+  1 min of speech - always transcribe a batch with whisper before aligning.
+- ElevenLabs credits: the IQ video used 1,800 credits for two music beds (music_play/emo, before the
+  "no ElevenLabs" rule was seen). Do not spend more without asking.
 - Gemini can "watch" a YouTube URL (fileData fileUri, model gemini-3.5-flash) - yt-dlp single-video
   download is blocked by bot check, do not bypass.
 - Environment: freellmapi-voice. Branch: claude/claude-rc-6zgyfp.
