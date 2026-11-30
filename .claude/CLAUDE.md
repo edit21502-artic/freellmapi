@@ -36,3 +36,4 @@ Thumbnails: competitor style (glossy illustrated, huge white/yellow text) genera
 Answer the user in short, plain Russian.
 
 Coding tasks: use the `ponytail` skill (full level) by default: smallest complete change, name what was skipped.
+Advisor (Opus) sees the whole transcript on every call, so call it only twice per big task: once before the approach, once before done. Skip it on small tasks. Start a fresh session per video or task.
