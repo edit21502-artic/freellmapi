@@ -1,0 +1,337 @@
+[
+ {
+  "speaker": "Eli",
+  "text": "At four in the morning, the generator died. After that, the only light in the building came from the jellyfish.",
+  "style": "quiet, tense young storyteller, gripping"
+ },
+ {
+  "speaker": "Eli",
+  "text": "And somewhere in the dark, something was knocking. From inside the pipes.",
+  "style": "scared whisper, breathing fast"
+ },
+ {
+  "speaker": "Mia",
+  "text": "Eli. It's getting closer.",
+  "style": "scared whisper"
+ },
+ {
+  "speaker": "Eli",
+  "text": "This is episode two. And this time, we had to go outside.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Last time. Twenty three kids trapped in the Harbor City Aquarium. They came in through the intake pipe.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Somebody opened the fuel valve on purpose. And Dr. Reyes was hiding her left hand.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "I walked up to her. My legs were shaking. I asked her to show me her hand.",
+  "style": "quiet, tense young storyteller, gripping"
+ },
+ {
+  "speaker": "Reyes",
+  "text": "It's a cut, Eli. Not a bite. Look at it.",
+  "style": "tired, calm, a little hurt"
+ },
+ {
+  "speaker": "Eli",
+  "text": "A long straight cut across her palm. Wrapped in a gift shop T-shirt. Straight. Not teeth.",
+  "style": null
+ },
+ {
+  "speaker": "Reyes",
+  "text": "I went down to check the intake grate. The bars are bent. Something has been pulling on them for days.",
+  "style": "quiet, worried scientist"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Then who opened the valve?",
+  "style": "scared kid, quiet"
+ },
+ {
+  "speaker": "Reyes",
+  "text": "Not me. I was underwater when it happened.",
+  "style": "firm, quiet"
+ },
+ {
+  "speaker": "Hank",
+  "text": "Valve's closed. We lost most of it. Two days of fuel. Maybe less.",
+  "style": "gruff, tired, angry"
+ },
+ {
+  "speaker": "Hank",
+  "text": "And you, doc. You sleep where I can see you.",
+  "style": "low, suspicious"
+ },
+ {
+  "speaker": "Eli",
+  "text": "In the morning, Mia and I went back to the pump room. The diesel was still all over the floor.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "A fuel spill stays slippery for days. Cover it with sand or cat litter to soak it up. Never use a lighter near it.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "And in the diesel, there were footprints. Big. Flat. Wet. With sand in them.",
+  "style": null
+ },
+ {
+  "speaker": "Mia",
+  "text": "Those aren't shoes. Those are flippers. Who wears flippers to a zombie apocalypse?",
+  "style": "confident, funny girl, nervous"
+ },
+ {
+  "speaker": "Eli",
+  "text": "We followed them down the hall. To a door that said, staff only. Dive locker.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Five hooks for wetsuits. Four suits. And on the board, one name. Night diver. Walt.",
+  "style": null
+ },
+ {
+  "speaker": "Reyes",
+  "text": "Walt cleans the main tank at night. He was in the water when it started. I thought he got out.",
+  "style": "shaken, quiet"
+ },
+ {
+  "speaker": "Hank",
+  "text": "Nobody has seen Walt in three days.",
+  "style": "gruff, serious"
+ },
+ {
+  "speaker": "Eli",
+  "text": "So he's been in here. The whole time. With us.",
+  "style": "scared kid, quiet"
+ },
+ {
+  "speaker": "Reyes",
+  "text": "They don't think. They repeat. Walt drained the fuel tank every Friday, for the service truck.",
+  "style": "quiet, thinking out loud"
+ },
+ {
+  "speaker": "Eli",
+  "text": "I looked at my watch. It was Friday.",
+  "style": null
+ },
+ {
+  "speaker": "Hank",
+  "text": "Harbor patrol says the boats are stuck. Two more days. We don't have two days.",
+  "style": "gruff, worried"
+ },
+ {
+  "speaker": "Eli",
+  "text": "But we had one chance. The aquarium's research boat. Tied to the pier. Full tank of diesel.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Forty meters away. Through a crowd of them.",
+  "style": null
+ },
+ {
+  "speaker": "Hank",
+  "text": "Lights off. Every exhibit. Only the pumps stay on. We save every drop.",
+  "style": "gruff, giving orders"
+ },
+ {
+  "speaker": "Eli",
+  "text": "That afternoon, Mia found Pearl. The octopus in the back lab. Her tank was empty. Again.",
+  "style": null
+ },
+ {
+  "speaker": "Reyes",
+  "text": "She does that. She climbs out, eats the crabs next door, and climbs back in.",
+  "style": "warm, almost laughing"
+ },
+ {
+  "speaker": "Eli",
+  "text": "An octopus has no bones. It can squeeze through any gap bigger than its beak.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Pearl was sitting on the floor drain. The drain that goes straight out to the harbor.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "In 2016, an octopus named Inky escaped an aquarium in New Zealand. Through a drainpipe. All the way to the ocean.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Mia",
+  "text": "No. You are not crawling through a pipe because an octopus did it.",
+  "style": "bossy, scared"
+ },
+ {
+  "speaker": "Eli",
+  "text": "It worked for her.",
+  "style": "kid, trying to sound brave"
+ },
+ {
+  "speaker": "Reyes",
+  "text": "The pipe is one meter wide. Hank won't fit. I will.",
+  "style": "calm, decided"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Two of us had to go. Someone small enough for the pipe. And someone who knew the boat. Me and Dr. Reyes.",
+  "style": null
+ },
+ {
+  "speaker": "Mia",
+  "text": "Take the walkie. If you die, I'm keeping your hoodie.",
+  "style": "joking, voice shaking"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Cold water pulls heat from your body about twenty five times faster than air. Stay out of it when you can.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "The pipe was dark, and cold, and full of harbor water up to my knees.",
+  "style": "quiet, tense young storyteller, gripping"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Every few meters, something brushed my leg. I told myself it was seaweed.",
+  "style": "scared whisper, breathing fast"
+ },
+ {
+  "speaker": "Reyes",
+  "text": "Don't stop. Eighty more meters.",
+  "style": "whisper, urgent"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Then a grate. Then the night air. We were under the pier. And above us, footsteps. Hundreds of them.",
+  "style": "quiet, tense young storyteller, gripping"
+ },
+ {
+  "speaker": "Eli",
+  "text": "All of them were facing the aquarium. Not one of them looked down.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "We climbed onto the research boat. Dr. Reyes opened the fuel tank. And handed me a hand pump.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Never start a fuel siphon with your mouth. One breath of diesel can burn your lungs. Use a hand pump.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Two cans. Full. That was ten hours of power. Maybe twelve.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Then one of them turned around. He was wearing a wetsuit.",
+  "style": null
+ },
+ {
+  "speaker": "Reyes",
+  "text": "Walt. It's me. It's Ana.",
+  "style": "whisper, heartbroken"
+ },
+ {
+  "speaker": "Eli",
+  "text": "He didn't stop. And behind him, the rest of the pier started to turn.",
+  "style": null
+ },
+ {
+  "speaker": "Reyes",
+  "text": "Eli! The pipe! Go!",
+  "style": "shouting, urgent"
+ },
+ {
+  "speaker": "Eli",
+  "text": "We ran back through the pipe, dragging the cans. Behind us, something splashed into the water.",
+  "style": "scared whisper, breathing fast"
+ },
+ {
+  "speaker": "Eli",
+  "text": "We came up in the lab just as the generator coughed and died. Every light went out.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Crystal jellyfish glow green. Scientists borrowed that glowing protein to light up living cells. It won a Nobel Prize.",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Hank filled the generator by flashlight. And the knocking in the pipe got louder.",
+  "style": null
+ },
+ {
+  "speaker": "Mia",
+  "text": "Eli. It's getting closer.",
+  "style": "scared whisper"
+ },
+ {
+  "speaker": "Hank",
+  "text": "Come on, come on. Start.",
+  "style": "gruff, desperate, under his breath"
+ },
+ {
+  "speaker": "Eli",
+  "text": "The generator roared. The lights came back. And the drain hatch bulged. Once. Twice.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Hank bolted it shut. Four bolts. The knocking stopped.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "We had fuel. We had light. For the first time in three days, I thought we were going to make it.",
+  "style": null
+ },
+ {
+  "speaker": "Mia",
+  "text": "Twenty one. Twenty two. Eli, I count twenty two.",
+  "style": "counting, then scared"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Noah's sleeping bag was empty. And still wet.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Wet footprints led across the lobby. Small ones. To the flood door of the shark tunnel.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "The wheel on the door was turning. Slowly. From our side.",
+  "style": null
+ },
+ {
+  "speaker": "Eli",
+  "text": "Next episode. Where is Noah? And who is opening the doors?",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Subscribe so you don't miss episode three. And tell me. Was it Noah? Or something wearing his shoes?",
+  "style": "calm, clear young narrator explaining a surprising fact"
+ }
+]
