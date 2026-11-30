@@ -12,16 +12,25 @@ The user runs an animated "What If" channel. For any YouTube task, use the insta
 Voice profile: `.claude/youtube/voice.md`. Read `.claude/youtube/notes.md` (past results, topic ideas, open decisions) before any YouTube task. At session start copy it to `~/.claude/youtube/voice.md`
 (`mkdir -p ~/.claude/youtube && cp .claude/youtube/voice.md ~/.claude/youtube/`).
 
-Video style (ONLY this from now on, reference: IFDAYX channel, video puSJP93Lh7k): flat 2D vector with
-gradients, cinematic lighting (golden hour / sunset, god rays, dust motes, purple shade, vignette), very
-detailed backgrounds, many locations, wide shots with small characters mixed with close-ups, speech bubbles
-instead of subtitles. Characters SLIM: big round glossy black head with white eyes, narrow hoodie, long thin
-black stick legs, thin arms, small shoes. Zap keeps yellow lightning tuft, one yellow brow, teal hoodie with "?".
-Physics-based motion (gravity, bounce, squash & stretch, anticipation, inertia). Never mix 2D and 3D.
-Template: `.claude/youtube/template/scene.html` (SVG scene, `renderAt(t)`), rendered with
-`node r3.js video 0 15 30 out.mp4` (Playwright). It is the 15 s "zap2d_slim" test.
+Video style (CURRENT, chosen by the user: the "$1 every blink" video style). Look at
+`.claude/youtube/style_reference.jpg` (frames from that video) before drawing anything.
+- Flat 2D vector, soft gradients, bright pastel colors, clean shapes, no outlines on backgrounds,
+  16:9 1920x1080, 30 fps. Never mix 2D and 3D. The 3D "Raph" test is NOT used for now.
+- Characters: stickman style - big round glossy black head with big white cartoon eyes and mouth,
+  hoodie body, thin black stick arms and legs, small shoes. Zap: yellow lightning tuft, one yellow
+  brow, teal hoodie with "?". Others differ by hoodie color, cap, hair, glasses, grey hair when old.
+- Many locations (bedroom, street with pastel houses, corner store, school hallway with lockers,
+  classroom, backyard, kitchen, porch at sunset, city), wide shots with small characters mixed with
+  close-ups; navy "blueprint" explainer screens (big eye, clock, counters).
+- HUD: top-left time label (DAY 1, YEAR 10...), top-right money counter (+ price line).
+- Subtitles: bold white uppercase captions at the bottom, current word highlighted yellow.
+- Pop-up text badges (red/white pill badges, "x40", price tags), physics motion: gravity, bounce,
+  squash and stretch, anticipation; bills flutter down and land.
+- Code: `.claude/skills/zap-video/pipeline/` (kit.js characters/money/HUD/subtitles, bg.js, bg2.js
+  backgrounds, shots.js shot list, r3.js render). Copy it for every new video and reuse helpers.
 Voiceover: ONLY Gemini TTS (gemini-3.1-flash-tts-preview; 2.5 quota spent, key in env var GEMINI_API_KEY, header
-x-goog-api-key, environment "freellmapi-voice"). Voices: narrator Charon, Zap Puck, Mom Kore. Batch many lines
+x-goog-api-key, environment "freellmapi-voice"). Voices: narrator Charon, Zap Puck, Mom Kore, old Zap Gacrux, best friend Leo Achird, bully Algenib,
+reporter Aoede, old lady Sulafat, shop owner Orus (map in `pipeline/tts_gem.py`). Batch many lines
 per request to stay inside the free daily limit. Kokoro only as fallback if Gemini fails.
 Thumbnails: competitor style (glossy illustrated, huge white/yellow text) generated as an image.
 Answer the user in short, plain Russian.

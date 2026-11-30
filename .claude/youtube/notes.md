@@ -31,7 +31,7 @@ Outliers vs channel median: "Nobody Could Lie Except You" 69x, "Rewind Time" 26x
 ## Style question still open
 
 A 3D "Raph Explores" style test was made (files in `.claude/youtube/raph/`) (three.js, white sphere heads, felt badges, DOF). User has
-not decided whether to switch. Until they say yes, use the 2D IFDAYX style from CLAUDE.md.
+not decided whether to switch. User decided: keep the "$1 every blink" 2D style for now (see CLAUDE.md).
 
 ## Tech
 
@@ -39,3 +39,7 @@ not decided whether to switch. Until they say yes, use the 2D IFDAYX style from 
 - Gemini can "watch" a YouTube URL (fileData fileUri, model gemini-3.5-flash) - yt-dlp single-video
   download is blocked by bot check, do not bypass.
 - Environment: freellmapi-voice. Branch: claude/claude-rc-6zgyfp.
+
+## Archive
+`.claude/youtube/archive/`: blink v2 data (lines, words, timeline, events, youtube.txt), blink v1
+script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails are NOT in git.
