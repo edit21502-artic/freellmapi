@@ -43,3 +43,8 @@ not decided whether to switch. User decided: keep the "$1 every blink" 2D style 
 ## Archive
 `.claude/youtube/archive/`: blink v2 data (lines, words, timeline, events, youtube.txt), blink v1
 script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails are NOT in git.
+
+## Video: What If Your Crush Could Hear Your Thoughts? (2026-12-01)
+- 9:14, Gemini TTS voices, shots changed every 2-4 s (checker chk.js, max 4.05 s).
+- Thumbnail "SHE HEARD THAT", title pairing 84/100. Files: `.claude/youtube/videos/crush/`.
+- To track: CTR and 30 s retention vs the zombie video; pinned comment asks for part 2 ideas.
