@@ -22,6 +22,7 @@ Video style (CURRENT, chosen by the user: the "$1 every blink" video style). Loo
 - Many locations (bedroom, street with pastel houses, corner store, school hallway with lockers,
   classroom, backyard, kitchen, porch at sunset, city), wide shots with small characters mixed with
   close-ups; navy "blueprint" explainer screens (big eye, clock, counters).
+- Pacing: change the shot (new angle, close-up, cut, location or camera move) every 2-4 seconds. No shot over 4 s.
 - HUD: top-left time label (DAY 1, YEAR 10...), top-right money counter (+ price line).
 - Subtitles: bold white uppercase captions at the bottom, current word highlighted yellow.
 - Pop-up text badges (red/white pill badges, "x40", price tags), physics motion: gravity, bounce,
