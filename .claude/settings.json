@@ -24,5 +24,8 @@
         "repo": "anthropics/claude-plugins-official"
       }
     }
-  }
+  },
+  "model": "sonnet",
+  "advisorModel": "opus",
+  "autoCompactWindow": 200000
 }
