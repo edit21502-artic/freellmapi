@@ -58,3 +58,8 @@ not decided whether to switch. User decided: keep the "$1 every blink" 2D style 
 ## Archive
 `.claude/youtube/archive/`: blink v2 data (lines, words, timeline, events, youtube.txt), blink v1
 script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails are NOT in git.
+
+## Video: What If You Were Born With Infinite Luck? (8:08)
+- v2 готов (все 98 строк озвучены Gemini 3.8). Код и сценарий: `.claude/youtube/archive/luck/`.
+- Обложка: Zap + clover + молния мимо + грустный Лео, текст "1000 WINS" (thumb3.jpg). Zap на ней с растрёпанными волосами, не с жёлтым хохолком.
+- Открыто: косметика (вывеска "TO THE MOON" на HUD в 12 лет, стол в quiz-кадре), реальные результаты после публикации.

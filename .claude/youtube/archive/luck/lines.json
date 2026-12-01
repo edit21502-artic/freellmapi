@@ -1,0 +1,590 @@
+[
+ {
+  "i": 0,
+  "sec": "s00",
+  "sp": "N",
+  "text": "Infinite luck. You win 1,000 raffles in a row. But your best friend loses 1,000 things. Can you stop it before he loses you?"
+ },
+ {
+  "i": 1,
+  "sec": "s01",
+  "sp": "N",
+  "text": "You're born at 3:12 in the morning. The doctor drops you. You bounce on a pillow that was not there a second ago."
+ },
+ {
+  "i": 2,
+  "sec": "s01",
+  "sp": "M",
+  "text": "Is he okay?"
+ },
+ {
+  "i": 3,
+  "sec": "s01",
+  "sp": "N",
+  "text": "He's more than okay. He's infinitely lucky."
+ },
+ {
+  "i": 4,
+  "sec": "s01",
+  "sp": "N",
+  "text": "Across the hall, another baby is born. His pillow vanishes. He hits the floor."
+ },
+ {
+  "i": 5,
+  "sec": "s02",
+  "sp": "N",
+  "text": "Age four. You're in the park. A thunderstorm rolls in."
+ },
+ {
+  "i": 6,
+  "sec": "s02",
+  "sp": "N",
+  "text": "A lightning bolt comes straight down. And hits the tree next to you. By one inch."
+ },
+ {
+  "i": 7,
+  "sec": "s02",
+  "sp": "Z",
+  "text": "Cool."
+ },
+ {
+  "i": 8,
+  "sec": "s02",
+  "sp": "N",
+  "text": "A seagull flies over. And hits Brock instead."
+ },
+ {
+  "i": 9,
+  "sec": "s02",
+  "sp": "B",
+  "text": "Why does this keep happening to me?!"
+ },
+ {
+  "i": 10,
+  "sec": "s02",
+  "sp": "N",
+  "text": "Meet Leo. He's four too. He's your best friend, and he has the worst day of his life."
+ },
+ {
+  "i": 11,
+  "sec": "s02",
+  "sp": "N",
+  "text": "His ice cream falls. His balloon pops. And a pigeon sits on his head."
+ },
+ {
+  "i": 12,
+  "sec": "s02",
+  "sp": "L",
+  "text": "Rough day."
+ },
+ {
+  "i": 13,
+  "sec": "s02",
+  "sp": "Z",
+  "text": "Want half of my cone?"
+ },
+ {
+  "i": 14,
+  "sec": "s03",
+  "sp": "N",
+  "text": "Age eight. The corner store holds a raffle. Free bike. One ticket per kid."
+ },
+ {
+  "i": 15,
+  "sec": "s03",
+  "sp": "C",
+  "text": "Hundred kids. One bike. Good luck, everybody."
+ },
+ {
+  "i": 16,
+  "sec": "s03",
+  "sp": "N",
+  "text": "You win it. Of course."
+ },
+ {
+  "i": 17,
+  "sec": "s03",
+  "sp": "N",
+  "text": "The next week, there's another raffle. You win a skateboard. Then a trampoline. Then a goat."
+ },
+ {
+  "i": 18,
+  "sec": "s03",
+  "sp": "Z",
+  "text": "Mom, I won a goat."
+ },
+ {
+  "i": 19,
+  "sec": "s03",
+  "sp": "M",
+  "text": "Why is there a goat?"
+ },
+ {
+  "i": 20,
+  "sec": "s03",
+  "sp": "N",
+  "text": "Tuesday, a goat. Wednesday, a piano. Thursday, a hot air balloon, still tied to your roof."
+ },
+ {
+  "i": 21,
+  "sec": "s03",
+  "sp": "M",
+  "text": "Honey, we live on the second floor."
+ },
+ {
+  "i": 22,
+  "sec": "s03",
+  "sp": "Z",
+  "text": "The goat likes the piano."
+ },
+ {
+  "i": 23,
+  "sec": "s03",
+  "sp": "N",
+  "text": "Meanwhile, Leo loses his lunch, his backpack, and his lunchbox in the same hour. A seagull takes the lunchbox."
+ },
+ {
+  "i": 24,
+  "sec": "s03",
+  "sp": "L",
+  "text": "Did that seagull just wave at me?"
+ },
+ {
+  "i": 25,
+  "sec": "s03",
+  "sp": "N",
+  "text": "By age ten you have won 217 raffles. The shop owner is crying."
+ },
+ {
+  "i": 26,
+  "sec": "s03",
+  "sp": "C",
+  "text": "Please. Just once. Let somebody else win."
+ },
+ {
+  "i": 27,
+  "sec": "s04",
+  "sp": "N",
+  "text": "The arcade has a claw machine that nobody has ever beaten. You put in one coin."
+ },
+ {
+  "i": 28,
+  "sec": "s04",
+  "sp": "N",
+  "text": "The claw grabs a plush. And then another. And another. Twelve plushies in one drop."
+ },
+ {
+  "i": 29,
+  "sec": "s04",
+  "sp": "N",
+  "text": "The machine says \"ERROR\" and plays a sad song."
+ },
+ {
+  "i": 30,
+  "sec": "s04",
+  "sp": "K",
+  "text": "Back in my day, we never won anything."
+ },
+ {
+  "i": 31,
+  "sec": "s04",
+  "sp": "N",
+  "text": "The old lady next to you starts clapping. Then the whole arcade does. You're a legend before middle school."
+ },
+ {
+  "i": 32,
+  "sec": "s05",
+  "sp": "N",
+  "text": "But here is a funny thing. Leo's bad luck is also getting stronger."
+ },
+ {
+  "i": 33,
+  "sec": "s05",
+  "sp": "N",
+  "text": "His bike chain snaps. His shoelace snaps. His pencil snaps. His umbrella flips inside out. It rains only on him."
+ },
+ {
+  "i": 34,
+  "sec": "s05",
+  "sp": "Z",
+  "text": "Wow. Rough day again."
+ },
+ {
+  "i": 35,
+  "sec": "s05",
+  "sp": "L",
+  "text": "It's every day, man."
+ },
+ {
+  "i": 36,
+  "sec": "s05",
+  "sp": "N",
+  "text": "Monday, Leo loses a sock. Tuesday, his left shoe. Wednesday, his whole bedroom door. It just falls off."
+ },
+ {
+  "i": 37,
+  "sec": "s05",
+  "sp": "L",
+  "text": "Why is the door in the hallway?"
+ },
+ {
+  "i": 38,
+  "sec": "s05",
+  "sp": "N",
+  "text": "Leo keeps a list on his wall. LOST THINGS. It already has 400 lines."
+ },
+ {
+  "i": 39,
+  "sec": "s05",
+  "sp": "N",
+  "text": "You laugh it off. You don't know yet. It's not a coincidence."
+ },
+ {
+  "i": 40,
+  "sec": "s06",
+  "sp": "N",
+  "text": "Age twelve. Pop quiz. Forty questions. Multiple choice. You didn't study."
+ },
+ {
+  "i": 41,
+  "sec": "s06",
+  "sp": "N",
+  "text": "You close your eyes and pick randomly. You get forty out of forty."
+ },
+ {
+  "i": 42,
+  "sec": "s06",
+  "sp": "Z",
+  "text": "I guessed."
+ },
+ {
+  "i": 43,
+  "sec": "s06",
+  "sp": "N",
+  "text": "The teacher stares at you for ten seconds."
+ },
+ {
+  "i": 44,
+  "sec": "s06",
+  "sp": "N",
+  "text": "Then Brock tries to prank you with a banana peel. He steps on his own peel and slides through the whole hallway. Into the trash can."
+ },
+ {
+  "i": 45,
+  "sec": "s06",
+  "sp": "B",
+  "text": "Why me?!"
+ },
+ {
+  "i": 46,
+  "sec": "s06",
+  "sp": "N",
+  "text": "The teacher pulls out a dice to test you. Roll a six. Roll a six. Roll a six. Roll a six."
+ },
+ {
+  "i": 47,
+  "sec": "s06",
+  "sp": "N",
+  "text": "The dice rolls off the table, and lands on a six on the floor. The teacher faints."
+ },
+ {
+  "i": 48,
+  "sec": "s06",
+  "sp": "N",
+  "text": "Leo gets zero out of forty. He studied all night."
+ },
+ {
+  "i": 49,
+  "sec": "s06",
+  "sp": "L",
+  "text": "Zero. Zero out of forty. How."
+ },
+ {
+  "i": 50,
+  "sec": "s07",
+  "sp": "N",
+  "text": "Age fifteen. Leo has lost 999 things. He counts them every night, and he never says a word."
+ },
+ {
+  "i": 51,
+  "sec": "s07",
+  "sp": "N",
+  "text": "The school soccer game. Leo is the goalkeeper."
+ },
+ {
+  "i": 52,
+  "sec": "s07",
+  "sp": "N",
+  "text": "You're in the stands. You flip a coin to decide where to sit. It lands on the first row. Great."
+ },
+ {
+  "i": 53,
+  "sec": "s07",
+  "sp": "N",
+  "text": "And the ball hits Leo. Not the net. Leo. His arm snaps in two places."
+ },
+ {
+  "i": 54,
+  "sec": "s07",
+  "sp": "L",
+  "text": "Ow. Ow. Ow."
+ },
+ {
+  "i": 55,
+  "sec": "s07",
+  "sp": "N",
+  "text": "You run to him. In your hand: a winning raffle ticket. Raffle number one thousand. At the same second, Leo loses thing number one thousand: his arm."
+ },
+ {
+  "i": 56,
+  "sec": "s07",
+  "sp": "Z",
+  "text": "Wait."
+ },
+ {
+  "i": 57,
+  "sec": "s07",
+  "sp": "N",
+  "text": "That's not a coincidence."
+ },
+ {
+  "i": 58,
+  "sec": "s08",
+  "sp": "N",
+  "text": "That night, you test it. You get a notebook. You flip a coin ten times."
+ },
+ {
+  "i": 59,
+  "sec": "s08",
+  "sp": "Z",
+  "text": "Heads. Heads. Heads. Heads. Ten heads."
+ },
+ {
+  "i": 60,
+  "sec": "s08",
+  "sp": "N",
+  "text": "You call Leo. He flips ten times."
+ },
+ {
+  "i": 61,
+  "sec": "s08",
+  "sp": "L",
+  "text": "Tails. Tails. Tails. Tails. Ten tails. Is this a prank?"
+ },
+ {
+  "i": 62,
+  "sec": "s08",
+  "sp": "N",
+  "text": "You write down the numbers. Every time you win, Leo loses. The same amount."
+ },
+ {
+  "i": 63,
+  "sec": "s08",
+  "sp": "N",
+  "text": "Your luck isn't coming from nowhere. It's coming from your best friend."
+ },
+ {
+  "i": 64,
+  "sec": "s09",
+  "sp": "N",
+  "text": "You have to fix this. So you try to lose on purpose."
+ },
+ {
+  "i": 65,
+  "sec": "s09",
+  "sp": "N",
+  "text": "You play cards with Mom. You throw the game. You show her every card. You lose on purpose."
+ },
+ {
+  "i": 66,
+  "sec": "s09",
+  "sp": "M",
+  "text": "I win! Wait, how did I win with a pair of twos?"
+ },
+ {
+  "i": 67,
+  "sec": "s09",
+  "sp": "N",
+  "text": "Then Mom wins the lottery. A small one. And Leo's phone falls into a lake."
+ },
+ {
+  "i": 68,
+  "sec": "s09",
+  "sp": "N",
+  "text": "You try to give the luck away. You hand your raffle ticket to a stranger. He wins a car. Leo's house loses its wifi."
+ },
+ {
+  "i": 69,
+  "sec": "s09",
+  "sp": "N",
+  "text": "Everything you do, the seesaw tips: any win near you means Leo pays."
+ },
+ {
+  "i": 70,
+  "sec": "s10",
+  "sp": "N",
+  "text": "You have only one idea left. Distance."
+ },
+ {
+  "i": 71,
+  "sec": "s10",
+  "sp": "N",
+  "text": "You pack a tent. You walk ten blocks away from Leo's house."
+ },
+ {
+  "i": 72,
+  "sec": "s10",
+  "sp": "N",
+  "text": "The number on the blueprint drops. One block, minus nine. Five blocks, minus four. Ten blocks, minus one."
+ },
+ {
+  "i": 73,
+  "sec": "s10",
+  "sp": "N",
+  "text": "Far enough, Leo's luck is almost normal. His bike chain works. His shoelaces hold."
+ },
+ {
+  "i": 74,
+  "sec": "s10",
+  "sp": "Z",
+  "text": "So I just have to stay away."
+ },
+ {
+  "i": 75,
+  "sec": "s10",
+  "sp": "N",
+  "text": "You stay in that tent for twenty days. A raccoon brings you your lost phone. A squirrel brings you pizza. The luck follows you."
+ },
+ {
+  "i": 76,
+  "sec": "s10",
+  "sp": "N",
+  "text": "A bear finds your tent. It trips, and a honey jar falls into your hands. The bear salutes and walks away."
+ },
+ {
+  "i": 77,
+  "sec": "s10",
+  "sp": "N",
+  "text": "And Leo keeps waiting on the porch every evening."
+ },
+ {
+  "i": 78,
+  "sec": "s11",
+  "sp": "N",
+  "text": "Day twenty. It's the school talent show. Leo has practiced guitar for a year."
+ },
+ {
+  "i": 79,
+  "sec": "s11",
+  "sp": "N",
+  "text": "You're not allowed to be there. If you go, he loses."
+ },
+ {
+  "i": 80,
+  "sec": "s11",
+  "sp": "N",
+  "text": "So you sit on a hill, ten blocks away, and you listen to it on a tiny radio."
+ },
+ {
+  "i": 81,
+  "sec": "s11",
+  "sp": "L",
+  "text": "Hi everyone. This song is for my best friend. He's not here, but I hope he's listening."
+ },
+ {
+  "i": 82,
+  "sec": "s11",
+  "sp": "N",
+  "text": "Leo plays. No snapped strings. No sneezing. No pigeon. For the first time in his life, nothing goes wrong."
+ },
+ {
+  "i": 83,
+  "sec": "s11",
+  "sp": "N",
+  "text": "The crowd goes silent. And then 300 people stand up."
+ },
+ {
+  "i": 84,
+  "sec": "s12",
+  "sp": "N",
+  "text": "You walk home. And you realize something. You've been so lucky. But you have never lost anything. And you have never earned anything either."
+ },
+ {
+  "i": 85,
+  "sec": "s12",
+  "sp": "N",
+  "text": "The only thing you actually want, a normal life with Leo, is something no coin can give you."
+ },
+ {
+  "i": 86,
+  "sec": "s12",
+  "sp": "N",
+  "text": "So you find Leo at the stage door. He's holding a trophy."
+ },
+ {
+  "i": 87,
+  "sec": "s12",
+  "sp": "L",
+  "text": "You came?"
+ },
+ {
+  "i": 88,
+  "sec": "s12",
+  "sp": "Z",
+  "text": "I did. Sorry. I'll go."
+ },
+ {
+  "i": 89,
+  "sec": "s12",
+  "sp": "L",
+  "text": "Dude. Stay. Who cares about luck."
+ },
+ {
+  "i": 90,
+  "sec": "s12",
+  "sp": "N",
+  "text": "You pull out a coin. Heads, you keep your luck. Tails, you give it all back."
+ },
+ {
+  "i": 91,
+  "sec": "s13",
+  "sp": "N",
+  "text": "The coin spins for ten seconds. It falls. And lands on its edge."
+ },
+ {
+  "i": 92,
+  "sec": "s13",
+  "sp": "N",
+  "text": "It's the one thing luck can't pick. Not heads. Not tails. Both."
+ },
+ {
+  "i": 93,
+  "sec": "s13",
+  "sp": "N",
+  "text": "The seesaw stops. It's level. Your luck, Leo's luck, the same. Normal."
+ },
+ {
+  "i": 94,
+  "sec": "s13",
+  "sp": "Z",
+  "text": "So. We're normal?"
+ },
+ {
+  "i": 95,
+  "sec": "s13",
+  "sp": "L",
+  "text": "We're normal."
+ },
+ {
+  "i": 96,
+  "sec": "s13",
+  "sp": "N",
+  "text": "Years later, you play cards. And you both lose to Mom. And you both laugh until your stomach hurts."
+ },
+ {
+  "i": 97,
+  "sec": "s13",
+  "sp": "N",
+  "text": "It's the best game you've ever played."
+ }
+]
