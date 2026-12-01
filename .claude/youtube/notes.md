@@ -63,3 +63,9 @@ script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails ar
 - v2 готов (все 98 строк озвучены Gemini 3.8). Код и сценарий: `.claude/youtube/archive/luck/`.
 - Обложка: Zap + clover + молния мимо + грустный Лео, текст "1000 WINS" (thumb3.jpg). Zap на ней с растрёпанными волосами, не с жёлтым хохолком.
 - Открыто: косметика (вывеска "TO THE MOON" на HUD в 12 лет, стол в quiz-кадре), реальные результаты после публикации.
+
+## Video: What If You Were the Last Man on Earth? (8:21)
+- Готово: озвучка Gemini, анимация, микс, обложка "THEY FOUND HIM", youtube.txt. Код/сценарий: `.claude/youtube/archive/last_man/`. Видео mp4 не в git.
+- Zap 22 года, "women", вымышленные звёзды (Luna Starr), без парней после "bam" кроме твиста с Leo. Рейтинг PG.
+- Исследование: премиса сама не тянет (архив: "Only Man on an Island of 100 Amazons" 986k, но "Last Guy on Earth" ~1 просмотр). Работают упаковка, конкретное число (4 billion) и эскалация.
+- Открыто: косметика (пустые пятна на карте "gray building", "NO" над окном кухни, опрос в строке 38 показывает 2 женщин, Zap теряется в плотной толпе в строках 18 и 39). Humanizer на озвучку не гонялся.
