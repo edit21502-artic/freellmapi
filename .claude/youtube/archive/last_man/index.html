@@ -7,7 +7,11 @@ window.renderAt=(t)=>{
   const S=SH[k];const r=S.fn(t,t-S.a)||{};
   let out='';
   if(r.w){
-    const [cx,cy,z]=r.cam||[960,540,1];
+    let [cx,cy,z]=r.cam||[960,540,1];
+    // auto cuts every ~2-4 s: split shot into segments, alternate framing
+    const nxt=SH[k+1]?SH[k+1].a:S.a+6, D=nxt-S.a, n=Math.max(1,Math.round(D/3)), sl=D/n, j=Math.min(n-1,Math.floor((t-S.a)/sl)), u=((t-S.a)-j*sl)/sl;
+    window.__seg=(k*10+j);
+    if(j>0&&!r.nocut){const V=[[1.55,-170],[1.12,150],[1.8,160],[1.3,-110]][(j-1)%4];z*=V[0]*(1+0.06*u);cx+=V[1]/z*1.2;}
     const sh=r.shake||0;
     const hx=Math.sin(t*1.3)*2.2+Math.sin(t*0.7)*1.5+(sh?Math.sin(t*93)*sh:0);
     const hy=Math.sin(t*1.7)*1.8+(sh?Math.cos(t*81)*sh:0);
@@ -26,7 +30,7 @@ window.renderAt=(t)=>{
   if(r.flash)out+=`<rect width="1920" height="1080" fill="#fff" opacity=".6"/>`;
   if(r.fade)out+=`<rect width="1920" height="1080" fill="#000" opacity="${r.fade.toFixed(3)}"/>`;
   // short dip between shots for smoother cuts
-  const into=t-S.a;if(k>0&&into<0.06)out+=`<rect width="1920" height="1080" fill="#000" opacity="${(0.25*(1-into/0.06)).toFixed(3)}"/>`;
+  const into=t-S.a;const sj=Math.min(Math.max(1,Math.round((((SH[k+1]?SH[k+1].a:S.a+6)-S.a))/3))-1,Math.floor(into/(((SH[k+1]?SH[k+1].a:S.a+6)-S.a)/Math.max(1,Math.round(((SH[k+1]?SH[k+1].a:S.a+6)-S.a)/3)))));const sl2=((SH[k+1]?SH[k+1].a:S.a+6)-S.a)/Math.max(1,Math.round(((SH[k+1]?SH[k+1].a:S.a+6)-S.a)/3));const into2=into-sj*sl2;if(sj>0&&into2<0.06)out+=`<rect width="1920" height="1080" fill="#000" opacity="${(0.2*(1-into2/0.06)).toFixed(3)}"/>`;if(k>0&&into<0.06)out+=`<rect width="1920" height="1080" fill="#000" opacity="${(0.25*(1-into/0.06)).toFixed(3)}"/>`;
   document.getElementById('st').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">${DEFS.replace('</defs>',SEPIA+'</defs>')}${out}</svg>`;
   return true};
 window.ready=true;

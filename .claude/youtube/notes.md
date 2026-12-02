@@ -71,3 +71,5 @@ script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails ar
 - Открыто: косметика (пустые пятна на карте "gray building", "NO" над окном кухни, опрос в строке 38 показывает 2 женщин, Zap теряется в плотной толпе в строках 18 и 39). Humanizer на озвучку не гонялся.
 - Урок: хук обещает "before something worse showed up", но ничего хуже в видео не приходит. В следующем сценарии каждое обещание хука должно закрываться в теле.
 - Архив last_man теперь содержит весь код для пересборки (bg*, kit, r3, events, words, tts_gem). Нет wav/mp4/кадров.
+
+- Last Man: auto camera cuts every 2-4 s added in index.html renderAt (segments per shot, alternating punch-in/wide). Nit: punch-ins can crop pop text at frame edges.
