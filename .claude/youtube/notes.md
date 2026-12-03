@@ -9,6 +9,14 @@
 - Thumbnails: competitor style (glossy, huge white/yellow 2-3 word text), all characters in our
   stickman style, never sexualized (young audience). Made via Figma generate_image.
 
+## Analytics 2026-12-03 (28 days, 17 videos since 2026-11-09, ~1/day)
+
+- ~2,500 views, 65,151 impressions, CTR 3.48%, avg view 1:45 (21.9%), +20 subs, ~90% recommendations.
+- Over half leave by 0:40: intro = spoiler teaser, then title recap, then dry "rules" list, action only after.
+- Comments: stories good, AI thumbnails look templated; simpler clear thumbnails got CTR ~5.8%.
+- Returning viewers: 18 of 2,448 new (0.73%). Videos have no link to each other at the end.
+- Goal: slower pace (quality over daily), strong first 30 s, better thumbnails, series hooks.
+
 ## Niche research (yt-viral)
 
 Outliers vs channel median: "Nobody Could Lie Except You" 69x, "Rewind Time" 26x,
@@ -56,20 +64,23 @@ not decided whether to switch. User decided: keep the "$1 every blink" 2D style 
 - Environment: freellmapi-voice. Branch with all skills: claude/kind-ride-tp45re (not yet in main).
 
 ## Archive
+
 `.claude/youtube/archive/`: blink v2 data (lines, words, timeline, events, youtube.txt), blink v1
 script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails are NOT in git.
 
 ## Video: What If You Were Born With Infinite Luck? (8:08)
+
 - v2 готов (все 98 строк озвучены Gemini 3.8). Код и сценарий: `.claude/youtube/archive/luck/`.
 - Обложка: Zap + clover + молния мимо + грустный Лео, текст "1000 WINS" (thumb3.jpg). Zap на ней с растрёпанными волосами, не с жёлтым хохолком.
 - Открыто: косметика (вывеска "TO THE MOON" на HUD в 12 лет, стол в quiz-кадре), реальные результаты после публикации.
 
 ## Video: What If You Were the Last Man on Earth? (8:21)
+
 - Готово: озвучка Gemini, анимация, микс, обложка "THEY FOUND HIM", youtube.txt. Код/сценарий: `.claude/youtube/archive/last_man/`. Видео mp4 не в git.
 - Zap 22 года, "women", вымышленные звёзды (Luna Starr), без парней после "bam" кроме твиста с Leo. Рейтинг PG.
 - Исследование: премиса сама не тянет (архив: "Only Man on an Island of 100 Amazons" 986k, но "Last Guy on Earth" ~1 просмотр). Работают упаковка, конкретное число (4 billion) и эскалация.
 - Открыто: косметика (пустые пятна на карте "gray building", "NO" над окном кухни, опрос в строке 38 показывает 2 женщин, Zap теряется в плотной толпе в строках 18 и 39). Humanizer на озвучку не гонялся.
 - Урок: хук обещает "before something worse showed up", но ничего хуже в видео не приходит. В следующем сценарии каждое обещание хука должно закрываться в теле.
-- Архив last_man теперь содержит весь код для пересборки (bg*, kit, r3, events, words, tts_gem). Нет wav/mp4/кадров.
+- Архив last_man теперь содержит весь код для пересборки (bg\*, kit, r3, events, words, tts_gem). Нет wav/mp4/кадров.
 
 - Last Man: auto camera cuts every 2-4 s added in index.html renderAt (segments per shot, alternating punch-in/wide). Nit: punch-ins can crop pop text at frame edges.
