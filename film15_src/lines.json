@@ -1,0 +1,57 @@
+[
+ {
+  "speaker": "Eli",
+  "text": "My name is Eli. Last October I got lost in the mountains, and found a castle with every window lit.",
+  "style": "quiet, tense young storyteller, gripping"
+ },
+ {
+  "speaker": "Varek",
+  "text": "Welcome, boy. Please. Come in. You must be freezing.",
+  "style": "smooth, polite, ancient aristocrat, slow and cold"
+ },
+ {
+  "speaker": "Eli",
+  "text": "He was pale, very tall, and way too polite. Dinner was already on the table. For one.",
+  "style": "quiet, tense young storyteller"
+ },
+ {
+  "speaker": "Eli",
+  "text": "He never ate. He just watched me chew. And I noticed something. There was no mirror in the whole castle.",
+  "style": "uneasy whisper"
+ },
+ {
+  "speaker": "Eli",
+  "text": "So I started counting rules. Rule one. Never trust a host who doesn't eat.",
+  "style": "whispered, nervous"
+ },
+ {
+  "speaker": "Eli",
+  "text": "At midnight, something scratched at my window. Three floors up.",
+  "style": "scared whisper, breathing fast"
+ },
+ {
+  "speaker": "Varek",
+  "text": "Invite me in, Eli. It is so cold out here.",
+  "style": "soft, hypnotic, whispering"
+ },
+ {
+  "speaker": "Eli",
+  "text": "Rule two. Never say the word yes. Vampires can only enter if you invite them. So I stayed silent.",
+  "style": "scared whisper"
+ },
+ {
+  "speaker": "Eli",
+  "text": "I rubbed garlic from my lunch on the window frame. The scratching stopped. Then it started on the door.",
+  "style": "scared whisper, breathing fast"
+ },
+ {
+  "speaker": "Eli",
+  "text": "At dawn I ran. He stood in the doorway, smiling. Then the first sunlight touched the hill.",
+  "style": "loud, urgent, running"
+ },
+ {
+  "speaker": "Eli",
+  "text": "I never told anyone where that castle is. But every October, I still see one window lit.",
+  "style": "quiet, haunted ending"
+ }
+]

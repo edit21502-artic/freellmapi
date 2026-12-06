@@ -15,7 +15,7 @@ import argparse, base64, difflib, json, os, re, sys, time, urllib.error, urllib.
 import numpy as np, soundfile as sf
 
 VOICES = {"Eli": "Puck", "Lena": "Leda", "Mia": "Leda", "Reyes": "Kore", "Hank": "Charon", "Announcer": "Orus", "Okafor": "Charon", "Park": "Kore", "Principal": "Orus",
-          "Grandpa": "Charon", "Mom": "Kore", "Dad": "Orus", "Maple": "Aoede"}
+          "Grandpa": "Charon", "Mom": "Kore", "Dad": "Orus", "Maple": "Aoede", "Varek": "Charon"}
 DEFAULT_STYLE = "quiet, tense young storyteller narrating a scary story, natural pauses"
 API = "https://generativelanguage.googleapis.com/v1beta/interactions"
 
