@@ -25,3 +25,6 @@ update-hermes.sh
 
 # Monetization planning — private, never committed
 monetization/
+film16_src/out/v.mp4
+film16_src/out/mix.wav
+film16_src/out/render.log
