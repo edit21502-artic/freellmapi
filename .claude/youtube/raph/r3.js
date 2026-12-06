@@ -11,7 +11,7 @@ const MIME = {
 };
 
 (async () => {
-  const b = await chromium.launch();
+  const b = await chromium.launch({executablePath:"/opt/pw-browsers/chromium",args:["--no-sandbox","--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader"]});
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
   const errs = [];
   p.on("pageerror", (e) => errs.push(e.message));
@@ -31,7 +31,7 @@ const MIME = {
       contentType: MIME[path.extname(f)] || "application/octet-stream",
     });
   });
-  await p.goto("http://local.test/scene.html");
+  await p.goto("http://local.test/scene30.html");
   try { await p.waitForFunction(() => window.ready === true, null, { timeout: 60000 }); } catch (e) { console.log("PAGE ERRORS", errs); throw e; }
   await p.evaluate(() => document.fonts.ready);
   const mode = process.argv[2];
