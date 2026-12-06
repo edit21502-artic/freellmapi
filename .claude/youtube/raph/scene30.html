@@ -108,6 +108,7 @@
       import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
       import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
       import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
+      import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
       import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
       import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 
@@ -151,6 +152,7 @@
         maxblur: 0.008,
       });
       comp.addPass(bokeh);
+      comp.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.28, 0.6, 0.82));
       comp.addPass(new OutputPass());
 
       const mat = (c, r = 0.75, o = {}) =>
@@ -389,36 +391,14 @@
               g.stroke();
               return;
             }
-            g.fillStyle = "#fffdf6";
-            g.beginPath();
-            g.ellipse(x, ey, 48 * sq, 64 * open * sq, 0, 0, 7);
-            g.fill();
-            g.fillStyle = "#111";
-            g.beginPath();
-            g.ellipse(
-              x + (ex.lx || 0) * 16,
-              ey + 8 + (ex.ly || 0) * 14,
-              24,
-              26 * Math.min(1, open * 1.2),
-              0,
-              0,
-              7,
-            );
-            g.fill();
             g.fillStyle = "#fff";
             g.beginPath();
-            g.arc(
-              x + (ex.lx || 0) * 16 + 9,
-              ey - 4 + (ex.ly || 0) * 14,
-              8,
-              0,
-              7,
-            );
+            g.ellipse(x, ey, 34 * sq, 46 * open * sq, 0, 0, 7);
             g.fill();
           };
           const big = ex.e === "shock" || ex.e === "wow" ? 1.15 : 1;
-          eye(cx - 80, ex.open ?? 1, big);
-          eye(cx + 80, ex.open ?? 1, big);
+          eye(cx - 70, ex.open ?? 1, big);
+          eye(cx + 70, ex.open ?? 1, big);
           g.strokeStyle = "#ffd21f";
           g.lineWidth = 18;
           g.lineCap = "round";
@@ -427,11 +407,6 @@
           g.moveTo(cx + 48, by + (ex.e === "worried" ? -10 : 0));
           g.lineTo(cx + 118, by + (ex.e === "worried" ? 8 : 0));
           g.stroke();
-          g.fillStyle = "rgba(255,120,150,.75)";
-          g.beginPath();
-          g.ellipse(cx - 150, ey + 70, 30, 16, 0, 0, 7);
-          g.ellipse(cx + 150, ey + 70, 30, 16, 0, 0, 7);
-          g.fill();
           const my = ey + 120;
           g.strokeStyle = "#fff";
           g.lineWidth = 14;
@@ -482,7 +457,7 @@
           P.add(hip);
           const thigh = mesh(
             new THREE.CapsuleGeometry(0.085, 0.36, 6, 12),
-            mat("#2c2c3a", 0.8),
+            mat("#050505", 0.5),
           );
           thigh.position.y = -0.24;
           hip.add(thigh);
@@ -491,7 +466,7 @@
           hip.add(knee);
           const shin = mesh(
             new THREE.CapsuleGeometry(0.08, 0.32, 6, 12),
-            mat("#2c2c3a", 0.8),
+            mat("#050505", 0.5),
           );
           shin.position.y = -0.2;
           knee.add(shin);
@@ -572,7 +547,8 @@
         }
         // head
         const hg = new THREE.Group();
-        hg.position.y = 2.12;
+        hg.position.y = 1.99;
+        hg.scale.setScalar(0.62);
         P.add(hg);
         R.head = hg;
         const hd = mesh(new THREE.SphereGeometry(0.5, 48, 32), skin);
