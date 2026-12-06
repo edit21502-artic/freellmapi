@@ -87,7 +87,13 @@ script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails ar
 
 ## Video: What If Your Crush Could Hear Your Thoughts? (В РАБОТЕ, 2026-12-06)
 
-- Готово: сценарий (15 секций, ~1100 слов), хук STRONG 92. Код: `.claude/youtube/archive/crush/` (script.md, tts_gem.py с новой героиней Mia = "A", голос Aoede).
+- Готово: сценарий (15 секций, ~1100 слов), хук WORKABLE 68 (раньше ошибочно 92; нужно >=72). Код: `.claude/youtube/archive/crush/` (script.md, tts_gem.py с новой героиней Mia = "A", голос Aoede).
 - Озвучка: сделаны nz0, nz1, nz2 (Narrator+Zap). Осталось: nz3, ab (Mia+Brock), ml (Mom+Leo), cn (учитель). Лимит Gemini TTS на 2026-12-06 исчерпан по ВСЕМ моделям (3.8, 3.1, lite, 2.5). Повторить на следующий день: `TTS_MODEL=gemini-3.8-flash-tts python3 tts_gem.py run all` (готовые wav пропускаются).
 - Риск: ~1100 слов даст около 7.5 мин, нужно дотянуть до 8+ (паузы или 1-2 добавленные сцены).
 - Дальше: align2, timeline, анимация (новые фоны: коридор, столовая, крыша, класс), звук, обложка, youtube.txt.
+
+## Аудит 2026-12-06 (скриншоты Studio)
+
+- Last Man: среднее 2:03 (24,9%), до 0:30 доходят 61% (норма). Invisible ("LOST FOREVER", 43 ч): среднее 1:20 (16%), до 0:30 только 44% (ниже нормы), 183 просмотра за 48 ч.
+- Главная правка: первые 30 секунд (только хук + первая сцена, без пересказа названия и правил).
+- Решение пользователя: можно переходить на 3D (Raph), потом улучшать. CLAUDE.md обновлён.

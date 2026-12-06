@@ -15,7 +15,7 @@ Voice profile: `.claude/youtube/voice.md`. Read `.claude/youtube/notes.md` (past
 Video style (CURRENT, chosen by the user: the "$1 every blink" video style). Look at
 `.claude/youtube/style_reference.jpg` (frames from that video) before drawing anything.
 - Flat 2D vector, soft gradients, bright pastel colors, clean shapes, no outlines on backgrounds,
-  16:9 1920x1080, 30 fps. Never mix 2D and 3D. The 3D "Raph" test is NOT used for now.
+  16:9 1920x1080, 30 fps. Never mix 2D and 3D. UPDATE 2026-12-06: the user allowed switching to 3D ("делать 3D, а потом улучшать"): next videos may use the 3D "Raph" style (files in `.claude/youtube/raph/`: three.js, white sphere heads, felt badges, DOF); ship a first 3D version, then iterate.
 - Characters: stickman style - big round glossy black head with big white cartoon eyes and mouth,
   hoodie body, thin black stick arms and legs, small shoes. Zap: yellow lightning tuft, one yellow
   brow, teal hoodie with "?". Others differ by hoodie color, cap, hair, glasses, grey hair when old.
