@@ -84,3 +84,10 @@ script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails ar
 - Архив last_man теперь содержит весь код для пересборки (bg\*, kit, r3, events, words, tts_gem). Нет wav/mp4/кадров.
 
 - Last Man: auto camera cuts every 2-4 s added in index.html renderAt (segments per shot, alternating punch-in/wide). Nit: punch-ins can crop pop text at frame edges.
+
+## Video: What If Your Crush Could Hear Your Thoughts? (В РАБОТЕ, 2026-12-06)
+
+- Готово: сценарий (15 секций, ~1100 слов), хук STRONG 92. Код: `.claude/youtube/archive/crush/` (script.md, tts_gem.py с новой героиней Mia = "A", голос Aoede).
+- Озвучка: сделаны nz0, nz1, nz2 (Narrator+Zap). Осталось: nz3, ab (Mia+Brock), ml (Mom+Leo), cn (учитель). Лимит Gemini TTS на 2026-12-06 исчерпан по ВСЕМ моделям (3.8, 3.1, lite, 2.5). Повторить на следующий день: `TTS_MODEL=gemini-3.8-flash-tts python3 tts_gem.py run all` (готовые wav пропускаются).
+- Риск: ~1100 слов даст около 7.5 мин, нужно дотянуть до 8+ (паузы или 1-2 добавленные сцены).
+- Дальше: align2, timeline, анимация (новые фоны: коридор, столовая, крыша, класс), звук, обложка, youtube.txt.
