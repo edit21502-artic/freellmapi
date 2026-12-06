@@ -1,16 +1,26 @@
 TITLE
 What If You Never Forgot Anything for 18 Years?
-(title.py: 100/100 with thumbnail text)
-
-ALTERNATIVES
-What If You Studied Every Day Since Age 3?
-What If You Remembered Every Single Day of Your Life?
 
 THUMBNAIL TEXT
 GENIUS AT 10   (file: thumbnail_final.jpg)
 
-DRAFT DESCRIPTION (script not written yet)
-What if you never forgot a single thing you learned, from your first words to your 18th birthday? Zap finds out what a perfect memory does to school, friends, and one very crowded brain.
+DESCRIPTION
+What if you never forgot a single thing you learned, from your first words to your 18th birthday?
+
+Zap wakes up with a brain that keeps everything: every lesson, every formula, every embarrassing moment. School gets easy. Friends get weird. And a perfect memory turns out to have a price.
+
+Would you want this? Tell me in the comments what you would learn first.
+
+Subscribe for a new "What If" every week.
+
+(Chapters: add after the final render, from timeline.json.)
+
+Science note: this is a fictional story. Real memory forgets on purpose, and forgetting helps the brain focus on what matters.
+
+#whatif #animation #memory
 
 TAGS
-what if, what if animation, perfect memory, photographic memory, genius kid, brain facts, what if you never forgot, animated story
+what if, what if animation, what if you never forgot anything, perfect memory, photographic memory, genius kid, how memory works, brain facts, animated story, what if stickman
+
+PINNED COMMENT
+Be honest: would you keep a perfect memory if it meant you could never forget the worst day of your life too? Yes or no, and why. I read every answer.
