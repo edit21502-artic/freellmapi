@@ -15,7 +15,7 @@ Voice profile: `.claude/youtube/voice.md`. Read `.claude/youtube/notes.md` (past
 Video style (CURRENT, chosen by the user: the "$1 every blink" video style). Look at
 `.claude/youtube/style_reference.jpg` (frames from that video) before drawing anything.
 - Flat 2D vector, soft gradients, bright pastel colors, clean shapes, no outlines on backgrounds,
-  16:9 1920x1080, 30 fps. Never mix 2D and 3D. UPDATE 2026-12-10: 3D dropped by the user - use ONLY this 2D style ("убери этот 3D").
+  16:9 1920x1080, 30 fps. Never mix 2D and 3D. UPDATE 2026-12-10: 3D dropped by the user - use ONLY this 2D style ("убери этот 3D"). NEXT VIDEO ("Infinity you can control"): use the competitor style from https://youtu.be/aApWVPRd-AA instead - white sphere heads with black outlines, thick black outlines on everything; full brief in notes.md.
 - Characters: stickman style - big round glossy black head with big white cartoon eyes and mouth,
   hoodie body, thin black stick arms and legs, small shoes. Zap: yellow lightning tuft, one yellow
   brow, teal hoodie with "?". Others differ by hoodie color, cap, hair, glasses, grey hair when old.
