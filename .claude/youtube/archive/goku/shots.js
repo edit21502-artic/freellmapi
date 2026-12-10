@@ -107,8 +107,8 @@ function pushup(x, y, h, ph, o = {}) {
   const hy = y - h * 0.32 * up,
     hx = x + L * 0.5;
   let s = `<ellipse cx="${F1(x)}" cy="${F1(y + 4)}" rx="${F1(h * 0.5)}" ry="${F1(h * 0.04)}" fill="#2a1230" opacity=".25"/>`;
-  s += `<path d="M${F1(x - L * 0.5)} ${F1(y - 6)} L${F1(x + L * 0.15)} ${F1(hy + h * 0.06)}" stroke="#0d0b12" stroke-width="${F1(h * 0.03)}" stroke-linecap="round"/>`;
-  s += `<path d="M${F1(x - L * 0.05)} ${F1(hy + h * 0.1 + (1 - up) * 10)} L${F1(hx - h * 0.04)} ${F1(hy + h * 0.02)}" stroke="${top}" stroke-width="${F1(h * 0.14)}" stroke-linecap="round"/>`;
+  s += `<path d="M${F1(x - L * 0.5)} ${F1(y - 6)} L${F1(x + L * 0.15)} ${F1(hy + h * 0.06)}" stroke="${o.legC || "#0d0b12"}" stroke-width="${F1(h * 0.03 * (o.legW || 1))}" stroke-linecap="round"/>`;
+  s += `<path d="M${F1(x - L * 0.05)} ${F1(hy + h * 0.1 + (1 - up) * 10)} L${F1(hx - h * 0.04)} ${F1(hy + h * 0.02)}" stroke="${top}" stroke-width="${F1(h * 0.14 * (o.wide || 1))}" stroke-linecap="round"/>`;
   const ex = hx - h * 0.02 + (1 - up) * h * 0.12,
     ey = (hy + y) / 2 + (1 - up) * h * 0.04;
   s += `<path d="M${F1(hx - h * 0.05)} ${F1(hy + h * 0.04)} L${F1(ex)} ${F1(ey)} L${F1(hx)} ${F1(y - 4)}" stroke="${o.arm || top}" stroke-width="${F1(h * 0.035 * (o.armW || 1))}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -578,7 +578,7 @@ SS([33, 34, 35, 36, 37, 38, 39, 40, 41], (t, lt, i) => {
     pushup(x, y, h, 0.5 + 0.5 * Math.sin(lt * 7), {
       top: "#ff8a1c",
       shoe: "#2a56c8",
-      hair: hairGoku(false), skin: SKIN,
+      hair: hairGoku(false), skin: SKIN, wide: 1.5, legW: 2.6, legC: "#ff8a1c",
       armW: 1.8,
     });
   if (i === 33) {
@@ -1296,7 +1296,7 @@ SS([93, 94, 95, 96, 97, 98, 99, 100, 101], (t, lt, i) => {
     w += pushup(1100, 900, 340, 0.5 + 0.5 * Math.sin(lt * 8), {
       top: "#2a4fc0",
       shoe: "#f6f3ea",
-      hair: hairVeg, skin: SKIN,
+      hair: hairVeg, skin: SKIN, wide: 1.4, legW: 2.4, legC: "#2a4fc0",
       armW: 1.5,
     });
     w += zap(t, 600, 880, { sq: 0.85, expr: "shock" }).svg;
@@ -1326,7 +1326,7 @@ SS([93, 94, 95, 96, 97, 98, 99, 100, 101], (t, lt, i) => {
           pushup(1100, 900, 340, 0.5 + 0.5 * Math.sin(lt * 8), {
             top: "#2a4fc0",
             shoe: "#f6f3ea",
-            hair: hairVeg, skin: SKIN,
+            hair: hairVeg, skin: SKIN, wide: 1.4, legW: 2.4, legC: "#2a4fc0",
             armW: 1.5,
           }),
           "",

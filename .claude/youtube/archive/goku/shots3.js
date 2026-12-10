@@ -8,7 +8,7 @@ SS([166, 167, 168, 169, 170, 171, 172, 173], (t, lt, i) => {
   if (i === 166 || i === 167) {
     w = gravityRoom(t, 100);
     const ph = 0.5 + 0.5 * Math.sin(lt * 9);
-    w += pushup(960, 900, 340, ph, { tuft: true, armW: 1.4 });
+    w += pushup(960, 900, 340, ph, Object.assign({ tuft: true }, zapBuild(10)));
     if (i === 167)
       ov +=
         popText(

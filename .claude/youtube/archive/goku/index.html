@@ -11,7 +11,7 @@ window.renderAt=(t)=>{
   let out='';
   if(r.w){
     let [cx,cy,z]=r.cam||[960,540,1];let mir=0;
-    if(r.views&&r.views.length){const V=r.views[j%r.views.length];cx=V[0];cy=V[1];z=V[2]*(1+(V[4]??0.05)*u);mir=(V[3]&&!window.__TXT)?1:0;}
+    if(r.views&&r.views.length){const V=r.views[j%r.views.length];cx=V[0];cy=V[1];z=V[2]*(1+(V[4]??0.05)*u);mir=0;}
     else if(j>0&&!r.nocut){const V=[[1.55,-170],[1.12,150],[1.8,160],[1.3,-110]][(j-1)%4];z*=V[0]*(1+0.06*u);cx+=V[1]/z*1.2;}
     const sh=r.shake||0;
     const hx=Math.sin(t*1.3)*2.2+Math.sin(t*0.7)*1.5+(sh?Math.sin(t*93)*sh:0);
