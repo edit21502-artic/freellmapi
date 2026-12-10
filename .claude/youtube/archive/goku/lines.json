@@ -1,0 +1,1256 @@
+[
+ {
+  "i": 0,
+  "sec": "s00",
+  "sp": "N",
+  "text": "Your power level is five. Goku trains you for ten years."
+ },
+ {
+  "i": 1,
+  "sec": "s00",
+  "sp": "N",
+  "text": "But before day three, you almost quit."
+ },
+ {
+  "i": 2,
+  "sec": "s00",
+  "sp": "N",
+  "text": "And on the last day, you fight him. What happens?"
+ },
+ {
+  "i": 3,
+  "sec": "s01",
+  "sp": "N",
+  "text": "It's a normal Tuesday. You're walking home through the canyon shortcut, eating a sandwich."
+ },
+ {
+  "i": 4,
+  "sec": "s01",
+  "sp": "N",
+  "text": "Then the ground shakes. Once. Twice."
+ },
+ {
+  "i": 5,
+  "sec": "s01",
+  "sp": "N",
+  "text": "A shadow covers the sun. You look up. And up. And up."
+ },
+ {
+  "i": 6,
+  "sec": "s01",
+  "sp": "N",
+  "text": "It's a monster. Purple, three stories tall, and it's looking right at your sandwich."
+ },
+ {
+  "i": 7,
+  "sec": "s01",
+  "sp": "Z",
+  "text": "Okay. You can have it. You can have the whole sandwich!"
+ },
+ {
+  "i": 8,
+  "sec": "s01",
+  "sp": "N",
+  "text": "The monster raises a fist the size of a bus."
+ },
+ {
+  "i": 9,
+  "sec": "s02",
+  "sp": "N",
+  "text": "And then someone lands between you and the monster. Boom. A crater."
+ },
+ {
+  "i": 10,
+  "sec": "s02",
+  "sp": "N",
+  "text": "Orange clothes. Spiky black hair. Arms like tree trunks."
+ },
+ {
+  "i": 11,
+  "sec": "s02",
+  "sp": "G",
+  "text": "Hey, big guy! You picked the wrong kid to scare."
+ },
+ {
+  "i": 12,
+  "sec": "s02",
+  "sp": "N",
+  "text": "The monster swings. He catches the fist with one finger."
+ },
+ {
+  "i": 13,
+  "sec": "s02",
+  "sp": "N",
+  "text": "One second. He flicks it, and the monster flies backwards."
+ },
+ {
+  "i": 14,
+  "sec": "s02",
+  "sp": "N",
+  "text": "Two seconds. He cups his hands by his side. Blue light."
+ },
+ {
+  "i": 15,
+  "sec": "s02",
+  "sp": "G",
+  "text": "Ka... me... ha... me... HA!"
+ },
+ {
+  "i": 16,
+  "sec": "s02",
+  "sp": "N",
+  "text": "Three seconds. The monster is a tiny dot in the sky. Then it's gone."
+ },
+ {
+  "i": 17,
+  "sec": "s02",
+  "sp": "N",
+  "text": "The whole fight took three seconds. Your sandwich isn't even cold."
+ },
+ {
+  "i": 18,
+  "sec": "s03",
+  "sp": "G",
+  "text": "You okay, kid?"
+ },
+ {
+  "i": 19,
+  "sec": "s03",
+  "sp": "Z",
+  "text": "You... you just... with one finger!"
+ },
+ {
+  "i": 20,
+  "sec": "s03",
+  "sp": "G",
+  "text": "Ha! That? That was a warm-up."
+ },
+ {
+  "i": 21,
+  "sec": "s03",
+  "sp": "N",
+  "text": "You've seen a lot of things. But you've never wanted anything this much."
+ },
+ {
+  "i": 22,
+  "sec": "s03",
+  "sp": "Z",
+  "text": "Train me. Please. I'll do anything."
+ },
+ {
+  "i": 23,
+  "sec": "s03",
+  "sp": "N",
+  "text": "Goku tilts his head. He pulls out a little gadget and points it at you. It beeps."
+ },
+ {
+  "i": 24,
+  "sec": "s03",
+  "sp": "N",
+  "text": "Your power level. Five."
+ },
+ {
+  "i": 25,
+  "sec": "s03",
+  "sp": "N",
+  "text": "For comparison, an average adult is about five. A chicken is about one. So you're five chickens."
+ },
+ {
+  "i": 26,
+  "sec": "s03",
+  "sp": "G",
+  "text": "Five, huh? That's great!"
+ },
+ {
+  "i": 27,
+  "sec": "s03",
+  "sp": "Z",
+  "text": "Great? It's terrible!"
+ },
+ {
+  "i": 28,
+  "sec": "s03",
+  "sp": "G",
+  "text": "Nope. It means you can only go up! Be here tomorrow at five a.m. We train for ten years."
+ },
+ {
+  "i": 29,
+  "sec": "s03",
+  "sp": "Z",
+  "text": "Ten years?"
+ },
+ {
+  "i": 30,
+  "sec": "s03",
+  "sp": "G",
+  "text": "You wanna get strong or not?"
+ },
+ {
+  "i": 31,
+  "sec": "s04",
+  "sp": "N",
+  "text": "Quick question before we start. If a normal kid trained with the strongest fighter alive for ten years, how strong do you think they'd get?"
+ },
+ {
+  "i": 32,
+  "sec": "s04",
+  "sp": "N",
+  "text": "Write your guess in the comments. A number. We'll check it at the end."
+ },
+ {
+  "i": 33,
+  "sec": "s05",
+  "sp": "N",
+  "text": "Day one. Five a.m. You show up. Goku is already doing push-ups. On one finger. He's at nine hundred."
+ },
+ {
+  "i": 34,
+  "sec": "s05",
+  "sp": "G",
+  "text": "Morning! Let's start easy. Ten push-ups."
+ },
+ {
+  "i": 35,
+  "sec": "s05",
+  "sp": "N",
+  "text": "You get down. You push. Your arms shake like spaghetti."
+ },
+ {
+  "i": 36,
+  "sec": "s05",
+  "sp": "N",
+  "text": "You don't make it up. Not even once. You just lie there with your face in the dirt."
+ },
+ {
+  "i": 37,
+  "sec": "s05",
+  "sp": "Z",
+  "text": "I think the ground is pulling extra hard today."
+ },
+ {
+  "i": 38,
+  "sec": "s05",
+  "sp": "G",
+  "text": "Ha! That's okay. Everybody starts somewhere. Try again!"
+ },
+ {
+  "i": 39,
+  "sec": "s05",
+  "sp": "N",
+  "text": "You try again. And again. Forty times. Zero push-ups."
+ },
+ {
+  "i": 40,
+  "sec": "s05",
+  "sp": "N",
+  "text": "Goku never laughs at you. Not once. He just keeps saying the same thing."
+ },
+ {
+  "i": 41,
+  "sec": "s05",
+  "sp": "G",
+  "text": "Again! You're closer than you were!"
+ },
+ {
+  "i": 42,
+  "sec": "s06",
+  "sp": "N",
+  "text": "Day two. Goku hands you a turtle shell backpack. It weighs forty pounds."
+ },
+ {
+  "i": 43,
+  "sec": "s06",
+  "sp": "G",
+  "text": "Wear this all day. Even when you sleep."
+ },
+ {
+  "i": 44,
+  "sec": "s06",
+  "sp": "N",
+  "text": "Then he runs. Up a mountain. You follow. Kind of."
+ },
+ {
+  "i": 45,
+  "sec": "s06",
+  "sp": "N",
+  "text": "By noon, your legs stop working. By two, you're crawling. By sunset, you're asleep in a bush."
+ },
+ {
+  "i": 46,
+  "sec": "s06",
+  "sp": "N",
+  "text": "Goku carries you home on one shoulder. Shell and all."
+ },
+ {
+  "i": 47,
+  "sec": "s06",
+  "sp": "Z",
+  "text": "Is it day three yet?"
+ },
+ {
+  "i": 48,
+  "sec": "s06",
+  "sp": "G",
+  "text": "Not yet! Tomorrow we do it twice!"
+ },
+ {
+  "i": 49,
+  "sec": "s07",
+  "sp": "N",
+  "text": "Day three. Your whole body hurts. Even your eyebrow hurts."
+ },
+ {
+  "i": 50,
+  "sec": "s07",
+  "sp": "N",
+  "text": "You sit on a rock at sunset and you pack your bag. You're done. You're going home."
+ },
+ {
+  "i": 51,
+  "sec": "s07",
+  "sp": "N",
+  "text": "And this is the moment. The one I told you about. You almost quit."
+ },
+ {
+  "i": 52,
+  "sec": "s07",
+  "sp": "N",
+  "text": "Goku sits down next to you. He doesn't say anything at first. He just eats a rice ball. Then another. Then eleven more."
+ },
+ {
+  "i": 53,
+  "sec": "s07",
+  "sp": "G",
+  "text": "You know, when I was little, I was tiny. Everybody was stronger than me."
+ },
+ {
+  "i": 54,
+  "sec": "s07",
+  "sp": "Z",
+  "text": "You? No way."
+ },
+ {
+  "i": 55,
+  "sec": "s07",
+  "sp": "G",
+  "text": "Yep. I lost all the time. But every time I lost, I learned one thing. Then I got back up."
+ },
+ {
+  "i": 56,
+  "sec": "s07",
+  "sp": "G",
+  "text": "Being strong isn't about never falling down. It's about getting up one more time than you fall."
+ },
+ {
+  "i": 57,
+  "sec": "s07",
+  "sp": "N",
+  "text": "You look at your bag. You look at your shaking hands."
+ },
+ {
+  "i": 58,
+  "sec": "s07",
+  "sp": "N",
+  "text": "And you unpack the bag."
+ },
+ {
+  "i": 59,
+  "sec": "s08",
+  "sp": "N",
+  "text": "Week two. Day 14. 5 a.m."
+ },
+ {
+  "i": 60,
+  "sec": "s08",
+  "sp": "N",
+  "text": "You get down. You push. Your arms shake."
+ },
+ {
+  "i": 61,
+  "sec": "s08",
+  "sp": "N",
+  "text": "And you go up. One push-up."
+ },
+ {
+  "i": 62,
+  "sec": "s08",
+  "sp": "G",
+  "text": "YES! That's it! That's one!"
+ },
+ {
+  "i": 63,
+  "sec": "s08",
+  "sp": "N",
+  "text": "Goku cheers like you just won a world tournament. He picks you up and spins you around."
+ },
+ {
+  "i": 64,
+  "sec": "s08",
+  "sp": "N",
+  "text": "Your power level goes from five to six. It's the best one point of your life."
+ },
+ {
+  "i": 65,
+  "sec": "s09",
+  "sp": "N",
+  "text": "Month one. A short bald guy walks up the hill with a bag of snacks. Six dots on his forehead."
+ },
+ {
+  "i": 66,
+  "sec": "s09",
+  "sp": "K",
+  "text": "So you're the new guy! I'm Krillin. Goku's best friend."
+ },
+ {
+  "i": 67,
+  "sec": "s09",
+  "sp": "Z",
+  "text": "Are you strong too?"
+ },
+ {
+  "i": 68,
+  "sec": "s09",
+  "sp": "K",
+  "text": "Me? I'm the strongest human on Earth. Which, around these guys, means I'm basically a snack."
+ },
+ {
+  "i": 69,
+  "sec": "s09",
+  "sp": "N",
+  "text": "He offers to spar with you. Just a light one."
+ },
+ {
+  "i": 70,
+  "sec": "s09",
+  "sp": "N",
+  "text": "He flicks your forehead. You fly sixty feet into a lake."
+ },
+ {
+  "i": 71,
+  "sec": "s09",
+  "sp": "K",
+  "text": "Oops. Sorry! That was the light one!"
+ },
+ {
+  "i": 72,
+  "sec": "s09",
+  "sp": "N",
+  "text": "Then he shows you his favorite move. A spinning disc of light that slices the top off a mountain like a cake."
+ },
+ {
+  "i": 73,
+  "sec": "s09",
+  "sp": "K",
+  "text": "Don't try that at home."
+ },
+ {
+  "i": 74,
+  "sec": "s10",
+  "sp": "N",
+  "text": "Month three. Goku teaches you the most important thing. Not punching. Breathing."
+ },
+ {
+  "i": 75,
+  "sec": "s10",
+  "sp": "G",
+  "text": "Close your eyes. Feel the energy inside you. Everybody's got it. Even you."
+ },
+ {
+  "i": 76,
+  "sec": "s10",
+  "sp": "N",
+  "text": "You close your eyes. You feel nothing. Then you feel your stomach growling. Then... something warm."
+ },
+ {
+  "i": 77,
+  "sec": "s10",
+  "sp": "N",
+  "text": "You open your hands. A tiny yellow spark floats there. Like a firefly."
+ },
+ {
+  "i": 78,
+  "sec": "s10",
+  "sp": "Z",
+  "text": "Is that... me?"
+ },
+ {
+  "i": 79,
+  "sec": "s10",
+  "sp": "G",
+  "text": "That's you! Told ya!"
+ },
+ {
+  "i": 80,
+  "sec": "s10",
+  "sp": "N",
+  "text": "Power level thirty. Still weaker than a pony. But you're glowing."
+ },
+ {
+  "i": 81,
+  "sec": "s11",
+  "sp": "N",
+  "text": "Quick question. If you could learn just one move from Goku, what would it be? The beam? Flying? Eating thirteen rice balls?"
+ },
+ {
+  "i": 82,
+  "sec": "s11",
+  "sp": "N",
+  "text": "Tell me in the comments."
+ },
+ {
+  "i": 83,
+  "sec": "s12",
+  "sp": "N",
+  "text": "Year one. Goku shows you a round white capsule ship in a field."
+ },
+ {
+  "i": 84,
+  "sec": "s12",
+  "sp": "G",
+  "text": "This is where the real training starts. The gravity room!"
+ },
+ {
+  "i": 85,
+  "sec": "s12",
+  "sp": "N",
+  "text": "Inside, there's a big dial. Goku turns it to ten. Ten times Earth's gravity."
+ },
+ {
+  "i": 86,
+  "sec": "s12",
+  "sp": "N",
+  "text": "You go flat. Like a pancake. Your cheeks touch the floor."
+ },
+ {
+  "i": 87,
+  "sec": "s12",
+  "sp": "N",
+  "text": "Here's a real fact. At ten times gravity, a kid who weighs eighty pounds would weigh eight hundred. Fighter pilots pass out at about nine."
+ },
+ {
+  "i": 88,
+  "sec": "s12",
+  "sp": "N",
+  "text": "Goku turns it up to one hundred. And does jumping jacks."
+ },
+ {
+  "i": 89,
+  "sec": "s12",
+  "sp": "G",
+  "text": "Feels good, right?"
+ },
+ {
+  "i": 90,
+  "sec": "s12",
+  "sp": "Z",
+  "text": "I can't feel my face."
+ },
+ {
+  "i": 91,
+  "sec": "s12",
+  "sp": "N",
+  "text": "For three weeks, you just try to stand up. Then one day, you do. Then you walk. Then you jog."
+ },
+ {
+  "i": 92,
+  "sec": "s12",
+  "sp": "N",
+  "text": "Power level, five hundred."
+ },
+ {
+  "i": 93,
+  "sec": "s13",
+  "sp": "N",
+  "text": "Then the door slides open. A man with hair like a black flame. Arms crossed. Frowning so hard his eyebrows touch."
+ },
+ {
+  "i": 94,
+  "sec": "s13",
+  "sp": "V",
+  "text": "Kakarot. Why is there an insect in my gravity room?"
+ },
+ {
+  "i": 95,
+  "sec": "s13",
+  "sp": "G",
+  "text": "Hey Vegeta! This is my student!"
+ },
+ {
+  "i": 96,
+  "sec": "s13",
+  "sp": "V",
+  "text": "Your student? His power level is a joke. I've stepped on stronger bugs."
+ },
+ {
+  "i": 97,
+  "sec": "s13",
+  "sp": "N",
+  "text": "Vegeta turns the dial to one hundred fifty. Just to show off. Then he does push-ups. On his thumbs."
+ },
+ {
+  "i": 98,
+  "sec": "s13",
+  "sp": "V",
+  "text": "Stay out of my way, insect."
+ },
+ {
+  "i": 99,
+  "sec": "s13",
+  "sp": "N",
+  "text": "And that's how you meet the proudest man in the universe."
+ },
+ {
+  "i": 100,
+  "sec": "s13",
+  "sp": "Z",
+  "text": "He seems nice."
+ },
+ {
+  "i": 101,
+  "sec": "s13",
+  "sp": "G",
+  "text": "He is! Deep down. Really deep down."
+ },
+ {
+  "i": 102,
+  "sec": "s14",
+  "sp": "N",
+  "text": "Year two. Goku says you need a different teacher for a while. A tall green man with a white cape and a turban."
+ },
+ {
+  "i": 103,
+  "sec": "s14",
+  "sp": "P",
+  "text": "Hmph. So this is the one."
+ },
+ {
+  "i": 104,
+  "sec": "s14",
+  "sp": "N",
+  "text": "That's Piccolo. He doesn't smile. Ever. Some people think he can't."
+ },
+ {
+  "i": 105,
+  "sec": "s14",
+  "sp": "P",
+  "text": "Goku is too nice. I'm not. You'll survive in the wilderness for six months. Alone."
+ },
+ {
+  "i": 106,
+  "sec": "s14",
+  "sp": "Z",
+  "text": "Six months? What do I eat?"
+ },
+ {
+  "i": 107,
+  "sec": "s14",
+  "sp": "P",
+  "text": "Figure it out."
+ },
+ {
+  "i": 108,
+  "sec": "s14",
+  "sp": "N",
+  "text": "He drops you in a valley with dinosaurs, thunderstorms and one very rude pterodactyl."
+ },
+ {
+  "i": 109,
+  "sec": "s14",
+  "sp": "N",
+  "text": "You learn to dodge. You learn to hide. You learn that dinosaurs really don't like being poked."
+ },
+ {
+  "i": 110,
+  "sec": "s14",
+  "sp": "N",
+  "text": "Six months later, you walk out. Taller. Faster. Power level, two thousand."
+ },
+ {
+  "i": 111,
+  "sec": "s14",
+  "sp": "P",
+  "text": "Not bad. Don't let it go to your head."
+ },
+ {
+  "i": 112,
+  "sec": "s15",
+  "sp": "N",
+  "text": "Then you meet Piccolo's first student. Goku's son. Gohan."
+ },
+ {
+  "i": 113,
+  "sec": "s15",
+  "sp": "N",
+  "text": "Glasses, a backpack full of books, and the kindest face you've ever seen. He's also secretly one of the strongest people alive."
+ },
+ {
+  "i": 114,
+  "sec": "s15",
+  "sp": "H",
+  "text": "Dad told me about you! He says you never quit."
+ },
+ {
+  "i": 115,
+  "sec": "s15",
+  "sp": "Z",
+  "text": "How do you get so strong and still be so calm?"
+ },
+ {
+  "i": 116,
+  "sec": "s15",
+  "sp": "H",
+  "text": "When I was a kid, I only got strong when I got angry. That's scary. It's better to get strong because you want to protect someone."
+ },
+ {
+  "i": 117,
+  "sec": "s15",
+  "sp": "N",
+  "text": "That night, you think about it. Who would you protect?"
+ },
+ {
+  "i": 118,
+  "sec": "s15",
+  "sp": "N",
+  "text": "Your mom. Your best friend. The kid at school who gets picked on."
+ },
+ {
+  "i": 119,
+  "sec": "s15",
+  "sp": "N",
+  "text": "For the first time, you're not training to be cool. You're training for them."
+ },
+ {
+  "i": 120,
+  "sec": "s16",
+  "sp": "N",
+  "text": "Quick question. Who's your favorite teacher so far? Goku, Krillin, Vegeta, Piccolo, or Gohan?"
+ },
+ {
+  "i": 121,
+  "sec": "s16",
+  "sp": "N",
+  "text": "Vote in the comments. I'm guessing a lot of you picked the angry one."
+ },
+ {
+  "i": 122,
+  "sec": "s17",
+  "sp": "N",
+  "text": "Year four. A time machine appears in the sky with a pop. A young man with purple hair and a sword climbs out."
+ },
+ {
+  "i": 123,
+  "sec": "s17",
+  "sp": "T",
+  "text": "You're the kid Goku's training?"
+ },
+ {
+  "i": 124,
+  "sec": "s17",
+  "sp": "N",
+  "text": "That's Trunks. Vegeta's son. From the future."
+ },
+ {
+  "i": 125,
+  "sec": "s17",
+  "sp": "T",
+  "text": "Where I come from, things are... really bad. So I train every day like the world depends on it. Because it does."
+ },
+ {
+  "i": 126,
+  "sec": "s17",
+  "sp": "N",
+  "text": "He spars with you. With the sword. Swish. Swish. You dodge. Mostly."
+ },
+ {
+  "i": 127,
+  "sec": "s17",
+  "sp": "N",
+  "text": "He cuts your hoodie string clean in half."
+ },
+ {
+  "i": 128,
+  "sec": "s17",
+  "sp": "T",
+  "text": "Good. Next time, dodge earlier."
+ },
+ {
+  "i": 129,
+  "sec": "s17",
+  "sp": "Z",
+  "text": "Is everyone here terrifying?"
+ },
+ {
+  "i": 130,
+  "sec": "s17",
+  "sp": "N",
+  "text": "Power level, one hundred thousand."
+ },
+ {
+  "i": 131,
+  "sec": "s18",
+  "sp": "N",
+  "text": "Year five. You're training at fifty times gravity now. You can run in there."
+ },
+ {
+  "i": 132,
+  "sec": "s18",
+  "sp": "N",
+  "text": "Vegeta walks in. He looks at you. For the first time, he doesn't call you an insect right away."
+ },
+ {
+  "i": 133,
+  "sec": "s18",
+  "sp": "V",
+  "text": "Fight me. One round."
+ },
+ {
+  "i": 134,
+  "sec": "s18",
+  "sp": "N",
+  "text": "You fight. He's way faster. He knocks you down ten times."
+ },
+ {
+  "i": 135,
+  "sec": "s18",
+  "sp": "N",
+  "text": "You get up eleven."
+ },
+ {
+  "i": 136,
+  "sec": "s18",
+  "sp": "N",
+  "text": "And then you see it. A tiny opening. You punch."
+ },
+ {
+  "i": 137,
+  "sec": "s18",
+  "sp": "N",
+  "text": "Your fist touches his cheek. Just barely. But it touches."
+ },
+ {
+  "i": 138,
+  "sec": "s18",
+  "sp": "N",
+  "text": "The room goes silent. Goku's mouth falls open."
+ },
+ {
+  "i": 139,
+  "sec": "s18",
+  "sp": "V",
+  "text": "Hmph. Not bad... insect."
+ },
+ {
+  "i": 140,
+  "sec": "s18",
+  "sp": "N",
+  "text": "From Vegeta, that's basically a hug."
+ },
+ {
+  "i": 141,
+  "sec": "s19",
+  "sp": "N",
+  "text": "Year six. You push too hard. Two hundred times gravity. Way too fast."
+ },
+ {
+  "i": 142,
+  "sec": "s19",
+  "sp": "N",
+  "text": "Something in your leg goes pop. And you can't stand up."
+ },
+ {
+  "i": 143,
+  "sec": "s19",
+  "sp": "N",
+  "text": "Three months on crutches. No training. You watch everyone else get stronger."
+ },
+ {
+  "i": 144,
+  "sec": "s19",
+  "sp": "Z",
+  "text": "I'm falling behind. I'll never catch up."
+ },
+ {
+  "i": 145,
+  "sec": "s19",
+  "sp": "N",
+  "text": "Krillin visits every day with snacks. Gohan brings books. Even Piccolo stops by. He doesn't say anything. He just stands there. Which, for Piccolo, is a lot."
+ },
+ {
+  "i": 146,
+  "sec": "s19",
+  "sp": "G",
+  "text": "Hey. Resting is training too. Your body gets stronger when you let it heal."
+ },
+ {
+  "i": 147,
+  "sec": "s19",
+  "sp": "N",
+  "text": "And he's right. When the cast comes off, you're stronger than before you got hurt."
+ },
+ {
+  "i": 148,
+  "sec": "s20",
+  "sp": "N",
+  "text": "Year seven. Goku says every fighter needs their own move. Something nobody taught them."
+ },
+ {
+  "i": 149,
+  "sec": "s20",
+  "sp": "N",
+  "text": "You think about the yellow spark from month three. The lightning in your hair."
+ },
+ {
+  "i": 150,
+  "sec": "s20",
+  "sp": "N",
+  "text": "You put your hands together. You push everything you've got into one point."
+ },
+ {
+  "i": 151,
+  "sec": "s20",
+  "sp": "N",
+  "text": "And a yellow lightning beam shoots out of your hands. It splits a boulder in half and keeps going over the horizon."
+ },
+ {
+  "i": 152,
+  "sec": "s20",
+  "sp": "G",
+  "text": "WHOA! What's it called?"
+ },
+ {
+  "i": 153,
+  "sec": "s20",
+  "sp": "Z",
+  "text": "Uh... the Zap Beam?"
+ },
+ {
+  "i": 154,
+  "sec": "s20",
+  "sp": "G",
+  "text": "That's awesome!"
+ },
+ {
+  "i": 155,
+  "sec": "s20",
+  "sp": "N",
+  "text": "Power level, five million."
+ },
+ {
+  "i": 156,
+  "sec": "s21",
+  "sp": "N",
+  "text": "Quick question. Zap Beam is a pretty basic name. Can you come up with a better one?"
+ },
+ {
+  "i": 157,
+  "sec": "s21",
+  "sp": "N",
+  "text": "Best name in the comments gets used in part two."
+ },
+ {
+  "i": 158,
+  "sec": "s22",
+  "sp": "N",
+  "text": "Year nine. The World Martial Arts Tournament. Thousands of people in the stands."
+ },
+ {
+  "i": 159,
+  "sec": "s22",
+  "sp": "N",
+  "text": "You win your first fight in two seconds. Your second in four. The crowd starts chanting your name."
+ },
+ {
+  "i": 160,
+  "sec": "s22",
+  "sp": "N",
+  "text": "Semifinals. Your opponent walks out. Short. Bald. Six dots."
+ },
+ {
+  "i": 161,
+  "sec": "s22",
+  "sp": "K",
+  "text": "Hey buddy! Don't hold back, okay?"
+ },
+ {
+  "i": 162,
+  "sec": "s22",
+  "sp": "N",
+  "text": "You don't. You fight for nine minutes straight. Fists, kicks, beams, a destructo disc that misses your head by an inch."
+ },
+ {
+  "i": 163,
+  "sec": "s22",
+  "sp": "N",
+  "text": "In the end, you both fall out of the ring at the exact same moment."
+ },
+ {
+  "i": 164,
+  "sec": "s22",
+  "sp": "N",
+  "text": "The announcer doesn't know what to do. So you both lose. And you both laugh so hard you can't stand up."
+ },
+ {
+  "i": 165,
+  "sec": "s22",
+  "sp": "N",
+  "text": "Power level, thirty million."
+ },
+ {
+  "i": 166,
+  "sec": "s23",
+  "sp": "N",
+  "text": "Year ten. Day 3,650. 5 a.m."
+ },
+ {
+  "i": 167,
+  "sec": "s23",
+  "sp": "N",
+  "text": "You do one thousand push-ups. On one finger. At one hundred times gravity."
+ },
+ {
+  "i": 168,
+  "sec": "s23",
+  "sp": "N",
+  "text": "Goku points the little gadget at you one more time. It beeps. And beeps. And keeps climbing."
+ },
+ {
+  "i": 169,
+  "sec": "s23",
+  "sp": "N",
+  "text": "Fifty million."
+ },
+ {
+  "i": 170,
+  "sec": "s23",
+  "sp": "N",
+  "text": "Ten years ago, you were five chickens. Now you're as strong as Krillin. The strongest human on Earth."
+ },
+ {
+  "i": 171,
+  "sec": "s23",
+  "sp": "K",
+  "text": "Welcome to the club, buddy!"
+ },
+ {
+  "i": 172,
+  "sec": "s23",
+  "sp": "N",
+  "text": "But Goku isn't cheering this time. He's smiling. The way he smiles before a fight."
+ },
+ {
+  "i": 173,
+  "sec": "s23",
+  "sp": "G",
+  "text": "Okay. One last lesson. You and me. A real fight. Same place we met."
+ },
+ {
+  "i": 174,
+  "sec": "s24",
+  "sp": "N",
+  "text": "The canyon. Same rocks. Same road. Ten years later."
+ },
+ {
+  "i": 175,
+  "sec": "s24",
+  "sp": "N",
+  "text": "You stand on one side. Goku on the other. Krillin, Gohan, Piccolo, Vegeta and Trunks watch from a cliff."
+ },
+ {
+  "i": 176,
+  "sec": "s24",
+  "sp": "G",
+  "text": "Don't hold back. I won't."
+ },
+ {
+  "i": 177,
+  "sec": "s24",
+  "sp": "N",
+  "text": "You charge. The ground cracks under your feet."
+ },
+ {
+  "i": 178,
+  "sec": "s24",
+  "sp": "N",
+  "text": "Punch. Block. Kick. Dodge. You're moving so fast that the rocks around you explode."
+ },
+ {
+  "i": 179,
+  "sec": "s24",
+  "sp": "N",
+  "text": "You land a kick. A real one. Goku slides back twenty feet."
+ },
+ {
+  "i": 180,
+  "sec": "s24",
+  "sp": "G",
+  "text": "Ha! Now THAT'S what I'm talking about!"
+ },
+ {
+  "i": 181,
+  "sec": "s24",
+  "sp": "N",
+  "text": "Then his hair goes up. And turns gold. His eyes turn green. A golden fire roars around him."
+ },
+ {
+  "i": 182,
+  "sec": "s24",
+  "sp": "V",
+  "text": "Kakarot went Super Saiyan. Against the kid. Hmph. He respects him."
+ },
+ {
+  "i": 183,
+  "sec": "s24",
+  "sp": "N",
+  "text": "You don't back down. You put everything into one last attack. Ten years. Every push-up. Every fall. Every time you got up."
+ },
+ {
+  "i": 184,
+  "sec": "s24",
+  "sp": "Z",
+  "text": "ZAP... BEAM!"
+ },
+ {
+  "i": 185,
+  "sec": "s24",
+  "sp": "G",
+  "text": "KA... ME... HA... ME... HA!"
+ },
+ {
+  "i": 186,
+  "sec": "s24",
+  "sp": "N",
+  "text": "Yellow lightning hits blue light in the middle of the canyon. The sky goes white."
+ },
+ {
+  "i": 187,
+  "sec": "s24",
+  "sp": "N",
+  "text": "For one second, you push him back. One second."
+ },
+ {
+  "i": 188,
+  "sec": "s24",
+  "sp": "N",
+  "text": "Then the blue light grows. And you're flying."
+ },
+ {
+  "i": 189,
+  "sec": "s25",
+  "sp": "N",
+  "text": "You wake up on the ground. Everything hurts. Your hoodie is smoking."
+ },
+ {
+  "i": 190,
+  "sec": "s25",
+  "sp": "N",
+  "text": "You lost. Of course you lost. He's Goku."
+ },
+ {
+  "i": 191,
+  "sec": "s25",
+  "sp": "N",
+  "text": "A hand reaches down. Goku's hand. His hair is black again."
+ },
+ {
+  "i": 192,
+  "sec": "s25",
+  "sp": "G",
+  "text": "That was one of the best fights I've ever had."
+ },
+ {
+  "i": 193,
+  "sec": "s25",
+  "sp": "Z",
+  "text": "But I lost."
+ },
+ {
+  "i": 194,
+  "sec": "s25",
+  "sp": "G",
+  "text": "So? I lost tons of times. Remember? You didn't quit. Not on day three. Not when you got hurt. Not today."
+ },
+ {
+  "i": 195,
+  "sec": "s25",
+  "sp": "G",
+  "text": "That's why you're strong."
+ },
+ {
+  "i": 196,
+  "sec": "s25",
+  "sp": "N",
+  "text": "Vegeta turns away so nobody sees. But he's nodding."
+ },
+ {
+  "i": 197,
+  "sec": "s25",
+  "sp": "P",
+  "text": "Hmph. Not bad."
+ },
+ {
+  "i": 198,
+  "sec": "s25",
+  "sp": "N",
+  "text": "And Krillin is crying. Happy crying. He brought snacks."
+ },
+ {
+  "i": 199,
+  "sec": "s26",
+  "sp": "N",
+  "text": "So, what happens when a normal kid trains with Goku for ten years?"
+ },
+ {
+  "i": 200,
+  "sec": "s26",
+  "sp": "N",
+  "text": "You go from five to fifty million. You learn a move nobody taught you. You land a punch on Vegeta. You tie the strongest human on Earth."
+ },
+ {
+  "i": 201,
+  "sec": "s26",
+  "sp": "N",
+  "text": "And you still lose to Goku. But you get back up."
+ },
+ {
+  "i": 202,
+  "sec": "s26",
+  "sp": "N",
+  "text": "Check your guess in the comments. How close were you?"
+ },
+ {
+  "i": 203,
+  "sec": "s27",
+  "sp": "N",
+  "text": "That night, around a campfire, Goku looks up at the stars."
+ },
+ {
+  "i": 204,
+  "sec": "s27",
+  "sp": "G",
+  "text": "Hey. You know there are people out there way stronger than me, right?"
+ },
+ {
+  "i": 205,
+  "sec": "s27",
+  "sp": "Z",
+  "text": "Stronger than YOU?"
+ },
+ {
+  "i": 206,
+  "sec": "s27",
+  "sp": "G",
+  "text": "Yep. Wanna go meet them?"
+ },
+ {
+  "i": 207,
+  "sec": "s27",
+  "sp": "N",
+  "text": "Ten more years? In space? Against gods?"
+ },
+ {
+  "i": 208,
+  "sec": "s27",
+  "sp": "N",
+  "text": "Should you say yes? Tell me in the comments. And if you want part two, you know what to do."
+ }
+]
