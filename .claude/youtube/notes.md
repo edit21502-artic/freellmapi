@@ -109,3 +109,8 @@ script + titles, hook drafts, yt-viral competitor data. Videos and thumbnails ar
   через 10 лет сила > 50 млн (уровень Курилина), финальный бой с Гоку, Зап проигрывает.
 - HUD справа: POWER LEVEL вместо денег. Файлы: `.claude/youtube/archive/goku/`.
 - Риск: персонажи Dragon Ball под авторским правом; рисуем в своём стикмен-стиле, без аниме-звука, без "Dragon Ball" в названии.
+- Сделано: сценарий 28 сцен (~2540 слов), хук 84 STRONG, озвучка Gemini (3.8: N/Z/Goku/Krillin; 3.1: Vegeta/Trunks/Piccolo/Gohan + фикс строк 56,57,166), 16:04.
+  Голоса: Goku Fenrir, Krillin Sadachbia, Vegeta Alnilam, Trunks Zubenelgenubi, Piccolo Schedar, Gohan Umbriel.
+  Анимация: bg6.js (персонажи, гравитационная камера, арена, лучи, аура), shots/shots2/shots3.js. Новое: index.html `views` = ракурс на каждый отрезок 2-4 с (пользователь просил смену сцен каждые 2-4 с и разные ракурсы в боях/тренировках).
+  Название "What If Goku Trained You for 10 Years?" (100), обложка "5 → 50,000,000" (Figma, файл "Goku 10 years thumbnail").
+  Урок: align2 теряет строки с числами ("3,650", "5 a.m.") - писать числа цифрами в lines.json или добавлять в NUM.
