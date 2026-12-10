@@ -436,7 +436,7 @@ SS([141, 142, 143, 144, 145, 146, 147], (t, lt, i) => {
   } else {
     w = bedroom(t, "night") + rainDrops(t, 40, 0.25);
     w += `<rect x="560" y="700" width="700" height="160" rx="30" fill="#7fa8d8"/><rect x="560" y="640" width="200" height="90" rx="30" fill="#fff"/>`;
-    w += `<g transform="translate(700 690) rotate(-80)">${placed(0, 0, ZAP({ h: 260, expr: i === 147 ? "happy" : "sad", talk: talkAmt(t, "Z"), noShadow: true })).svg}</g><rect x="900" y="720" width="260" height="70" rx="30" fill="#fff" stroke="#ddd" stroke-width="6"/>`;
+    w += `<g transform="translate(700 690) rotate(-80)">${placed(0, 0, ZAP({ ...zapBuild(6), h: 260, expr: i === 147 ? "happy" : "sad", talk: talkAmt(t, "Z"), noShadow: true })).svg}</g><rect x="900" y="720" width="260" height="70" rx="30" fill="#fff" stroke="#ddd" stroke-width="6"/>`;
     if (i === 145) {
       const j = seg();
       w +=

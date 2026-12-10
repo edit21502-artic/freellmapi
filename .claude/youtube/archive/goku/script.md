@@ -12,7 +12,7 @@ N: And on the last day, you fight him. What happens?
 
 ## s01 the shortcut
 
-N: It's a normal Tuesday. You're walking home through the canyon shortcut, eating a sandwich.
+N: It's a normal Tuesday. You're walking home from school through the city, eating a sandwich.
 N: Then the ground shakes. Once. Twice.
 N: A shadow covers the sun. You look up. And up. And up.
 N: It's a monster. Purple, three stories tall, and it's looking right at your sandwich.
@@ -275,11 +275,11 @@ G: Okay. One last lesson. You and me. A real fight. Same place we met.
 
 ## s24 the final fight
 
-N: The canyon. Same rocks. Same road. Ten years later.
-N: You stand on one side. Goku on the other. Krillin, Gohan, Piccolo, Vegeta and Trunks watch from a cliff.
+N: The city. Same street. Same corner. Ten years later.
+N: You stand on one side. Goku on the other. Krillin, Gohan, Piccolo, Vegeta and Trunks watch from a rooftop.
 G: Don't hold back. I won't.
 N: You charge. The ground cracks under your feet.
-N: Punch. Block. Kick. Dodge. You're moving so fast that the rocks around you explode.
+N: Punch. Block. Kick. Dodge. You're moving so fast that the street around you explodes.
 N: You land a kick. A real one. Goku slides back twenty feet.
 G: Ha! Now THAT'S what I'm talking about!
 N: Then his hair goes up. And turns gold. His eyes turn green. A golden fire roars around him.
@@ -287,7 +287,7 @@ V: Kakarot went Super Saiyan. Against the kid. Hmph. He respects him.
 N: You don't back down. You put everything into one last attack. Ten years. Every push-up. Every fall. Every time you got up.
 Z: ZAP... BEAM!
 G: KA... ME... HA... ME... HA!
-N: Yellow lightning hits blue light in the middle of the canyon. The sky goes white.
+N: Yellow lightning hits blue light in the middle of the street. The sky goes white.
 N: For one second, you push him back. One second.
 N: Then the blue light grows. And you're flying.
 [ON SCREEN: wide canyon, two tiny fighters, friends on the cliff; charge, cracks; rapid fight with speed lines and impact stars; Goku slides back; Goku turns gold with a golden aura; Vegeta comment; beam struggle: yellow vs blue meeting in the middle, sparks; white flash; Zap flying backwards.]

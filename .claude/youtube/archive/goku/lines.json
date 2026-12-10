@@ -21,7 +21,7 @@
   "i": 3,
   "sec": "s01",
   "sp": "N",
-  "text": "It's a normal Tuesday. You're walking home through the canyon shortcut, eating a sandwich."
+  "text": "It's a normal Tuesday. You're walking home from school through the city, eating a sandwich."
  },
  {
   "i": 4,
@@ -1047,13 +1047,13 @@
   "i": 174,
   "sec": "s24",
   "sp": "N",
-  "text": "The canyon. Same rocks. Same road. Ten years later."
+  "text": "The city. Same street. Same corner. Ten years later."
  },
  {
   "i": 175,
   "sec": "s24",
   "sp": "N",
-  "text": "You stand on one side. Goku on the other. Krillin, Gohan, Piccolo, Vegeta and Trunks watch from a cliff."
+  "text": "You stand on one side. Goku on the other. Krillin, Gohan, Piccolo, Vegeta and Trunks watch from a rooftop."
  },
  {
   "i": 176,
@@ -1071,7 +1071,7 @@
   "i": 178,
   "sec": "s24",
   "sp": "N",
-  "text": "Punch. Block. Kick. Dodge. You're moving so fast that the rocks around you explode."
+  "text": "Punch. Block. Kick. Dodge. You're moving so fast that the street around you explodes."
  },
  {
   "i": 179,
@@ -1119,7 +1119,7 @@
   "i": 186,
   "sec": "s24",
   "sp": "N",
-  "text": "Yellow lightning hits blue light in the middle of the canyon. The sky goes white."
+  "text": "Yellow lightning hits blue light in the middle of the street. The sky goes white."
  },
  {
   "i": 187,

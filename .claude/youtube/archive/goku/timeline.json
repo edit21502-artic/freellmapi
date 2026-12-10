@@ -1,5 +1,5 @@
 {
-"T": 964.53,
+"T": 966.13,
 "lines": [
 {
 "i": 0,
@@ -175,79 +175,84 @@
 "i": 3,
 "sec": "s01",
 "sp": "N",
-"text": "It's a normal Tuesday. You're walking home through the canyon shortcut, eating a sandwich.",
+"text": "It's a normal Tuesday. You're walking home from school through the city, eating a sandwich.",
 "t0": 11.29,
-"t1": 15.03,
+"t1": 16.86,
 "words": [
 [
 "It's",
-0.08,
-0.2
+0.0,
+0.58
 ],
 [
 "a",
-0.2,
-0.26
+0.58,
+0.74
 ],
 [
 "normal",
-0.26,
-0.46
+0.74,
+1.2
 ],
 [
 "Tuesday.",
-0.46,
-0.78
+1.2,
+1.78
 ],
 [
 "You're",
-1.36,
-1.5
+2.26,
+2.44
 ],
 [
 "walking",
-1.5,
-1.74
+2.44,
+2.76
 ],
 [
 "home",
-1.74,
-1.98
+2.76,
+2.98
+],
+[
+"from",
+2.98,
+3.16
+],
+[
+"school",
+3.16,
+3.44
 ],
 [
 "through",
-1.98,
-2.16
+3.44,
+3.66
 ],
 [
 "the",
-2.16,
-2.28
+3.66,
+3.8
 ],
 [
-"canyon",
-2.28,
-2.48
-],
-[
-"shortcut,",
-2.48,
-2.9
+"city,",
+3.8,
+4.06
 ],
 [
 "eating",
-3.08,
-3.22
+4.36,
+4.56
 ],
 [
 "a",
-3.22,
-3.38
+4.56,
+4.8
 ],
 [
 "sandwich.",
-3.38,
-3.66
+4.8,
+5.22
 ]
 ]
 },
@@ -256,8 +261,8 @@
 "sec": "s01",
 "sp": "N",
 "text": "Then the ground shakes. Once. Twice.",
-"t0": 15.29,
-"t1": 18.0,
+"t0": 17.12,
+"t1": 19.83,
 "words": [
 [
 "Then",
@@ -296,8 +301,8 @@
 "sec": "s01",
 "sp": "N",
 "text": "A shadow covers the sun. You look up. And up. And up.",
-"t0": 18.26,
-"t1": 21.92,
+"t0": 20.09,
+"t1": 23.75,
 "words": [
 [
 "A",
@@ -366,8 +371,8 @@
 "sec": "s01",
 "sp": "N",
 "text": "It's a monster. Purple, three stories tall, and it's looking right at your sandwich.",
-"t0": 22.18,
-"t1": 27.17,
+"t0": 24.01,
+"t1": 29.0,
 "words": [
 [
 "It's",
@@ -446,8 +451,8 @@
 "sec": "s01",
 "sp": "Z",
 "text": "Okay. You can have it. You can have the whole sandwich!",
-"t0": 27.43,
-"t1": 30.49,
+"t0": 29.26,
+"t1": 32.32,
 "words": [
 [
 "Okay.",
@@ -511,8 +516,8 @@
 "sec": "s01",
 "sp": "N",
 "text": "The monster raises a fist the size of a bus.",
-"t0": 30.75,
-"t1": 33.47,
+"t0": 32.58,
+"t1": 35.3,
 "words": [
 [
 "The",
@@ -571,8 +576,8 @@
 "sec": "s02",
 "sp": "N",
 "text": "And then someone lands between you and the monster. Boom. A crater.",
-"t0": 34.62,
-"t1": 38.69,
+"t0": 36.45,
+"t1": 40.52,
 "words": [
 [
 "And",
@@ -641,8 +646,8 @@
 "sec": "s02",
 "sp": "N",
 "text": "Orange clothes. Spiky black hair. Arms like tree trunks.",
-"t0": 38.95,
-"t1": 42.56,
+"t0": 40.78,
+"t1": 44.39,
 "words": [
 [
 "Orange",
@@ -696,8 +701,8 @@
 "sec": "s02",
 "sp": "G",
 "text": "Hey, big guy! You picked the wrong kid to scare.",
-"t0": 42.82,
-"t1": 46.49,
+"t0": 44.65,
+"t1": 48.32,
 "words": [
 [
 "Hey,",
@@ -756,8 +761,8 @@
 "sec": "s02",
 "sp": "N",
 "text": "The monster swings. He catches the fist with one finger.",
-"t0": 46.75,
-"t1": 49.71,
+"t0": 48.58,
+"t1": 51.54,
 "words": [
 [
 "The",
@@ -816,8 +821,8 @@
 "sec": "s02",
 "sp": "N",
 "text": "One second. He flicks it, and the monster flies backwards.",
-"t0": 49.97,
-"t1": 52.98,
+"t0": 51.8,
+"t1": 54.81,
 "words": [
 [
 "One",
@@ -876,8 +881,8 @@
 "sec": "s02",
 "sp": "N",
 "text": "Two seconds. He cups his hands by his side. Blue light.",
-"t0": 53.24,
-"t1": 57.55,
+"t0": 55.07,
+"t1": 59.38,
 "words": [
 [
 "Two",
@@ -941,8 +946,8 @@
 "sec": "s02",
 "sp": "G",
 "text": "Ka... me... ha... me... HA!",
-"t0": 57.81,
-"t1": 61.64,
+"t0": 59.64,
+"t1": 63.47,
 "words": [
 [
 "Ka...",
@@ -976,8 +981,8 @@
 "sec": "s02",
 "sp": "N",
 "text": "Three seconds. The monster is a tiny dot in the sky. Then it's gone.",
-"t0": 61.9,
-"t1": 66.62,
+"t0": 63.73,
+"t1": 68.45,
 "words": [
 [
 "Three",
@@ -1056,8 +1061,8 @@
 "sec": "s02",
 "sp": "N",
 "text": "The whole fight took three seconds. Your sandwich isn't even cold.",
-"t0": 66.88,
-"t1": 72.22,
+"t0": 68.71,
+"t1": 74.05,
 "words": [
 [
 "The",
@@ -1121,8 +1126,8 @@
 "sec": "s03",
 "sp": "G",
 "text": "You okay, kid?",
-"t0": 73.47,
-"t1": 74.44,
+"t0": 75.3,
+"t1": 76.27,
 "words": [
 [
 "You",
@@ -1146,8 +1151,8 @@
 "sec": "s03",
 "sp": "Z",
 "text": "You... you just... with one finger!",
-"t0": 74.7,
-"t1": 77.96,
+"t0": 76.53,
+"t1": 79.79,
 "words": [
 [
 "You...",
@@ -1186,8 +1191,8 @@
 "sec": "s03",
 "sp": "G",
 "text": "Ha! That? That was a warm-up.",
-"t0": 78.22,
-"t1": 80.37,
+"t0": 80.05,
+"t1": 82.2,
 "words": [
 [
 "Ha!",
@@ -1226,8 +1231,8 @@
 "sec": "s03",
 "sp": "N",
 "text": "You've seen a lot of things. But you've never wanted anything this much.",
-"t0": 80.63,
-"t1": 85.61,
+"t0": 82.46,
+"t1": 87.44,
 "words": [
 [
 "You've",
@@ -1301,8 +1306,8 @@
 "sec": "s03",
 "sp": "Z",
 "text": "Train me. Please. I'll do anything.",
-"t0": 85.87,
-"t1": 88.65,
+"t0": 87.7,
+"t1": 90.48,
 "words": [
 [
 "Train",
@@ -1341,8 +1346,8 @@
 "sec": "s03",
 "sp": "N",
 "text": "Goku tilts his head. He pulls out a little gadget and points it at you. It beeps.",
-"t0": 88.91,
-"t1": 94.41,
+"t0": 90.74,
+"t1": 96.24,
 "words": [
 [
 "Goku",
@@ -1436,8 +1441,8 @@
 "sec": "s03",
 "sp": "N",
 "text": "Your power level. Five.",
-"t0": 94.67,
-"t1": 97.1,
+"t0": 96.5,
+"t1": 98.93,
 "words": [
 [
 "Your",
@@ -1466,8 +1471,8 @@
 "sec": "s03",
 "sp": "N",
 "text": "For comparison, an average adult is about five. A chicken is about one. So you're five chickens.",
-"t0": 97.36,
-"t1": 103.19,
+"t0": 99.19,
+"t1": 105.02,
 "words": [
 [
 "For",
@@ -1561,8 +1566,8 @@
 "sec": "s03",
 "sp": "G",
 "text": "Five, huh? That's great!",
-"t0": 103.45,
-"t1": 105.44,
+"t0": 105.28,
+"t1": 107.27,
 "words": [
 [
 "Five,",
@@ -1591,8 +1596,8 @@
 "sec": "s03",
 "sp": "Z",
 "text": "Great? It's terrible!",
-"t0": 105.7,
-"t1": 107.45,
+"t0": 107.53,
+"t1": 109.28,
 "words": [
 [
 "Great?",
@@ -1616,8 +1621,8 @@
 "sec": "s03",
 "sp": "G",
 "text": "Nope. It means you can only go up! Be here tomorrow at five a.m. We train for ten years.",
-"t0": 107.71,
-"t1": 114.4,
+"t0": 109.54,
+"t1": 116.23,
 "words": [
 [
 "Nope.",
@@ -1721,8 +1726,8 @@
 "sec": "s03",
 "sp": "Z",
 "text": "Ten years?",
-"t0": 114.66,
-"t1": 115.79,
+"t0": 116.49,
+"t1": 117.62,
 "words": [
 [
 "Ten",
@@ -1741,8 +1746,8 @@
 "sec": "s03",
 "sp": "G",
 "text": "You wanna get strong or not?",
-"t0": 116.05,
-"t1": 117.8,
+"t0": 117.88,
+"t1": 119.63,
 "words": [
 [
 "You",
@@ -1781,8 +1786,8 @@
 "sec": "s04",
 "sp": "N",
 "text": "Quick question before we start. If a normal kid trained with the strongest fighter alive for ten years, how strong do you think they'd get?",
-"t0": 118.55,
-"t1": 125.58,
+"t0": 120.38,
+"t1": 127.41,
 "words": [
 [
 "Quick",
@@ -1916,8 +1921,8 @@
 "sec": "s04",
 "sp": "N",
 "text": "Write your guess in the comments. A number. We'll check it at the end.",
-"t0": 125.84,
-"t1": 129.612,
+"t0": 127.67,
+"t1": 131.442,
 "words": [
 [
 "Write",
@@ -1996,8 +2001,8 @@
 "sec": "s05",
 "sp": "N",
 "text": "Day one. Five a.m. You show up. Goku is already doing push-ups. On one finger. He's at nine hundred.",
-"t0": 130.362,
-"t1": 137.452,
+"t0": 132.192,
+"t1": 139.282,
 "words": [
 [
 "Day",
@@ -2101,8 +2106,8 @@
 "sec": "s05",
 "sp": "G",
 "text": "Morning! Let's start easy. Ten push-ups.",
-"t0": 137.712,
-"t1": 140.402,
+"t0": 139.542,
+"t1": 142.232,
 "words": [
 [
 "Morning!",
@@ -2141,8 +2146,8 @@
 "sec": "s05",
 "sp": "N",
 "text": "You get down. You push. Your arms shake like spaghetti.",
-"t0": 140.662,
-"t1": 145.392,
+"t0": 142.492,
+"t1": 147.222,
 "words": [
 [
 "You",
@@ -2201,8 +2206,8 @@
 "sec": "s05",
 "sp": "N",
 "text": "You don't make it up. Not even once. You just lie there with your face in the dirt.",
-"t0": 145.652,
-"t1": 150.682,
+"t0": 147.482,
+"t1": 152.512,
 "words": [
 [
 "You",
@@ -2301,8 +2306,8 @@
 "sec": "s05",
 "sp": "Z",
 "text": "I think the ground is pulling extra hard today.",
-"t0": 150.942,
-"t1": 153.492,
+"t0": 152.772,
+"t1": 155.322,
 "words": [
 [
 "I",
@@ -2356,8 +2361,8 @@
 "sec": "s05",
 "sp": "G",
 "text": "Ha! That's okay. Everybody starts somewhere. Try again!",
-"t0": 153.752,
-"t1": 157.722,
+"t0": 155.582,
+"t1": 159.552,
 "words": [
 [
 "Ha!",
@@ -2406,8 +2411,8 @@
 "sec": "s05",
 "sp": "N",
 "text": "You try again. And again. Forty times. Zero push-ups.",
-"t0": 157.982,
-"t1": 162.932,
+"t0": 159.812,
+"t1": 164.762,
 "words": [
 [
 "You",
@@ -2461,8 +2466,8 @@
 "sec": "s05",
 "sp": "N",
 "text": "Goku never laughs at you. Not once. He just keeps saying the same thing.",
-"t0": 163.192,
-"t1": 167.932,
+"t0": 165.022,
+"t1": 169.762,
 "words": [
 [
 "Goku",
@@ -2541,8 +2546,8 @@
 "sec": "s05",
 "sp": "G",
 "text": "Again! You're closer than you were!",
-"t0": 168.192,
-"t1": 170.282,
+"t0": 170.022,
+"t1": 172.112,
 "words": [
 [
 "Again!",
@@ -2581,8 +2586,8 @@
 "sec": "s06",
 "sp": "N",
 "text": "Day two. Goku hands you a turtle shell backpack. It weighs forty pounds.",
-"t0": 171.032,
-"t1": 176.042,
+"t0": 172.862,
+"t1": 177.872,
 "words": [
 [
 "Day",
@@ -2656,8 +2661,8 @@
 "sec": "s06",
 "sp": "G",
 "text": "Wear this all day. Even when you sleep.",
-"t0": 176.302,
-"t1": 178.952,
+"t0": 178.132,
+"t1": 180.782,
 "words": [
 [
 "Wear",
@@ -2706,8 +2711,8 @@
 "sec": "s06",
 "sp": "N",
 "text": "Then he runs. Up a mountain. You follow. Kind of.",
-"t0": 179.212,
-"t1": 184.522,
+"t0": 181.042,
+"t1": 186.352,
 "words": [
 [
 "Then",
@@ -2766,8 +2771,8 @@
 "sec": "s06",
 "sp": "N",
 "text": "By noon, your legs stop working. By two, you're crawling. By sunset, you're asleep in a bush.",
-"t0": 184.782,
-"t1": 191.732,
+"t0": 186.612,
+"t1": 193.562,
 "words": [
 [
 "By",
@@ -2861,8 +2866,8 @@
 "sec": "s06",
 "sp": "N",
 "text": "Goku carries you home on one shoulder. Shell and all.",
-"t0": 191.992,
-"t1": 195.222,
+"t0": 193.822,
+"t1": 197.052,
 "words": [
 [
 "Goku",
@@ -2921,8 +2926,8 @@
 "sec": "s06",
 "sp": "Z",
 "text": "Is it day three yet?",
-"t0": 195.482,
-"t1": 197.152,
+"t0": 197.312,
+"t1": 198.982,
 "words": [
 [
 "Is",
@@ -2956,8 +2961,8 @@
 "sec": "s06",
 "sp": "G",
 "text": "Not yet! Tomorrow we do it twice!",
-"t0": 197.412,
-"t1": 200.102,
+"t0": 199.242,
+"t1": 201.932,
 "words": [
 [
 "Not",
@@ -3001,8 +3006,8 @@
 "sec": "s07",
 "sp": "N",
 "text": "Day three. Your whole body hurts. Even your eyebrow hurts.",
-"t0": 200.852,
-"t1": 205.382,
+"t0": 202.682,
+"t1": 207.212,
 "words": [
 [
 "Day",
@@ -3061,8 +3066,8 @@
 "sec": "s07",
 "sp": "N",
 "text": "You sit on a rock at sunset and you pack your bag. You're done. You're going home.",
-"t0": 205.642,
-"t1": 211.612,
+"t0": 207.472,
+"t1": 213.442,
 "words": [
 [
 "You",
@@ -3156,8 +3161,8 @@
 "sec": "s07",
 "sp": "N",
 "text": "And this is the moment. The one I told you about. You almost quit.",
-"t0": 211.872,
-"t1": 216.682,
+"t0": 213.702,
+"t1": 218.512,
 "words": [
 [
 "And",
@@ -3236,8 +3241,8 @@
 "sec": "s07",
 "sp": "N",
 "text": "Goku sits down next to you. He doesn't say anything at first. He just eats a rice ball. Then another. Then eleven more.",
-"t0": 216.942,
-"t1": 225.012,
+"t0": 218.772,
+"t1": 226.842,
 "words": [
 [
 "Goku",
@@ -3361,8 +3366,8 @@
 "sec": "s07",
 "sp": "G",
 "text": "You know, when I was little, I was tiny. Everybody was stronger than me.",
-"t0": 225.272,
-"t1": 230.042,
+"t0": 227.102,
+"t1": 231.872,
 "words": [
 [
 "You",
@@ -3441,8 +3446,8 @@
 "sec": "s07",
 "sp": "Z",
 "text": "You? No way.",
-"t0": 230.302,
-"t1": 232.832,
+"t0": 232.132,
+"t1": 234.662,
 "words": [
 [
 "You?",
@@ -3466,8 +3471,8 @@
 "sec": "s07",
 "sp": "G",
 "text": "Yep. I lost all the time. But every time I lost, I learned one thing. Then I got back up.",
-"t0": 233.092,
-"t1": 240.822,
+"t0": 234.922,
+"t1": 242.652,
 "words": [
 [
 "Yep.",
@@ -3576,8 +3581,8 @@
 "sec": "s07",
 "sp": "G",
 "text": "Being strong isn't about never falling down. It's about getting up one more time than you fall.",
-"t0": 241.082,
-"t1": 248.112,
+"t0": 242.912,
+"t1": 249.942,
 "words": [
 [
 "Being",
@@ -3671,8 +3676,8 @@
 "sec": "s07",
 "sp": "N",
 "text": "You look at your bag. You look at your shaking hands.",
-"t0": 248.372,
-"t1": 252.462,
+"t0": 250.202,
+"t1": 254.292,
 "words": [
 [
 "You",
@@ -3736,8 +3741,8 @@
 "sec": "s07",
 "sp": "N",
 "text": "And you unpack the bag.",
-"t0": 252.722,
-"t1": 255.332,
+"t0": 254.552,
+"t1": 257.162,
 "words": [
 [
 "And",
@@ -3771,8 +3776,8 @@
 "sec": "s08",
 "sp": "N",
 "text": "Week two. Day 14. 5 a.m.",
-"t0": 256.882,
-"t1": 259.392,
+"t0": 258.712,
+"t1": 261.222,
 "words": [
 [
 "Week",
@@ -3811,8 +3816,8 @@
 "sec": "s08",
 "sp": "N",
 "text": "You get down. You push. Your arms shake.",
-"t0": 259.652,
-"t1": 264.002,
+"t0": 261.482,
+"t1": 265.832,
 "words": [
 [
 "You",
@@ -3861,8 +3866,8 @@
 "sec": "s08",
 "sp": "N",
 "text": "And you go up. One push-up.",
-"t0": 264.262,
-"t1": 267.192,
+"t0": 266.092,
+"t1": 269.022,
 "words": [
 [
 "And",
@@ -3901,8 +3906,8 @@
 "sec": "s08",
 "sp": "G",
 "text": "YES! That's it! That's one!",
-"t0": 268.052,
-"t1": 269.842,
+"t0": 269.882,
+"t1": 271.672,
 "words": [
 [
 "YES!",
@@ -3936,8 +3941,8 @@
 "sec": "s08",
 "sp": "N",
 "text": "Goku cheers like you just won a world tournament. He picks you up and spins you around.",
-"t0": 270.102,
-"t1": 275.172,
+"t0": 271.932,
+"t1": 277.002,
 "words": [
 [
 "Goku",
@@ -4031,8 +4036,8 @@
 "sec": "s08",
 "sp": "N",
 "text": "Your power level goes from five to six. It's the best one point of your life.",
-"t0": 275.432,
-"t1": 280.902,
+"t0": 277.262,
+"t1": 282.732,
 "words": [
 [
 "Your",
@@ -4121,8 +4126,8 @@
 "sec": "s09",
 "sp": "N",
 "text": "Month one. A short bald guy walks up the hill with a bag of snacks. Six dots on his forehead.",
-"t0": 281.652,
-"t1": 287.502,
+"t0": 283.482,
+"t1": 289.332,
 "words": [
 [
 "Month",
@@ -4231,8 +4236,8 @@
 "sec": "s09",
 "sp": "K",
 "text": "So you're the new guy! I'm Krillin. Goku's best friend.",
-"t0": 287.762,
-"t1": 292.012,
+"t0": 289.592,
+"t1": 293.842,
 "words": [
 [
 "So",
@@ -4291,8 +4296,8 @@
 "sec": "s09",
 "sp": "Z",
 "text": "Are you strong too?",
-"t0": 292.272,
-"t1": 293.522,
+"t0": 294.102,
+"t1": 295.352,
 "words": [
 [
 "Are",
@@ -4321,8 +4326,8 @@
 "sec": "s09",
 "sp": "K",
 "text": "Me? I'm the strongest human on Earth. Which, around these guys, means I'm basically a snack.",
-"t0": 293.782,
-"t1": 299.332,
+"t0": 295.612,
+"t1": 301.162,
 "words": [
 [
 "Me?",
@@ -4411,8 +4416,8 @@
 "sec": "s09",
 "sp": "N",
 "text": "He offers to spar with you. Just a light one.",
-"t0": 299.592,
-"t1": 302.242,
+"t0": 301.422,
+"t1": 304.072,
 "words": [
 [
 "He",
@@ -4471,8 +4476,8 @@
 "sec": "s09",
 "sp": "N",
 "text": "He flicks your forehead. You fly sixty feet into a lake.",
-"t0": 302.502,
-"t1": 306.172,
+"t0": 304.332,
+"t1": 308.002,
 "words": [
 [
 "He",
@@ -4536,8 +4541,8 @@
 "sec": "s09",
 "sp": "K",
 "text": "Oops. Sorry! That was the light one!",
-"t0": 306.432,
-"t1": 309.402,
+"t0": 308.262,
+"t1": 311.232,
 "words": [
 [
 "Oops.",
@@ -4581,8 +4586,8 @@
 "sec": "s09",
 "sp": "N",
 "text": "Then he shows you his favorite move. A spinning disc of light that slices the top off a mountain like a cake.",
-"t0": 309.662,
-"t1": 315.892,
+"t0": 311.492,
+"t1": 317.722,
 "words": [
 [
 "Then",
@@ -4701,8 +4706,8 @@
 "sec": "s09",
 "sp": "K",
 "text": "Don't try that at home.",
-"t0": 316.152,
-"t1": 317.234,
+"t0": 317.982,
+"t1": 319.064,
 "words": [
 [
 "Don't",
@@ -4736,8 +4741,8 @@
 "sec": "s10",
 "sp": "N",
 "text": "Month three. Goku teaches you the most important thing. Not punching. Breathing.",
-"t0": 318.284,
-"t1": 323.814,
+"t0": 320.114,
+"t1": 325.644,
 "words": [
 [
 "Month",
@@ -4806,8 +4811,8 @@
 "sec": "s10",
 "sp": "G",
 "text": "Close your eyes. Feel the energy inside you. Everybody's got it. Even you.",
-"t0": 324.074,
-"t1": 330.824,
+"t0": 325.904,
+"t1": 332.654,
 "words": [
 [
 "Close",
@@ -4881,8 +4886,8 @@
 "sec": "s10",
 "sp": "N",
 "text": "You close your eyes. You feel nothing. Then you feel your stomach growling. Then... something warm.",
-"t0": 331.084,
-"t1": 339.434,
+"t0": 332.914,
+"t1": 341.264,
 "words": [
 [
 "You",
@@ -4971,8 +4976,8 @@
 "sec": "s10",
 "sp": "N",
 "text": "You open your hands. A tiny yellow spark floats there. Like a firefly.",
-"t0": 339.694,
-"t1": 344.964,
+"t0": 341.524,
+"t1": 346.794,
 "words": [
 [
 "You",
@@ -5046,8 +5051,8 @@
 "sec": "s10",
 "sp": "Z",
 "text": "Is that... me?",
-"t0": 345.224,
-"t1": 347.074,
+"t0": 347.054,
+"t1": 348.904,
 "words": [
 [
 "Is",
@@ -5071,8 +5076,8 @@
 "sec": "s10",
 "sp": "G",
 "text": "That's you! Told ya!",
-"t0": 347.334,
-"t1": 349.404,
+"t0": 349.164,
+"t1": 351.234,
 "words": [
 [
 "That's",
@@ -5101,8 +5106,8 @@
 "sec": "s10",
 "sp": "N",
 "text": "Power level thirty. Still weaker than a pony. But you're glowing.",
-"t0": 349.664,
-"t1": 353.694,
+"t0": 351.494,
+"t1": 355.524,
 "words": [
 [
 "Power",
@@ -5166,8 +5171,8 @@
 "sec": "s11",
 "sp": "N",
 "text": "Quick question. If you could learn just one move from Goku, what would it be? The beam? Flying? Eating thirteen rice balls?",
-"t0": 354.444,
-"t1": 361.834,
+"t0": 356.274,
+"t1": 363.664,
 "words": [
 [
 "Quick",
@@ -5286,8 +5291,8 @@
 "sec": "s11",
 "sp": "N",
 "text": "Tell me in the comments.",
-"t0": 362.094,
-"t1": 363.124,
+"t0": 363.924,
+"t1": 364.954,
 "words": [
 [
 "Tell",
@@ -5321,8 +5326,8 @@
 "sec": "s12",
 "sp": "N",
 "text": "Year one. Goku shows you a round white capsule ship in a field.",
-"t0": 363.874,
-"t1": 369.364,
+"t0": 365.704,
+"t1": 371.194,
 "words": [
 [
 "Year",
@@ -5396,8 +5401,8 @@
 "sec": "s12",
 "sp": "G",
 "text": "This is where the real training starts. The gravity room!",
-"t0": 369.624,
-"t1": 373.874,
+"t0": 371.454,
+"t1": 375.704,
 "words": [
 [
 "This",
@@ -5456,8 +5461,8 @@
 "sec": "s12",
 "sp": "N",
 "text": "Inside, there's a big dial. Goku turns it to ten. Ten times Earth's gravity.",
-"t0": 374.134,
-"t1": 380.644,
+"t0": 375.964,
+"t1": 382.474,
 "words": [
 [
 "Inside,",
@@ -5536,8 +5541,8 @@
 "sec": "s12",
 "sp": "N",
 "text": "You go flat. Like a pancake. Your cheeks touch the floor.",
-"t0": 380.904,
-"t1": 385.834,
+"t0": 382.734,
+"t1": 387.664,
 "words": [
 [
 "You",
@@ -5601,8 +5606,8 @@
 "sec": "s12",
 "sp": "N",
 "text": "Here's a real fact. At ten times gravity, a kid who weighs eighty pounds would weigh eight hundred. Fighter pilots pass out at about nine.",
-"t0": 386.094,
-"t1": 394.684,
+"t0": 387.924,
+"t1": 396.514,
 "words": [
 [
 "Here's",
@@ -5736,8 +5741,8 @@
 "sec": "s12",
 "sp": "N",
 "text": "Goku turns it up to one hundred. And does jumping jacks.",
-"t0": 394.944,
-"t1": 398.734,
+"t0": 396.774,
+"t1": 400.564,
 "words": [
 [
 "Goku",
@@ -5801,8 +5806,8 @@
 "sec": "s12",
 "sp": "G",
 "text": "Feels good, right?",
-"t0": 398.994,
-"t1": 400.164,
+"t0": 400.824,
+"t1": 401.994,
 "words": [
 [
 "Feels",
@@ -5826,8 +5831,8 @@
 "sec": "s12",
 "sp": "Z",
 "text": "I can't feel my face.",
-"t0": 400.424,
-"t1": 402.154,
+"t0": 402.254,
+"t1": 403.984,
 "words": [
 [
 "I",
@@ -5861,8 +5866,8 @@
 "sec": "s12",
 "sp": "N",
 "text": "For three weeks, you just try to stand up. Then one day, you do. Then you walk. Then you jog.",
-"t0": 402.414,
-"t1": 410.564,
+"t0": 404.244,
+"t1": 412.394,
 "words": [
 [
 "For",
@@ -5971,8 +5976,8 @@
 "sec": "s12",
 "sp": "N",
 "text": "Power level, five hundred.",
-"t0": 410.824,
-"t1": 411.794,
+"t0": 412.654,
+"t1": 413.624,
 "words": [
 [
 "Power",
@@ -6001,8 +6006,8 @@
 "sec": "s13",
 "sp": "N",
 "text": "Then the door slides open. A man with hair like a black flame. Arms crossed. Frowning so hard his eyebrows touch.",
-"t0": 412.544,
-"t1": 421.214,
+"t0": 414.374,
+"t1": 423.044,
 "words": [
 [
 "Then",
@@ -6116,8 +6121,8 @@
 "sec": "s13",
 "sp": "V",
 "text": "Kakarot. Why is there an insect in my gravity room?",
-"t0": 421.474,
-"t1": 426.404,
+"t0": 423.304,
+"t1": 428.234,
 "words": [
 [
 "Kakarot.",
@@ -6176,8 +6181,8 @@
 "sec": "s13",
 "sp": "G",
 "text": "Hey Vegeta! This is my student!",
-"t0": 426.664,
-"t1": 429.174,
+"t0": 428.494,
+"t1": 431.004,
 "words": [
 [
 "Hey",
@@ -6216,8 +6221,8 @@
 "sec": "s13",
 "sp": "V",
 "text": "Your student? His power level is a joke. I've stepped on stronger bugs.",
-"t0": 429.434,
-"t1": 435.644,
+"t0": 431.264,
+"t1": 437.474,
 "words": [
 [
 "Your",
@@ -6291,8 +6296,8 @@
 "sec": "s13",
 "sp": "N",
 "text": "Vegeta turns the dial to one hundred fifty. Just to show off. Then he does push-ups. On his thumbs.",
-"t0": 435.904,
-"t1": 443.094,
+"t0": 437.734,
+"t1": 444.924,
 "words": [
 [
 "Vegeta",
@@ -6396,8 +6401,8 @@
 "sec": "s13",
 "sp": "V",
 "text": "Stay out of my way, insect.",
-"t0": 443.354,
-"t1": 446.204,
+"t0": 445.184,
+"t1": 448.034,
 "words": [
 [
 "Stay",
@@ -6436,8 +6441,8 @@
 "sec": "s13",
 "sp": "N",
 "text": "And that's how you meet the proudest man in the universe.",
-"t0": 446.464,
-"t1": 449.234,
+"t0": 448.294,
+"t1": 451.064,
 "words": [
 [
 "And",
@@ -6501,8 +6506,8 @@
 "sec": "s13",
 "sp": "Z",
 "text": "He seems nice.",
-"t0": 449.494,
-"t1": 450.824,
+"t0": 451.324,
+"t1": 452.654,
 "words": [
 [
 "He",
@@ -6526,8 +6531,8 @@
 "sec": "s13",
 "sp": "G",
 "text": "He is! Deep down. Really deep down.",
-"t0": 451.084,
-"t1": 455.454,
+"t0": 452.914,
+"t1": 457.284,
 "words": [
 [
 "He",
@@ -6571,8 +6576,8 @@
 "sec": "s14",
 "sp": "N",
 "text": "Year two. Goku says you need a different teacher for a while. A tall green man with a white cape and a turban.",
-"t0": 456.204,
-"t1": 463.914,
+"t0": 458.034,
+"t1": 465.744,
 "words": [
 [
 "Year",
@@ -6696,8 +6701,8 @@
 "sec": "s14",
 "sp": "P",
 "text": "Hmph. So this is the one.",
-"t0": 464.174,
-"t1": 465.984,
+"t0": 466.004,
+"t1": 467.814,
 "words": [
 [
 "Hmph.",
@@ -6736,8 +6741,8 @@
 "sec": "s14",
 "sp": "N",
 "text": "That's Piccolo. He doesn't smile. Ever. Some people think he can't.",
-"t0": 466.244,
-"t1": 472.454,
+"t0": 468.074,
+"t1": 474.284,
 "words": [
 [
 "That's",
@@ -6801,8 +6806,8 @@
 "sec": "s14",
 "sp": "P",
 "text": "Goku is too nice. I'm not. You'll survive in the wilderness for six months. Alone.",
-"t0": 472.714,
-"t1": 480.644,
+"t0": 474.544,
+"t1": 482.474,
 "words": [
 [
 "Goku",
@@ -6886,8 +6891,8 @@
 "sec": "s14",
 "sp": "Z",
 "text": "Six months? What do I eat?",
-"t0": 480.904,
-"t1": 483.774,
+"t0": 482.734,
+"t1": 485.604,
 "words": [
 [
 "Six",
@@ -6926,8 +6931,8 @@
 "sec": "s14",
 "sp": "P",
 "text": "Figure it out.",
-"t0": 484.034,
-"t1": 485.554,
+"t0": 485.864,
+"t1": 487.384,
 "words": [
 [
 "Figure",
@@ -6951,8 +6956,8 @@
 "sec": "s14",
 "sp": "N",
 "text": "He drops you in a valley with dinosaurs, thunderstorms and one very rude pterodactyl.",
-"t0": 485.814,
-"t1": 492.004,
+"t0": 487.644,
+"t1": 493.834,
 "words": [
 [
 "He",
@@ -7031,8 +7036,8 @@
 "sec": "s14",
 "sp": "N",
 "text": "You learn to dodge. You learn to hide. You learn that dinosaurs really don't like being poked.",
-"t0": 492.264,
-"t1": 497.994,
+"t0": 494.094,
+"t1": 499.824,
 "words": [
 [
 "You",
@@ -7126,8 +7131,8 @@
 "sec": "s14",
 "sp": "N",
 "text": "Six months later, you walk out. Taller. Faster. Power level, two thousand.",
-"t0": 498.254,
-"t1": 504.384,
+"t0": 500.084,
+"t1": 506.214,
 "words": [
 [
 "Six",
@@ -7196,8 +7201,8 @@
 "sec": "s14",
 "sp": "P",
 "text": "Not bad. Don't let it go to your head.",
-"t0": 504.644,
-"t1": 509.164,
+"t0": 506.474,
+"t1": 510.994,
 "words": [
 [
 "Not",
@@ -7251,8 +7256,8 @@
 "sec": "s15",
 "sp": "N",
 "text": "Then you meet Piccolo's first student. Goku's son. Gohan.",
-"t0": 509.914,
-"t1": 514.104,
+"t0": 511.744,
+"t1": 515.934,
 "words": [
 [
 "Then",
@@ -7306,8 +7311,8 @@
 "sec": "s15",
 "sp": "N",
 "text": "Glasses, a backpack full of books, and the kindest face you've ever seen. He's also secretly one of the strongest people alive.",
-"t0": 514.364,
-"t1": 522.374,
+"t0": 516.194,
+"t1": 524.204,
 "words": [
 [
 "Glasses,",
@@ -7426,8 +7431,8 @@
 "sec": "s15",
 "sp": "H",
 "text": "Dad told me about you! He says you never quit.",
-"t0": 522.634,
-"t1": 526.314,
+"t0": 524.464,
+"t1": 528.144,
 "words": [
 [
 "Dad",
@@ -7486,8 +7491,8 @@
 "sec": "s15",
 "sp": "Z",
 "text": "How do you get so strong and still be so calm?",
-"t0": 526.574,
-"t1": 530.664,
+"t0": 528.404,
+"t1": 532.494,
 "words": [
 [
 "How",
@@ -7551,8 +7556,8 @@
 "sec": "s15",
 "sp": "H",
 "text": "When I was a kid, I only got strong when I got angry. That's scary. It's better to get strong because you want to protect someone.",
-"t0": 530.924,
-"t1": 540.194,
+"t0": 532.754,
+"t1": 542.024,
 "words": [
 [
 "When",
@@ -7691,8 +7696,8 @@
 "sec": "s15",
 "sp": "N",
 "text": "That night, you think about it. Who would you protect?",
-"t0": 540.454,
-"t1": 543.864,
+"t0": 542.284,
+"t1": 545.694,
 "words": [
 [
 "That",
@@ -7751,8 +7756,8 @@
 "sec": "s15",
 "sp": "N",
 "text": "Your mom. Your best friend. The kid at school who gets picked on.",
-"t0": 544.124,
-"t1": 548.054,
+"t0": 545.954,
+"t1": 549.884,
 "words": [
 [
 "Your",
@@ -7826,8 +7831,8 @@
 "sec": "s15",
 "sp": "N",
 "text": "For the first time, you're not training to be cool. You're training for them.",
-"t0": 548.314,
-"t1": 553.024,
+"t0": 550.144,
+"t1": 554.854,
 "words": [
 [
 "For",
@@ -7906,8 +7911,8 @@
 "sec": "s16",
 "sp": "N",
 "text": "Quick question. Who's your favorite teacher so far? Goku, Krillin, Vegeta, Piccolo, or Gohan?",
-"t0": 553.774,
-"t1": 559.744,
+"t0": 555.604,
+"t1": 561.574,
 "words": [
 [
 "Quick",
@@ -7986,8 +7991,8 @@
 "sec": "s16",
 "sp": "N",
 "text": "Vote in the comments. I'm guessing a lot of you picked the angry one.",
-"t0": 560.004,
-"t1": 563.914,
+"t0": 561.834,
+"t1": 565.744,
 "words": [
 [
 "Vote",
@@ -8066,8 +8071,8 @@
 "sec": "s17",
 "sp": "N",
 "text": "Year four. A time machine appears in the sky with a pop. A young man with purple hair and a sword climbs out.",
-"t0": 564.664,
-"t1": 571.454,
+"t0": 566.494,
+"t1": 573.284,
 "words": [
 [
 "Year",
@@ -8191,8 +8196,8 @@
 "sec": "s17",
 "sp": "T",
 "text": "You're the kid Goku's training?",
-"t0": 571.714,
-"t1": 573.704,
+"t0": 573.544,
+"t1": 575.534,
 "words": [
 [
 "You're",
@@ -8226,8 +8231,8 @@
 "sec": "s17",
 "sp": "N",
 "text": "That's Trunks. Vegeta's son. From the future.",
-"t0": 573.964,
-"t1": 577.894,
+"t0": 575.794,
+"t1": 579.724,
 "words": [
 [
 "That's",
@@ -8271,8 +8276,8 @@
 "sec": "s17",
 "sp": "T",
 "text": "Where I come from, things are... really bad. So I train every day like the world depends on it. Because it does.",
-"t0": 578.154,
-"t1": 587.924,
+"t0": 579.984,
+"t1": 589.754,
 "words": [
 [
 "Where",
@@ -8391,8 +8396,8 @@
 "sec": "s17",
 "sp": "N",
 "text": "He spars with you. With the sword. Swish. Swish. You dodge. Mostly.",
-"t0": 588.184,
-"t1": 593.694,
+"t0": 590.014,
+"t1": 595.524,
 "words": [
 [
 "He",
@@ -8461,8 +8466,8 @@
 "sec": "s17",
 "sp": "N",
 "text": "He cuts your hoodie string clean in half.",
-"t0": 593.954,
-"t1": 596.284,
+"t0": 595.784,
+"t1": 598.114,
 "words": [
 [
 "He",
@@ -8511,8 +8516,8 @@
 "sec": "s17",
 "sp": "T",
 "text": "Good. Next time, dodge earlier.",
-"t0": 596.544,
-"t1": 600.364,
+"t0": 598.374,
+"t1": 602.194,
 "words": [
 [
 "Good.",
@@ -8546,8 +8551,8 @@
 "sec": "s17",
 "sp": "Z",
 "text": "Is everyone here terrifying?",
-"t0": 600.624,
-"t1": 602.154,
+"t0": 602.454,
+"t1": 603.984,
 "words": [
 [
 "Is",
@@ -8576,8 +8581,8 @@
 "sec": "s17",
 "sp": "N",
 "text": "Power level, one hundred thousand.",
-"t0": 602.414,
-"t1": 603.284,
+"t0": 604.244,
+"t1": 605.114,
 "words": [
 [
 "Power",
@@ -8611,8 +8616,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "Year five. You're training at fifty times gravity now. You can run in there.",
-"t0": 604.034,
-"t1": 609.024,
+"t0": 605.864,
+"t1": 610.854,
 "words": [
 [
 "Year",
@@ -8691,8 +8696,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "Vegeta walks in. He looks at you. For the first time, he doesn't call you an insect right away.",
-"t0": 609.284,
-"t1": 615.394,
+"t0": 611.114,
+"t1": 617.224,
 "words": [
 [
 "Vegeta",
@@ -8796,8 +8801,8 @@
 "sec": "s18",
 "sp": "V",
 "text": "Fight me. One round.",
-"t0": 615.654,
-"t1": 618.874,
+"t0": 617.484,
+"t1": 620.704,
 "words": [
 [
 "Fight",
@@ -8826,8 +8831,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "You fight. He's way faster. He knocks you down ten times.",
-"t0": 619.134,
-"t1": 623.684,
+"t0": 620.964,
+"t1": 625.514,
 "words": [
 [
 "You",
@@ -8891,8 +8896,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "You get up eleven.",
-"t0": 623.944,
-"t1": 625.334,
+"t0": 625.774,
+"t1": 627.164,
 "words": [
 [
 "You",
@@ -8921,8 +8926,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "And then you see it. A tiny opening. You punch.",
-"t0": 625.594,
-"t1": 629.944,
+"t0": 627.424,
+"t1": 631.774,
 "words": [
 [
 "And",
@@ -8981,8 +8986,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "Your fist touches his cheek. Just barely. But it touches.",
-"t0": 630.204,
-"t1": 634.034,
+"t0": 632.034,
+"t1": 635.864,
 "words": [
 [
 "Your",
@@ -9041,8 +9046,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "The room goes silent. Goku's mouth falls open.",
-"t0": 634.294,
-"t1": 638.164,
+"t0": 636.124,
+"t1": 639.994,
 "words": [
 [
 "The",
@@ -9091,8 +9096,8 @@
 "sec": "s18",
 "sp": "V",
 "text": "Hmph. Not bad... insect.",
-"t0": 638.424,
-"t1": 642.724,
+"t0": 640.254,
+"t1": 644.554,
 "words": [
 [
 "Hmph.",
@@ -9121,8 +9126,8 @@
 "sec": "s18",
 "sp": "N",
 "text": "From Vegeta, that's basically a hug.",
-"t0": 642.984,
-"t1": 645.596,
+"t0": 644.814,
+"t1": 647.426,
 "words": [
 [
 "From",
@@ -9161,8 +9166,8 @@
 "sec": "s19",
 "sp": "N",
 "text": "Year six. You push too hard. Two hundred times gravity. Way too fast.",
-"t0": 646.846,
-"t1": 650.556,
+"t0": 648.676,
+"t1": 652.386,
 "words": [
 [
 "Year",
@@ -9236,8 +9241,8 @@
 "sec": "s19",
 "sp": "N",
 "text": "Something in your leg goes pop. And you can't stand up.",
-"t0": 650.816,
-"t1": 653.766,
+"t0": 652.646,
+"t1": 655.596,
 "words": [
 [
 "Something",
@@ -9301,8 +9306,8 @@
 "sec": "s19",
 "sp": "N",
 "text": "Three months on crutches. No training. You watch everyone else get stronger.",
-"t0": 654.026,
-"t1": 657.816,
+"t0": 655.856,
+"t1": 659.646,
 "words": [
 [
 "Three",
@@ -9371,8 +9376,8 @@
 "sec": "s19",
 "sp": "Z",
 "text": "I'm falling behind. I'll never catch up.",
-"t0": 658.076,
-"t1": 660.666,
+"t0": 659.906,
+"t1": 662.496,
 "words": [
 [
 "I'm",
@@ -9416,8 +9421,8 @@
 "sec": "s19",
 "sp": "N",
 "text": "Krillin visits every day with snacks. Gohan brings books. Even Piccolo stops by. He doesn't say anything. He just stands there. Which, for Piccolo, is a lot.",
-"t0": 660.926,
-"t1": 670.296,
+"t0": 662.756,
+"t1": 672.126,
 "words": [
 [
 "Krillin",
@@ -9561,8 +9566,8 @@
 "sec": "s19",
 "sp": "G",
 "text": "Hey. Resting is training too. Your body gets stronger when you let it heal.",
-"t0": 670.556,
-"t1": 675.006,
+"t0": 672.386,
+"t1": 676.836,
 "words": [
 [
 "Hey.",
@@ -9641,8 +9646,8 @@
 "sec": "s19",
 "sp": "N",
 "text": "And he's right. When the cast comes off, you're stronger than before you got hurt.",
-"t0": 675.266,
-"t1": 678.896,
+"t0": 677.096,
+"t1": 680.726,
 "words": [
 [
 "And",
@@ -9726,8 +9731,8 @@
 "sec": "s20",
 "sp": "N",
 "text": "Year seven. Goku says every fighter needs their own move. Something nobody taught them.",
-"t0": 679.646,
-"t1": 685.116,
+"t0": 681.476,
+"t1": 686.946,
 "words": [
 [
 "Year",
@@ -9806,8 +9811,8 @@
 "sec": "s20",
 "sp": "N",
 "text": "You think about the yellow spark from month three. The lightning in your hair.",
-"t0": 685.376,
-"t1": 688.646,
+"t0": 687.206,
+"t1": 690.476,
 "words": [
 [
 "You",
@@ -9886,8 +9891,8 @@
 "sec": "s20",
 "sp": "N",
 "text": "You put your hands together. You push everything you've got into one point.",
-"t0": 688.906,
-"t1": 692.456,
+"t0": 690.736,
+"t1": 694.286,
 "words": [
 [
 "You",
@@ -9961,8 +9966,8 @@
 "sec": "s20",
 "sp": "N",
 "text": "And a yellow lightning beam shoots out of your hands. It splits a boulder in half and keeps going over the horizon.",
-"t0": 692.716,
-"t1": 698.286,
+"t0": 694.546,
+"t1": 700.116,
 "words": [
 [
 "And",
@@ -10081,8 +10086,8 @@
 "sec": "s20",
 "sp": "G",
 "text": "WHOA! What's it called?",
-"t0": 698.546,
-"t1": 699.716,
+"t0": 700.376,
+"t1": 701.546,
 "words": [
 [
 "WHOA!",
@@ -10111,8 +10116,8 @@
 "sec": "s20",
 "sp": "Z",
 "text": "Uh... the Zap Beam?",
-"t0": 699.976,
-"t1": 701.646,
+"t0": 701.806,
+"t1": 703.476,
 "words": [
 [
 "Uh...",
@@ -10141,8 +10146,8 @@
 "sec": "s20",
 "sp": "G",
 "text": "That's awesome!",
-"t0": 701.906,
-"t1": 703.216,
+"t0": 703.736,
+"t1": 705.046,
 "words": [
 [
 "That's",
@@ -10161,8 +10166,8 @@
 "sec": "s20",
 "sp": "N",
 "text": "Power level, five million.",
-"t0": 703.476,
-"t1": 705.236,
+"t0": 705.306,
+"t1": 707.066,
 "words": [
 [
 "Power",
@@ -10191,8 +10196,8 @@
 "sec": "s21",
 "sp": "N",
 "text": "Quick question. Zap Beam is a pretty basic name. Can you come up with a better one?",
-"t0": 705.986,
-"t1": 710.286,
+"t0": 707.816,
+"t1": 712.116,
 "words": [
 [
 "Quick",
@@ -10286,8 +10291,8 @@
 "sec": "s21",
 "sp": "N",
 "text": "Best name in the comments gets used in part two.",
-"t0": 710.546,
-"t1": 713.076,
+"t0": 712.376,
+"t1": 714.906,
 "words": [
 [
 "Best",
@@ -10346,8 +10351,8 @@
 "sec": "s22",
 "sp": "N",
 "text": "Year nine. The World Martial Arts Tournament. Thousands of people in the stands.",
-"t0": 713.826,
-"t1": 718.496,
+"t0": 715.656,
+"t1": 720.326,
 "words": [
 [
 "Year",
@@ -10421,8 +10426,8 @@
 "sec": "s22",
 "sp": "N",
 "text": "You win your first fight in two seconds. Your second in four. The crowd starts chanting your name.",
-"t0": 718.756,
-"t1": 724.366,
+"t0": 720.586,
+"t1": 726.196,
 "words": [
 [
 "You",
@@ -10521,8 +10526,8 @@
 "sec": "s22",
 "sp": "N",
 "text": "Semifinals. Your opponent walks out. Short. Bald. Six dots.",
-"t0": 724.626,
-"t1": 729.976,
+"t0": 726.456,
+"t1": 731.806,
 "words": [
 [
 "Semifinals.",
@@ -10576,8 +10581,8 @@
 "sec": "s22",
 "sp": "K",
 "text": "Hey buddy! Don't hold back, okay?",
-"t0": 730.236,
-"t1": 732.666,
+"t0": 732.066,
+"t1": 734.496,
 "words": [
 [
 "Hey",
@@ -10616,8 +10621,8 @@
 "sec": "s22",
 "sp": "N",
 "text": "You don't. You fight for nine minutes straight. Fists, kicks, beams, a destructo disc that misses your head by an inch.",
-"t0": 732.926,
-"t1": 740.276,
+"t0": 734.756,
+"t1": 742.106,
 "words": [
 [
 "You",
@@ -10731,8 +10736,8 @@
 "sec": "s22",
 "sp": "N",
 "text": "In the end, you both fall out of the ring at the exact same moment.",
-"t0": 740.536,
-"t1": 743.966,
+"t0": 742.366,
+"t1": 745.796,
 "words": [
 [
 "In",
@@ -10816,8 +10821,8 @@
 "sec": "s22",
 "sp": "N",
 "text": "The announcer doesn't know what to do. So you both lose. And you both laugh so hard you can't stand up.",
-"t0": 744.226,
-"t1": 750.036,
+"t0": 746.056,
+"t1": 751.866,
 "words": [
 [
 "The",
@@ -10931,8 +10936,8 @@
 "sec": "s22",
 "sp": "N",
 "text": "Power level, thirty million.",
-"t0": 750.296,
-"t1": 752.066,
+"t0": 752.126,
+"t1": 753.896,
 "words": [
 [
 "Power",
@@ -10961,8 +10966,8 @@
 "sec": "s23",
 "sp": "N",
 "text": "Year ten. Day 3,650. 5 a.m.",
-"t0": 753.216,
-"t1": 759.666,
+"t0": 755.046,
+"t1": 761.496,
 "words": [
 [
 "Year",
@@ -11001,8 +11006,8 @@
 "sec": "s23",
 "sp": "N",
 "text": "You do one thousand push-ups. On one finger. At one hundred times gravity.",
-"t0": 759.926,
-"t1": 765.156,
+"t0": 761.756,
+"t1": 766.986,
 "words": [
 [
 "You",
@@ -11076,8 +11081,8 @@
 "sec": "s23",
 "sp": "N",
 "text": "Goku points the little gadget at you one more time. It beeps. And beeps. And keeps climbing.",
-"t0": 765.416,
-"t1": 771.926,
+"t0": 767.246,
+"t1": 773.756,
 "words": [
 [
 "Goku",
@@ -11171,8 +11176,8 @@
 "sec": "s23",
 "sp": "N",
 "text": "Fifty million.",
-"t0": 772.186,
-"t1": 772.916,
+"t0": 774.016,
+"t1": 774.746,
 "words": [
 [
 "Fifty",
@@ -11191,8 +11196,8 @@
 "sec": "s23",
 "sp": "N",
 "text": "Ten years ago, you were five chickens. Now you're as strong as Krillin. The strongest human on Earth.",
-"t0": 773.176,
-"t1": 779.526,
+"t0": 775.006,
+"t1": 781.356,
 "words": [
 [
 "Ten",
@@ -11291,8 +11296,8 @@
 "sec": "s23",
 "sp": "K",
 "text": "Welcome to the club, buddy!",
-"t0": 780.386,
-"t1": 782.176,
+"t0": 782.216,
+"t1": 784.006,
 "words": [
 [
 "Welcome",
@@ -11326,8 +11331,8 @@
 "sec": "s23",
 "sp": "N",
 "text": "But Goku isn't cheering this time. He's smiling. The way he smiles before a fight.",
-"t0": 782.436,
-"t1": 787.846,
+"t0": 784.266,
+"t1": 789.676,
 "words": [
 [
 "But",
@@ -11411,8 +11416,8 @@
 "sec": "s23",
 "sp": "G",
 "text": "Okay. One last lesson. You and me. A real fight. Same place we met.",
-"t0": 788.106,
-"t1": 795.336,
+"t0": 789.936,
+"t1": 797.166,
 "words": [
 [
 "Okay.",
@@ -11490,54 +11495,54 @@
 "i": 174,
 "sec": "s24",
 "sp": "N",
-"text": "The canyon. Same rocks. Same road. Ten years later.",
-"t0": 796.086,
-"t1": 801.196,
+"text": "The city. Same street. Same corner. Ten years later.",
+"t0": 797.916,
+"t1": 802.636,
 "words": [
 [
 "The",
 0.08,
-0.26
+0.16
 ],
 [
-"canyon.",
-0.26,
-0.52
+"city.",
+0.16,
+0.58
 ],
 [
 "Same",
-1.42,
+0.84,
+1.22
+],
+[
+"street.",
+1.22,
 1.64
 ],
 [
-"rocks.",
-1.64,
-1.92
-],
-[
 "Same",
-2.9,
-2.98
+1.94,
+2.16
 ],
 [
-"road.",
-2.98,
-3.28
+"corner.",
+2.16,
+2.68
 ],
 [
 "Ten",
-4.18,
-4.34
+3.12,
+3.42
 ],
 [
 "years",
-4.34,
-4.5
+3.42,
+3.86
 ],
 [
 "later.",
-4.5,
-4.76
+3.86,
+4.4
 ]
 ]
 },
@@ -11545,104 +11550,104 @@
 "i": 175,
 "sec": "s24",
 "sp": "N",
-"text": "You stand on one side. Goku on the other. Krillin, Gohan, Piccolo, Vegeta and Trunks watch from a cliff.",
-"t0": 801.456,
-"t1": 808.666,
+"text": "You stand on one side. Goku on the other. Krillin, Gohan, Piccolo, Vegeta and Trunks watch from a rooftop.",
+"t0": 802.896,
+"t1": 810.446,
 "words": [
 [
 "You",
 0.08,
-0.26
+0.4
 ],
 [
 "stand",
-0.26,
-0.44
+0.4,
+0.72
 ],
 [
 "on",
-0.44,
-0.58
+0.72,
+0.96
 ],
 [
 "one",
-0.58,
-0.74
+0.96,
+1.18
 ],
 [
 "side.",
-0.74,
-1.04
+1.18,
+1.58
 ],
 [
 "Goku",
 1.98,
-2.0
+2.04
 ],
 [
 "on",
-2.0,
-2.22
-],
-[
-"the",
-2.22,
+2.04,
 2.34
 ],
 [
-"other.",
+"the",
 2.34,
-2.5
+2.46
+],
+[
+"other.",
+2.46,
+2.7
 ],
 [
 "Krillin,",
-3.66,
-3.82
+3.32,
+3.54
 ],
 [
 "Gohan,",
-4.12,
-4.4
+3.8,
+4.2
 ],
 [
 "Piccolo,",
-4.66,
-4.96
+4.58,
+4.82
 ],
 [
 "Vegeta",
-5.18,
-5.4
+5.04,
+5.34
 ],
 [
 "and",
-5.78,
-5.9
+5.58,
+5.7
 ],
 [
 "Trunks",
-5.9,
-6.14
+5.7,
+6.0
 ],
 [
 "watch",
-6.14,
-6.38
+6.0,
+6.4
 ],
 [
 "from",
-6.38,
-6.58
+6.4,
+6.64
 ],
 [
 "a",
-6.58,
-6.7
+6.64,
+6.78
 ],
 [
-"cliff.",
-6.7,
-6.86
+"rooftop.",
+6.78,
+7.2
 ]
 ]
 },
@@ -11651,8 +11656,8 @@
 "sec": "s24",
 "sp": "G",
 "text": "Don't hold back. I won't.",
-"t0": 808.926,
-"t1": 811.776,
+"t0": 810.706,
+"t1": 813.556,
 "words": [
 [
 "Don't",
@@ -11686,8 +11691,8 @@
 "sec": "s24",
 "sp": "N",
 "text": "You charge. The ground cracks under your feet.",
-"t0": 812.036,
-"t1": 815.106,
+"t0": 813.816,
+"t1": 816.886,
 "words": [
 [
 "You",
@@ -11735,79 +11740,79 @@
 "i": 178,
 "sec": "s24",
 "sp": "N",
-"text": "Punch. Block. Kick. Dodge. You're moving so fast that the rocks around you explode.",
-"t0": 815.966,
-"t1": 822.766,
+"text": "Punch. Block. Kick. Dodge. You're moving so fast that the street around you explodes.",
+"t0": 817.746,
+"t1": 823.106,
 "words": [
 [
 "Punch.",
 0.08,
-0.56
+0.3
 ],
 [
 "Block.",
-1.46,
-1.78
+0.58,
+0.94
 ],
 [
 "Kick.",
-2.46,
-2.84
+1.26,
+1.54
 ],
 [
 "Dodge.",
-3.5,
-3.84
+1.74,
+2.04
 ],
 [
 "You're",
-4.86,
-5.02
+2.38,
+2.66
 ],
 [
 "moving",
-5.02,
-5.18
+2.66,
+2.96
 ],
 [
 "so",
-5.18,
-5.44
+2.96,
+3.38
 ],
 [
 "fast",
-5.44,
-5.66
+3.38,
+3.74
 ],
 [
 "that",
-5.66,
-5.8
+3.74,
+3.92
 ],
 [
 "the",
-5.8,
-5.9
+3.92,
+4.06
 ],
 [
-"rocks",
-5.9,
-6.06
+"street",
+4.06,
+4.36
 ],
 [
 "around",
-6.06,
-6.3
+4.36,
+4.62
 ],
 [
 "you",
-6.3,
-6.42
+4.62,
+4.84
 ],
 [
-"explode.",
-6.42,
-6.82
+"explodes.",
+4.84,
+5.38
 ]
 ]
 },
@@ -11816,8 +11821,8 @@
 "sec": "s24",
 "sp": "N",
 "text": "You land a kick. A real one. Goku slides back twenty feet.",
-"t0": 823.626,
-"t1": 829.216,
+"t0": 823.966,
+"t1": 829.556,
 "words": [
 [
 "You",
@@ -11886,8 +11891,8 @@
 "sec": "s24",
 "sp": "G",
 "text": "Ha! Now THAT'S what I'm talking about!",
-"t0": 830.076,
-"t1": 831.356,
+"t0": 830.416,
+"t1": 831.696,
 "words": [
 [
 "Ha!",
@@ -11931,8 +11936,8 @@
 "sec": "s24",
 "sp": "N",
 "text": "Then his hair goes up. And turns gold. His eyes turn green. A golden fire roars around him.",
-"t0": 831.616,
-"t1": 839.806,
+"t0": 831.956,
+"t1": 840.146,
 "words": [
 [
 "Then",
@@ -12031,8 +12036,8 @@
 "sec": "s24",
 "sp": "V",
 "text": "Kakarot went Super Saiyan. Against the kid. Hmph. He respects him.",
-"t0": 840.066,
-"t1": 847.876,
+"t0": 840.406,
+"t1": 848.216,
 "words": [
 [
 "Kakarot",
@@ -12096,8 +12101,8 @@
 "sec": "s24",
 "sp": "N",
 "text": "You don't back down. You put everything into one last attack. Ten years. Every push-up. Every fall. Every time you got up.",
-"t0": 848.136,
-"t1": 857.606,
+"t0": 848.476,
+"t1": 857.946,
 "words": [
 [
 "You",
@@ -12216,8 +12221,8 @@
 "sec": "s24",
 "sp": "Z",
 "text": "ZAP... BEAM!",
-"t0": 857.866,
-"t1": 858.606,
+"t0": 858.206,
+"t1": 858.946,
 "words": [
 [
 "ZAP...",
@@ -12236,8 +12241,8 @@
 "sec": "s24",
 "sp": "G",
 "text": "KA... ME... HA... ME... HA!",
-"t0": 858.866,
-"t1": 864.696,
+"t0": 859.206,
+"t1": 865.036,
 "words": [
 [
 "KA...",
@@ -12270,84 +12275,84 @@
 "i": 186,
 "sec": "s24",
 "sp": "N",
-"text": "Yellow lightning hits blue light in the middle of the canyon. The sky goes white.",
-"t0": 864.956,
-"t1": 869.826,
+"text": "Yellow lightning hits blue light in the middle of the street. The sky goes white.",
+"t0": 865.296,
+"t1": 871.426,
 "words": [
 [
 "Yellow",
 -0.02,
-0.82
+1.32
 ],
 [
 "lightning",
-0.82,
-1.2
+1.32,
+1.86
 ],
 [
 "hits",
-1.2,
-1.66
+1.86,
+2.18
 ],
 [
 "blue",
-1.66,
-1.96
+2.18,
+2.58
 ],
 [
 "light",
-1.96,
-2.22
+2.58,
+2.88
 ],
 [
 "in",
-2.22,
-2.38
+2.88,
+3.04
 ],
 [
 "the",
-2.38,
-2.5
+3.04,
+3.14
 ],
 [
 "middle",
-2.5,
-2.68
+3.14,
+3.32
 ],
 [
 "of",
-2.68,
-2.86
+3.32,
+3.52
 ],
 [
 "the",
-2.86,
-2.96
+3.52,
+3.62
 ],
 [
-"canyon.",
-2.96,
-3.26
+"street.",
+3.62,
+3.98
 ],
 [
 "The",
-3.78,
-3.84
+4.4,
+4.48
 ],
 [
 "sky",
-3.84,
-4.0
+4.48,
+4.9
 ],
 [
 "goes",
-4.0,
-4.2
+4.9,
+5.36
 ],
 [
 "white.",
-4.2,
-4.52
+5.36,
+5.78
 ]
 ]
 },
@@ -12356,8 +12361,8 @@
 "sec": "s24",
 "sp": "N",
 "text": "For one second, you push him back. One second.",
-"t0": 870.886,
-"t1": 874.856,
+"t0": 872.486,
+"t1": 876.456,
 "words": [
 [
 "For",
@@ -12411,8 +12416,8 @@
 "sec": "s24",
 "sp": "N",
 "text": "Then the blue light grows. And you're flying.",
-"t0": 875.716,
-"t1": 878.606,
+"t0": 877.316,
+"t1": 880.206,
 "words": [
 [
 "Then",
@@ -12461,8 +12466,8 @@
 "sec": "s25",
 "sp": "N",
 "text": "You wake up on the ground. Everything hurts. Your hoodie is smoking.",
-"t0": 880.156,
-"t1": 884.686,
+"t0": 881.756,
+"t1": 886.286,
 "words": [
 [
 "You",
@@ -12531,8 +12536,8 @@
 "sec": "s25",
 "sp": "N",
 "text": "You lost. Of course you lost. He's Goku.",
-"t0": 884.946,
-"t1": 888.496,
+"t0": 886.546,
+"t1": 890.096,
 "words": [
 [
 "You",
@@ -12581,8 +12586,8 @@
 "sec": "s25",
 "sp": "N",
 "text": "A hand reaches down. Goku's hand. His hair is black again.",
-"t0": 888.756,
-"t1": 893.146,
+"t0": 890.356,
+"t1": 894.746,
 "words": [
 [
 "A",
@@ -12646,8 +12651,8 @@
 "sec": "s25",
 "sp": "G",
 "text": "That was one of the best fights I've ever had.",
-"t0": 893.906,
-"t1": 896.716,
+"t0": 895.506,
+"t1": 898.316,
 "words": [
 [
 "That",
@@ -12706,8 +12711,8 @@
 "sec": "s25",
 "sp": "Z",
 "text": "But I lost.",
-"t0": 896.976,
-"t1": 898.206,
+"t0": 898.576,
+"t1": 899.806,
 "words": [
 [
 "But",
@@ -12731,8 +12736,8 @@
 "sec": "s25",
 "sp": "G",
 "text": "So? I lost tons of times. Remember? You didn't quit. Not on day three. Not when you got hurt. Not today.",
-"t0": 898.466,
-"t1": 907.156,
+"t0": 900.066,
+"t1": 908.756,
 "words": [
 [
 "So?",
@@ -12846,8 +12851,8 @@
 "sec": "s25",
 "sp": "G",
 "text": "That's why you're strong.",
-"t0": 907.416,
-"t1": 908.906,
+"t0": 909.016,
+"t1": 910.506,
 "words": [
 [
 "That's",
@@ -12876,8 +12881,8 @@
 "sec": "s25",
 "sp": "N",
 "text": "Vegeta turns away so nobody sees. But he's nodding.",
-"t0": 909.166,
-"t1": 912.226,
+"t0": 910.766,
+"t1": 913.826,
 "words": [
 [
 "Vegeta",
@@ -12931,8 +12936,8 @@
 "sec": "s25",
 "sp": "P",
 "text": "Hmph. Not bad.",
-"t0": 912.486,
-"t1": 914.596,
+"t0": 914.086,
+"t1": 916.196,
 "words": [
 [
 "Hmph.",
@@ -12956,8 +12961,8 @@
 "sec": "s25",
 "sp": "N",
 "text": "And Krillin is crying. Happy crying. He brought snacks.",
-"t0": 914.856,
-"t1": 919.626,
+"t0": 916.456,
+"t1": 921.226,
 "words": [
 [
 "And",
@@ -13011,8 +13016,8 @@
 "sec": "s26",
 "sp": "N",
 "text": "So, what happens when a normal kid trains with Goku for ten years?",
-"t0": 920.976,
-"t1": 924.386,
+"t0": 922.576,
+"t1": 925.986,
 "words": [
 [
 "So,",
@@ -13086,8 +13091,8 @@
 "sec": "s26",
 "sp": "N",
 "text": "You go from five to fifty million. You learn a move nobody taught you. You land a punch on Vegeta. You tie the strongest human on Earth.",
-"t0": 924.646,
-"t1": 933.556,
+"t0": 926.246,
+"t1": 935.156,
 "words": [
 [
 "You",
@@ -13231,8 +13236,8 @@
 "sec": "s26",
 "sp": "N",
 "text": "And you still lose to Goku. But you get back up.",
-"t0": 933.816,
-"t1": 937.486,
+"t0": 935.416,
+"t1": 939.086,
 "words": [
 [
 "And",
@@ -13296,8 +13301,8 @@
 "sec": "s26",
 "sp": "N",
 "text": "Check your guess in the comments. How close were you?",
-"t0": 937.746,
-"t1": 940.216,
+"t0": 939.346,
+"t1": 941.816,
 "words": [
 [
 "Check",
@@ -13356,8 +13361,8 @@
 "sec": "s27",
 "sp": "N",
 "text": "That night, around a campfire, Goku looks up at the stars.",
-"t0": 940.966,
-"t1": 944.176,
+"t0": 942.566,
+"t1": 945.776,
 "words": [
 [
 "That",
@@ -13421,8 +13426,8 @@
 "sec": "s27",
 "sp": "G",
 "text": "Hey. You know there are people out there way stronger than me, right?",
-"t0": 944.436,
-"t1": 948.186,
+"t0": 946.036,
+"t1": 949.786,
 "words": [
 [
 "Hey.",
@@ -13496,8 +13501,8 @@
 "sec": "s27",
 "sp": "Z",
 "text": "Stronger than YOU?",
-"t0": 948.446,
-"t1": 949.636,
+"t0": 950.046,
+"t1": 951.236,
 "words": [
 [
 "Stronger",
@@ -13521,8 +13526,8 @@
 "sec": "s27",
 "sp": "G",
 "text": "Yep. Wanna go meet them?",
-"t0": 949.896,
-"t1": 951.518,
+"t0": 951.496,
+"t1": 953.118,
 "words": [
 [
 "Yep.",
@@ -13556,8 +13561,8 @@
 "sec": "s27",
 "sp": "N",
 "text": "Ten more years? In space? Against gods?",
-"t0": 951.778,
-"t1": 955.908,
+"t0": 953.378,
+"t1": 957.508,
 "words": [
 [
 "Ten",
@@ -13601,8 +13606,8 @@
 "sec": "s27",
 "sp": "N",
 "text": "Should you say yes? Tell me in the comments. And if you want part two, you know what to do.",
-"t0": 956.168,
-"t1": 960.27,
+"t0": 957.768,
+"t1": 961.87,
 "words": [
 [
 "Should",
@@ -13714,111 +13719,111 @@
 ],
 "s01": [
 11.29,
-33.47
+35.3
 ],
 "s02": [
-34.62,
-72.22
+36.45,
+74.05
 ],
 "s03": [
-73.47,
-117.8
+75.3,
+119.63
 ],
 "s04": [
-118.55,
-129.612
+120.38,
+131.442
 ],
 "s05": [
-130.362,
-170.282
+132.192,
+172.112
 ],
 "s06": [
-171.032,
-200.102
+172.862,
+201.932
 ],
 "s07": [
-200.852,
-255.332
+202.682,
+257.162
 ],
 "s08": [
-256.882,
-280.902
+258.712,
+282.732
 ],
 "s09": [
-281.652,
-317.234
+283.482,
+319.064
 ],
 "s10": [
-318.284,
-353.694
+320.114,
+355.524
 ],
 "s11": [
-354.444,
-363.124
+356.274,
+364.954
 ],
 "s12": [
-363.874,
-411.794
+365.704,
+413.624
 ],
 "s13": [
-412.544,
-455.454
+414.374,
+457.284
 ],
 "s14": [
-456.204,
-509.164
+458.034,
+510.994
 ],
 "s15": [
-509.914,
-553.024
+511.744,
+554.854
 ],
 "s16": [
-553.774,
-563.914
+555.604,
+565.744
 ],
 "s17": [
-564.664,
-603.284
+566.494,
+605.114
 ],
 "s18": [
-604.034,
-645.596
+605.864,
+647.426
 ],
 "s19": [
-646.846,
-678.896
+648.676,
+680.726
 ],
 "s20": [
-679.646,
-705.236
+681.476,
+707.066
 ],
 "s21": [
-705.986,
-713.076
+707.816,
+714.906
 ],
 "s22": [
-713.826,
-752.066
+715.656,
+753.896
 ],
 "s23": [
-753.216,
-795.336
+755.046,
+797.166
 ],
 "s24": [
-796.086,
-878.606
+797.916,
+880.206
 ],
 "s25": [
-880.156,
-919.626
+881.756,
+921.226
 ],
 "s26": [
-920.976,
-940.216
+922.576,
+941.816
 ],
 "s27": [
-940.966,
-960.27
+942.566,
+961.87
 ]
 }
 }

@@ -141,7 +141,38 @@ function pileOnBack(cx, sy, h, kg, t, seed = 3) {
 }
 
 // ---------- characters ----------
+function animeFace(o, h) {
+  const e = o.expr || "happy", bl = o.blink || 0, lx = (o.look || 0) * 0.02 * h, ly = (o.lookY || 0) * 0.015 * h;
+  const ink = o.ink || "#2a1a1a", iris = o.iris || "#2a2018";
+  let s = "";
+  for (const sd of [-1, 1]) {
+    const ex = sd * 0.058 * h, ey = 0.0;
+    const open = (e === "shock" ? 1.25 : e === "angry" ? 0.75 : e === "smug" ? 0.6 : 1) * (1 - bl * 0.95);
+    if (open < 0.12) s += `<path d="M${f(ex - 0.034 * h)} ${f(ey)} q${f(0.034 * h)} ${f(0.012 * h)} ${f(0.068 * h)} 0" stroke="${ink}" stroke-width="${f(0.008 * h)}" fill="none" stroke-linecap="round"/>`;
+    else {
+      s += `<ellipse cx="${f(ex)}" cy="${f(ey)}" rx="${f(0.034 * h)}" ry="${f(0.03 * h * open)}" fill="#fff"/>`;
+      s += `<ellipse cx="${f(ex + lx)}" cy="${f(ey + ly + 0.003 * h)}" rx="${f(0.017 * h)}" ry="${f(Math.min(0.021 * h, 0.028 * h * open))}" fill="${iris}"/><circle cx="${f(ex + lx)}" cy="${f(ey + ly + 0.004 * h)}" r="${f(0.008 * h)}" fill="#000"/><circle cx="${f(ex + lx + 0.006 * h)}" cy="${f(ey + ly - 0.006 * h)}" r="${f(0.005 * h)}" fill="#fff"/>`;
+      s += `<path d="M${f(ex - 0.038 * h)} ${f(ey - 0.026 * h * open + (e === "angry" ? sd * 0.004 * h : 0))} Q${f(ex)} ${f(ey - 0.036 * h * open)} ${f(ex + 0.038 * h)} ${f(ey - 0.024 * h * open - (e === "angry" ? sd * 0.004 * h : 0))}" stroke="${ink}" stroke-width="${f(0.009 * h)}" fill="none" stroke-linecap="round"/>`;
+    }
+    const tilt = e === "angry" ? sd * 0.018 * h : e === "worried" || e === "sad" ? -sd * 0.015 * h : e === "smug" && sd > 0 ? -0.012 * h : 0;
+    const by = ey - 0.055 * h;
+    s += `<path d="M${f(ex - sd * 0.035 * h)} ${f(by - tilt)} L${f(ex + sd * 0.03 * h)} ${f(by + tilt)}" stroke="${o.browC2 || ink}" stroke-width="${f(0.014 * h)}" stroke-linecap="round"/>`;
+  }
+  s += `<path d="M${f(0.004 * h)} ${f(0.02 * h)} l${f(0.008 * h)} ${f(0.022 * h)} l${f(-0.01 * h)} 0" stroke="${ink}" stroke-width="${f(0.005 * h)}" fill="none" opacity=".55" stroke-linecap="round"/>`;
+  const my = 0.072 * h, talk = o.talk || 0;
+  if (talk > 0.05 || e === "shock") {
+    const oo = e === "shock" ? 1 : talk;
+    s += `<path d="M${f(-0.028 * h)} ${f(my)} Q0 ${f(my + (0.012 + oo * 0.03) * h)} ${f(0.028 * h)} ${f(my)} Q0 ${f(my - 0.006 * h)} ${f(-0.028 * h)} ${f(my)}Z" fill="#6a1a22"/><path d="M${f(-0.022 * h)} ${f(my + 0.001 * h)} H${f(0.022 * h)}" stroke="#fff" stroke-width="${f(0.006 * h)}" opacity=".9"/>`;
+  } else if (e === "happy" || e === "wow") s += `<path d="M${f(-0.03 * h)} ${f(my - 0.004 * h)} Q0 ${f(my + 0.03 * h)} ${f(0.03 * h)} ${f(my - 0.004 * h)} Z" fill="#7a2028"/><path d="M${f(-0.024 * h)} ${f(my - 0.001 * h)} H${f(0.024 * h)}" stroke="#fff" stroke-width="${f(0.006 * h)}"/>`;
+  else if (e === "smug") s += `<path d="M${f(-0.026 * h)} ${f(my + 0.004 * h)} Q${f(0.01 * h)} ${f(my + 0.014 * h)} ${f(0.03 * h)} ${f(my - 0.01 * h)}" stroke="${ink}" stroke-width="${f(0.007 * h)}" fill="none" stroke-linecap="round"/>`;
+  else if (e === "angry" || e === "strain") s += `<path d="M${f(-0.028 * h)} ${f(my + 0.008 * h)} H${f(0.028 * h)}" stroke="${ink}" stroke-width="${f(0.008 * h)}" stroke-linecap="round"/><path d="M${f(-0.022 * h)} ${f(my + 0.008 * h)} q${f(0.022 * h)} ${f(-0.012 * h)} ${f(0.044 * h)} 0" stroke="#fff" stroke-width="${f(0.004 * h)}" fill="none"/>`;
+  else s += `<path d="M${f(-0.025 * h)} ${f(my + 0.006 * h)} Q0 ${f(my - 0.004 * h)} ${f(0.025 * h)} ${f(my + 0.006 * h)}" stroke="${ink}" stroke-width="${f(0.007 * h)}" fill="none" stroke-linecap="round"/>`;
+  if (o.tear) s += `<path d="M${f(0.07 * h)} ${f(0.02 * h)} q${f(0.01 * h)} ${f(0.025 * h)} 0 ${f(0.035 * h)} q${f(-0.01 * h)} ${f(-0.01 * h)} 0 ${f(-0.035 * h)}Z" fill="#9fdcff"/>`;
+  if (o.scar) s += `<path d="M${f(-0.09 * h)} ${f(-0.03 * h)} l${f(0.03 * h)} ${f(0.05 * h)}" stroke="#a0604a" stroke-width="${f(0.004 * h)}"/>`;
+  return s;
+}
 function face(o, h) {
+  if (o.skin) return animeFace(o, h);
   const lx = (o.look || 0) * 0.05 * h,
     ly = (o.lookY || 0) * 0.03 * h;
   let s = "";
@@ -202,13 +233,13 @@ function face(o, h) {
   }
   return s;
 }
-function arm(sx, sy, a, el, len, w, col, h, held = "") {
+function arm(sx, sy, a, el, len, w, col, h, held = "", hc = "#0d0b12", bul = 0, hr = 0.022) {
   const x1 = sx + Math.sin(a) * len,
     y1 = sy + Math.cos(a) * len;
   const x2 = x1 + Math.sin(a + el) * len * 0.95,
     y2 = y1 + Math.cos(a + el) * len * 0.95;
   return {
-    svg: `<path d="M${f(sx)} ${f(sy)} L${f(x1)} ${f(y1)} L${f(x2)} ${f(y2)}" stroke="${col}" stroke-width="${f(w)}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${held ? `<g transform="translate(${f(x2)} ${f(y2)})">${held}</g>` : ""}<circle cx="${f(x2)}" cy="${f(y2)}" r="${f(0.022 * h)}" fill="#0d0b12"/>`,
+    svg: `<path d="M${f(sx)} ${f(sy)} L${f(x1)} ${f(y1)} L${f(x2)} ${f(y2)}" stroke="${col}" stroke-width="${f(w)}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>${bul ? `<ellipse cx="${f((sx + x1) / 2 + Math.cos(a) * bul * 0.25)}" cy="${f((sy + y1) / 2 - Math.sin(a) * bul * 0.25)}" rx="${f(bul)}" ry="${f(len * 0.42)}" fill="${col}" transform="rotate(${f((-a * 180) / Math.PI)} ${f((sx + x1) / 2)} ${f((sy + y1) / 2)})"/><ellipse cx="${f((x1 + x2) / 2)}" cy="${f((y1 + y2) / 2)}" rx="${f(bul * 0.8)}" ry="${f(len * 0.4)}" fill="${col}" transform="rotate(${f((-(a + el) * 180) / Math.PI)} ${f((x1 + x2) / 2)} ${f((y1 + y2) / 2)})"/>` : ""}${held ? `<g transform="translate(${f(x2)} ${f(y2)})">${held}</g>` : ""}<circle cx="${f(x2)}" cy="${f(y2)}" r="${f(hr * h)}" fill="${hc}"/>`,
     hx: x2,
     hy: y2,
   };
@@ -262,7 +293,7 @@ function person(o) {
     const nl = Math.hypot(nx, 0.0001) || 1;
     const kx = mxk + (nx / nl) * bend * 0.9,
       ky = myk;
-    return `<path d="M${f(x)} ${f(hip)} L${f(kx)} ${f(ky)} L${f(fx)} ${f(fyy)}" stroke="#0d0b12" stroke-width="${f(0.024 * h)}" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="${f(fx + 0.018 * h * dir)}" cy="${f(fyy - 0.012 * h)}" rx="${f(0.038 * h)}" ry="${f(0.019 * h)}" fill="${o.shoe || "#ffd21f"}"/><ellipse cx="${f(fx + 0.012 * h * dir)}" cy="${f(fyy - 0.018 * h)}" rx="${f(0.02 * h)}" ry="${f(0.007 * h)}" fill="#fff" opacity=".35"/>`;
+    return `<path d="M${f(x)} ${f(hip)} L${f(kx)} ${f(ky)} L${f(fx)} ${f(fyy)}" stroke="${o.legC || "#0d0b12"}" stroke-width="${f(0.024 * h * (o.legW || 1))}" fill="none" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="${f(fx + 0.018 * h * dir)}" cy="${f(fyy - 0.012 * h)}" rx="${f(0.038 * h * (1 + (o.legW || 1) * 0.15 - 0.15))}" ry="${f(0.019 * h * (o.legW > 1.5 ? 1.5 : 1))}" fill="${o.shoe || "#ffd21f"}"/><ellipse cx="${f(fx + 0.012 * h * dir)}" cy="${f(fyy - 0.018 * h)}" rx="${f(0.02 * h)}" ry="${f(0.007 * h)}" fill="#fff" opacity=".35"/>`;
   };
   s += `<g>`;
   if (o.sit) {
@@ -270,14 +301,16 @@ function person(o) {
     for (const sd of [-1, 1])
       s += `<path d="M${f(sd * 0.032 * h)} ${f(-0.43 * h)} L${f(sd * 0.05 * h + 0.12 * h * dir)} ${f(-0.42 * h)} L${f(sd * 0.05 * h + 0.13 * h * dir)} ${f(-0.2 * h)}" stroke="#0d0b12" stroke-width="${f(0.024 * h)}" fill="none" stroke-linecap="round"/>`;
   } else {
-    const xs = o.dress ? 0.045 : 0.032;
+    const xs = (o.dress ? 0.045 : 0.032) * (1 + ((o.legW || 1) - 1) * 0.45);
     s += leg(-xs * h, ph, -1) + leg(xs * h, ph + Math.PI, 1);
   }
   s += `</g>`;
   const bodyY = -0.665 * h + crouch;
   const sw = 0.028 * h * (o.armW || 1);
   const swing = wa > 0 ? Math.sin(ph) * 0.45 * wa : 0;
-  const A1 = arm(
+  const BF = o.buff || 0, AC = o.armC || top, HC = o.handC || "#0d0b12", BUL = BF * 0.046 * h, HR = 0.022 * (1 + BF * 0.6);
+  const armX = (sx, sy, a, el, len, w, col, hh, held = "") => arm(sx * (1 + BF * 0.85), sy, a, el, len, w, AC, hh, held, HC, BUL, HR);
+  const A1 = armX(
     -0.068 * h,
     -0.64 * h + crouch,
     (o.aL ?? -0.15) - swing * dir * 0,
@@ -288,7 +321,7 @@ function person(o) {
     h,
     o.holdL || "",
   );
-  const A2 = arm(
+  const A2 = armX(
     0.068 * h,
     -0.64 * h + crouch,
     o.aR ?? 0.15,
@@ -303,10 +336,10 @@ function person(o) {
   let a1 = A1,
     a2 = A2;
   if (rn && o.aL === undefined && o.aR === undefined) {
-    a1 = arm(-0.068 * h, -0.64 * h + crouch, -0.2 + Math.sin(ph) * 1.0 * -dir, 1.5 * dir, 0.165 * h, sw, top, h);
-    a2 = arm(0.068 * h, -0.64 * h + crouch, 0.2 + Math.sin(ph) * 1.0 * dir, 1.5 * dir, 0.165 * h, sw, top, h);
+    a1 = armX(-0.068 * h, -0.64 * h + crouch, -0.2 + Math.sin(ph) * 1.0 * -dir, 1.5 * dir, 0.165 * h, sw, top, h);
+    a2 = armX(0.068 * h, -0.64 * h + crouch, 0.2 + Math.sin(ph) * 1.0 * dir, 1.5 * dir, 0.165 * h, sw, top, h);
   } else if (wa > 0 && o.aL === undefined && o.aR === undefined) {
-    a1 = arm(
+    a1 = armX(
       -0.068 * h,
       -0.64 * h + crouch,
       -0.12 + Math.sin(ph) * 0.5 * wa * -dir,
@@ -316,7 +349,7 @@ function person(o) {
       top,
       h,
     );
-    a2 = arm(
+    a2 = armX(
       0.068 * h,
       -0.64 * h + crouch,
       0.12 + Math.sin(ph) * 0.5 * wa * dir,
@@ -329,8 +362,8 @@ function person(o) {
   }
   if (load > 0.25 && o.aL === undefined) {
     // holding the straps of the heavy pile
-    a1 = arm(-0.068 * h, -0.64 * h + crouch, -0.5, 2.3, 0.165 * h, sw, top, h);
-    a2 = arm(0.068 * h, -0.64 * h + crouch, 0.5, -2.3, 0.165 * h, sw, top, h);
+    a1 = armX(-0.068 * h, -0.64 * h + crouch, -0.5, 2.3, 0.165 * h, sw, top, h);
+    a2 = armX(0.068 * h, -0.64 * h + crouch, 0.5, -2.3, 0.165 * h, sw, top, h);
   }
   o._hand = { x: a2.hx, y: a2.hy, xl: a1.hx, yl: a1.hy };
   if (o.dress) {
@@ -340,10 +373,10 @@ function person(o) {
     s += `<path d="M${f(0.07 * h)} ${f(bodyY)} L${f(0.13 * h)} ${f(-0.29 * h + crouch)} Q${f(0.06 * h)} ${f(-0.27 * h + crouch)} ${f(0.04 * h)} ${f(-0.29 * h + crouch)} L${f(0.035 * h)} ${f(bodyY)}Z" fill="${dark}" opacity=".35"/>`;
   } else {
     const hp = hip;
-    const wd = o.wide || 1;
-    s += `<path d="M${f(-0.072 * h * wd)} ${f(bodyY + 0.02 * h)} Q${f(-0.08 * h * wd)} ${f(bodyY - 0.01 * h)} ${f(-0.048 * h * wd)} ${f(bodyY - 0.015 * h)} L${f(0.048 * h * wd)} ${f(bodyY - 0.015 * h)} Q${f(0.08 * h * wd)} ${f(bodyY - 0.01 * h)} ${f(0.072 * h * wd)} ${f(bodyY + 0.02 * h)} L${f(0.058 * h * wd)} ${f(hp + 0.01 * h)} Q0 ${f(hp + 0.03 * h)} ${f(-0.058 * h * wd)} ${f(hp + 0.01 * h)}Z" fill="${top}"/>`;
-    s += `<path d="M${f(-0.072 * h * wd)} ${f(bodyY + 0.02 * h)} L${f(-0.058 * h * wd)} ${f(hp + 0.01 * h)} Q${f(-0.055 * h)} ${f(hp + 0.02 * h)} ${f(-0.045 * h)} ${f(hp + 0.02 * h)} L${f(-0.04 * h)} ${f(bodyY)}Z" fill="${dark}" opacity=".4"/>`;
-    s += `<path d="M${f(0.072 * h * wd)} ${f(bodyY + 0.02 * h)} L${f(0.058 * h * wd)} ${f(hp + 0.01 * h)}" stroke="#ffe0a0" stroke-width="${f(0.008 * h)}" opacity=".7" stroke-linecap="round"/>`;
+    const wd = o.wide || 1, wdS = wd * (1 + 0.85 * BF), wdH = wd * (1 - 0.05 * BF);
+    s += `<path d="M${f(-0.072 * h * wdS)} ${f(bodyY + 0.02 * h)} Q${f(-0.08 * h * wdS)} ${f(bodyY - 0.01 * h)} ${f(-0.048 * h * wdS)} ${f(bodyY - 0.015 * h)} L${f(0.048 * h * wdS)} ${f(bodyY - 0.015 * h)} Q${f(0.08 * h * wdS)} ${f(bodyY - 0.01 * h)} ${f(0.072 * h * wdS)} ${f(bodyY + 0.02 * h)} L${f(0.058 * h * wdH)} ${f(hp + 0.01 * h)} Q0 ${f(hp + 0.03 * h)} ${f(-0.058 * h * wdH)} ${f(hp + 0.01 * h)}Z" fill="${top}"/>`;
+    s += `<path d="M${f(-0.072 * h * wdS)} ${f(bodyY + 0.02 * h)} L${f(-0.058 * h * wdH)} ${f(hp + 0.01 * h)} Q${f(-0.055 * h)} ${f(hp + 0.02 * h)} ${f(-0.045 * h)} ${f(hp + 0.02 * h)} L${f(-0.04 * h)} ${f(bodyY)}Z" fill="${dark}" opacity=".4"/>`;
+    s += `<path d="M${f(0.072 * h * wdS)} ${f(bodyY + 0.02 * h)} L${f(0.058 * h * wdH)} ${f(hp + 0.01 * h)}" stroke="#ffe0a0" stroke-width="${f(0.008 * h)}" opacity=".7" stroke-linecap="round"/>`;
     if (o.jacket)
       s += `<path d="M0 ${f(bodyY)} V${f(hp + 0.02 * h)}" stroke="${dark}" stroke-width="${f(0.008 * h)}"/><path d="M${f(-0.06 * h)} ${f(hp)} H${f(0.06 * h)}" stroke="#fff" stroke-width="${f(0.012 * h)}" opacity=".8"/>`;
     else {
@@ -351,23 +384,29 @@ function person(o) {
       s += `<path d="M${f(-0.02 * h)} ${f(bodyY + 0.01 * h)} v${f(0.048 * h)} M${f(0.02 * h)} ${f(bodyY + 0.01 * h)} v${f(0.06 * h)}" stroke="#fff" stroke-width="${f(0.007 * h)}" stroke-linecap="round"/>`;
       s += `<path d="M${f(-0.04 * h)} ${f(bodyY)} Q0 ${f(bodyY + 0.034 * h)} ${f(0.04 * h)} ${f(bodyY)}" stroke="${dark}" stroke-width="${f(0.024 * h)}" fill="none" stroke-linecap="round"/>`;
     }
+    if (o.neckC) s += `<path d="M${f(-0.05 * h * wdS)} ${f(bodyY - 0.012 * h)} L0 ${f(bodyY + 0.11 * h)} L${f(0.05 * h * wdS)} ${f(bodyY - 0.012 * h)}Z" fill="${o.neckC}"/>`;
+    if (o.chestC) s += `<path d="M${f(-0.035 * h * wdS)} ${f(bodyY - 0.012 * h)} L0 ${f(bodyY + 0.07 * h)} L${f(0.035 * h * wdS)} ${f(bodyY - 0.012 * h)}Z" fill="${o.chestC}"/><path d="M${f(-0.02 * h)} ${f(bodyY + 0.03 * h)} q${f(0.02 * h)} ${f(0.012 * h)} ${f(0.02 * h)} 0 q0 ${f(0.012 * h)} ${f(0.02 * h)} 0" stroke="#00000033" stroke-width="${f(0.004 * h)}" fill="none"/>`;
     if (o.q)
       s += `<text x="0" y="${f(-0.51 * h + crouch)}" text-anchor="middle" ${FONT} font-size="${f(0.075 * h)}" fill="#ffd21f" stroke="#14101f" stroke-width="${f(0.012 * h)}" paint-order="stroke">?</text>`;
     if (o.logo) s += o.logo(h, crouch);
     if (o.belt) s += `<rect x="${f(-0.062 * h * (o.wide || 1))}" y="${f(-0.47 * h + crouch)}" width="${f(0.124 * h * (o.wide || 1))}" height="${f(0.03 * h)}" rx="${f(0.01 * h)}" fill="${o.belt}"/>`;
   }
-  if (o.armW > 1.3) for (const q of [-1, 1]) s += `<circle cx="${f(q * 0.075 * h * (o.wide || 1))}" cy="${f(-0.63 * h + crouch)}" r="${f(0.042 * h)}" fill="${top}"/>`;
+  if (BF > 0.2) for (const q of [-1, 1]) s += `<circle cx="${f(q * 0.07 * h * (o.wide || 1) * (1 + 0.85 * BF))}" cy="${f(-0.63 * h + crouch)}" r="${f(0.03 * h * (1 + BF))}" fill="${o.shoulderC || top}"/>`;
   s += a1.svg + a2.svg;
   const hy = -0.8 * h + crouch + load * 0.02 * h,
     r = 0.15 * h;
-  s += `<g transform="translate(0 ${f(hy)}) rotate(${f(o.tilt || 0)})">`;
+  s += `<g transform="translate(0 ${f(hy + (1 - (o.headS || 1)) * r * 0.9)}) rotate(${f(o.tilt || 0)}) scale(${F2(o.headS || 1)})">`;
   if (o.bun)
     s += `<circle cx="0" cy="${f(-r * 1.05)}" r="${f(r * 0.42)}" fill="#7a3f17"/><path d="M${f(-r * 1.12)} ${f(r * 0.6)} Q${f(-r * 1.25)} ${f(-r * 1.1)} 0 ${f(-r * 1.12)} Q${f(r * 1.25)} ${f(-r * 1.1)} ${f(r * 1.12)} ${f(r * 0.6)} L${f(r * 0.85)} ${f(r * 0.6)} Q${f(r * 0.9)} ${f(-r * 0.6)} 0 ${f(-r * 0.75)} Q${f(-r * 0.9)} ${f(-r * 0.6)} ${f(-r * 0.85)} ${f(r * 0.6)}Z" fill="#7a3f17"/>`;
   if (o.pigtails)
     for (const sd of [-1, 1])
       s += `<circle cx="${f(sd * r * 1.05)}" cy="${f(-r * 0.55)}" r="${f(r * 0.32)}" fill="${o.hairC || "#2a1a10"}"/><circle cx="${f(sd * r * 0.82)}" cy="${f(-r * 0.62)}" r="${f(r * 0.1)}" fill="#ff5fa2"/>`;
   if (o.hairB) s += o.hairB(r, h);
-  s += `<circle r="${f(r)}" fill="url(#headG)"/>`;
+  if (o.skin) {
+    for (const q of [-1, 1]) s += o.pointEar ? `<path d="M${f(q * r * 0.9)} ${f(-r * 0.05)} L${f(q * r * 1.55)} ${f(-r * 0.45)} L${f(q * r * 0.92)} ${f(r * 0.3)}Z" fill="${o.skin}"/>` : `<ellipse cx="${f(q * r * 0.95)}" cy="${f(r * 0.08)}" rx="${f(r * 0.16)}" ry="${f(r * 0.24)}" fill="${o.skin}"/><ellipse cx="${f(q * r * 0.97)}" cy="${f(r * 0.08)}" rx="${f(r * 0.07)}" ry="${f(r * 0.13)}" fill="${o.skinD || "#00000022"}"/>`;
+    s += `<path d="M${f(-r * 0.92)} ${f(-r * 0.3)} Q${f(-r * 0.98)} ${f(-r * 1.0)} 0 ${f(-r * 1.0)} Q${f(r * 0.98)} ${f(-r * 1.0)} ${f(r * 0.92)} ${f(-r * 0.3)} L${f(r * 0.85)} ${f(r * 0.4)} Q${f(r * 0.6)} ${f(r * 0.95)} 0 ${f(r * 1.0)} Q${f(-r * 0.6)} ${f(r * 0.95)} ${f(-r * 0.85)} ${f(r * 0.4)}Z" fill="${o.skin}"/>`;
+    s += `<path d="M${f(r * 0.5)} ${f(-r * 0.7)} Q${f(r * 0.95)} ${f(-r * 0.2)} ${f(r * 0.6)} ${f(r * 0.75)} Q${f(r * 0.85)} 0 ${f(r * 0.5)} ${f(-r * 0.7)}Z" fill="${o.skinD || "#00000022"}" opacity=".5"/>`;
+  } else s += `<circle r="${f(r)}" fill="url(#headG)"/>`;
   s += `<path d="M${f(r * 0.35)} ${f(-r * 0.9)} A${f(r)} ${f(r)} 0 0 1 ${f(r * 0.95)} ${f(r * 0.25)}" stroke="#ffd79a" stroke-width="${f(0.01 * h)}" fill="none" opacity=".75" stroke-linecap="round"/>`;
   s += `<ellipse cx="${f(-r * 0.38)}" cy="${f(-r * 0.55)}" rx="${f(r * 0.22)}" ry="${f(r * 0.12)}" fill="#fff" opacity=".12" transform="rotate(-30 ${f(-r * 0.38)} ${f(-r * 0.55)})"/>`;
   if (o.bun)

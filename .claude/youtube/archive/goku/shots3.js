@@ -72,7 +72,7 @@ SS([166, 167, 168, 169, 170, 171, 172, 173], (t, lt, i) => {
     views = rot4([V(1200, 600, 2.0), V(960, 600, 1.15), V(760, 640, 2.0)], i);
   } else if (i === 170) {
     w = blueprint(t);
-    w += `<g transform="translate(560 700)">${[0, 1, 2, 3, 4].map((k) => chicken(-160 + k * 80, 0, 0.7)).join("")}<text y="90" text-anchor="middle" ${FONT} font-size="54" fill="#fff">YEAR 0</text></g><text x="960" y="620" text-anchor="middle" ${FONT} font-size="120" fill="#ffd21f">→</text><g transform="translate(1360 720)">${placed(-90, 0, ZAP({ h: 260, expr: "smug" })).svg}${placed(90, 0, KRILLIN({ h: 220, expr: "happy" })).svg}<text y="80" text-anchor="middle" ${FONT} font-size="54" fill="#fff">= KRILLIN</text></g>`;
+    w += `<g transform="translate(560 700)">${[0, 1, 2, 3, 4].map((k) => chicken(-160 + k * 80, 0, 0.7)).join("")}<text y="90" text-anchor="middle" ${FONT} font-size="54" fill="#fff">YEAR 0</text></g><text x="960" y="620" text-anchor="middle" ${FONT} font-size="120" fill="#ffd21f">→</text><g transform="translate(1360 720)">${placed(-90, 0, ZAP({ ...zapBuild(10), h: 260, expr: "smug" })).svg}${placed(90, 0, KRILLIN({ h: 220, expr: "happy" })).svg}<text y="80" text-anchor="middle" ${FONT} font-size="54" fill="#fff">= KRILLIN</text></g>`;
     views = [V(960, 560, 1, 0, 0.03), V(1360, 600, 1.5, 0, 0.03)];
   } else {
     w =
@@ -116,7 +116,7 @@ SS([166, 167, 168, 169, 170, 171, 172, 173], (t, lt, i) => {
 });
 // ================= s24 the final fight =================
 const friendsCliff = (t) =>
-  `<path d="M1500 560 L1560 330 L2200 330 L2260 560Z" fill="#c07a4a"/>` +
+  rooftop(t) +
   [
     ["K", 1620],
     ["H", 1720],
@@ -129,7 +129,7 @@ const friendsCliff = (t) =>
         { K: krillin, H: gohan, P: piccolo, V: vegeta, T: trunks }[c](
           t,
           x,
-          340,
+          420,
           Object.assign(
             { h: c === "K" ? 120 : c === "P" ? 170 : 145, flip: true },
             c === "V" || c === "P" ? POSE.arms : {},
@@ -141,7 +141,7 @@ const friendsCliff = (t) =>
 SS(
   [174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188],
   (t, lt, i) => {
-    let w = canyon(t, "dusk"),
+    let w = city(t, "dusk", 0.6),
       ov = "",
       views,
       shake = 0,
@@ -190,9 +190,9 @@ SS(
     } else if (i === 178) {
       // flurry: every 2-4 s a new angle; inside, hits trade fast
       const bgs = [
-        canyon(t, "dusk"),
+        city(t, "dusk", 0.6),
         speedBg(t, "#ffd25a", "#ff7a3a"),
-        canyon(t, "dusk"),
+        city(t, "dusk", 0.6),
         speedBg(t, "#7fd8ff", "#2a56c8"),
       ];
       w = bgs[j % 4];
@@ -298,7 +298,7 @@ SS(
         Gk(1300, 880, Object.assign({ flip: true }, POSE.fist)).svg +
         zap(t, 700, 880, { h: 350, expr: "angry" }).svg;
     } else if (i === 183) {
-      w = j % 2 ? speedBg(t, "#ffe25a", "#ffb02a") : canyon(t, "dusk");
+      w = j % 2 ? speedBg(t, "#ffe25a", "#ffb02a") : city(t, "dusk", 0.6);
       w +=
         aura(700, 880, 380, t, "#ffe25a", 1) +
         zap(t, 700, 880, Object.assign({ h: 350, expr: "angry" }, POSE.kame))
@@ -382,7 +382,7 @@ SS(
           ? Math.sin(clamp(lt / 2) * Math.PI) * 120
           : Math.sin(lt * 7) * 20;
       const mid = 960 + push;
-      w = j % 3 === 2 ? speedBg(t, "#fff6c8", "#ffe25a") : canyon(t, "dusk");
+      w = j % 3 === 2 ? speedBg(t, "#fff6c8", "#ffe25a") : city(t, "dusk", 0.6);
       w +=
         aura(600, 880, 380, t, "#ffe25a", 1) +
         zap(t, 600, 880, Object.assign({ h: 350, expr: "strain" }, POSE.beam))
@@ -431,7 +431,7 @@ SS(
         110 + clamp(lt / 1.4) * 60,
       );
       if (k > 0)
-        w += `<g transform="translate(${F1(lerp(560, -400, k))} ${F1(860 - Math.sin(k * Math.PI) * 380)}) rotate(${F1(-k * 720)})">${placed(0, 0, ZAP({ h: 330, expr: "shock", noShadow: true })).svg}</g>`;
+        w += `<g transform="translate(${F1(lerp(560, -400, k))} ${F1(860 - Math.sin(k * Math.PI) * 380)}) rotate(${F1(-k * 720)})">${placed(0, 0, ZAP({ ...zapBuild(10), h: 350, expr: "shock", noShadow: true })).svg}</g>`;
       else
         w += zap(
           t,
@@ -448,7 +448,7 @@ SS(
 );
 // ================= s25 losing =================
 SS([189, 190, 191, 192, 193, 194, 195, 196, 197, 198], (t, lt, i) => {
-  let w = canyon(t, "dusk") + crater(820, 885, 520),
+  let w = city(t, "dusk", 0.6) + crater(820, 885, 520),
     ov = "",
     views;
   for (let q = 0; q < 5; q++) {
@@ -457,7 +457,7 @@ SS([189, 190, 191, 192, 193, 194, 195, 196, 197, 198], (t, lt, i) => {
   }
   const lying = i <= 191;
   if (lying)
-    w += `<g transform="translate(820 860) rotate(-85)">${placed(0, 0, ZAP({ h: 330, expr: i === 189 ? "sad" : "sad", blink: i === 189 && lt < 1 ? 1 : 0, noShadow: true })).svg}</g>`;
+    w += `<g transform="translate(820 860) rotate(-85)">${placed(0, 0, ZAP({ ...zapBuild(10), h: 350, expr: i === 189 ? "sad" : "sad", blink: i === 189 && lt < 1 ? 1 : 0, noShadow: true })).svg}</g>`;
   else
     w += zap(t, 820, 880, {
       h: 340,

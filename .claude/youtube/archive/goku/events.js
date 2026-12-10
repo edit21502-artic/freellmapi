@@ -1,7 +1,7 @@
 const vm=require('vm'),fs=require('fs');
 const TLd=JSON.parse(fs.readFileSync('timeline.json'));
 const ctx=vm.createContext({TL:TLd,TLINES:TLd.lines,Math,JSON,Object,Array,String,Number,console,window:{}});
-for(const f of ['kit.js','bg.js','bg2.js','bg3.js','bg4.js','bg5.js','bg6.js','helpers.js','shots.js','shots2.js','shots3.js'])vm.runInContext(fs.readFileSync(f,'utf8').replace(/^const /gm,'var ').replace(/^let /gm,'var ').replace(/^function (\w+)/gm,'var $1 = function $1'),ctx);
+for(const f of ['kit.js','bg.js','bg2.js','bg3.js','bg4.js','bg5.js','bg6.js','bg7.js','helpers.js','shots.js','shots2.js','shots3.js'])vm.runInContext(fs.readFileSync(f,'utf8').replace(/^const /gm,'var ').replace(/^let /gm,'var ').replace(/^function (\w+)/gm,'var $1 = function $1'),ctx);
 const ev={fall:new Set(),land:new Set(),pop:new Set(),spark:new Set(),cut:[],shake:new Set(),flash:new Set(),hit:new Set(),beam:new Set()};
 let cur=0;
 const wrap=(name,fn)=>{const o=ctx[name];ctx[name]=function(...a){fn(a);return o.apply(this,a)}};

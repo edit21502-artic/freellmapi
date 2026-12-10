@@ -16,23 +16,23 @@ const S = (i, fn, o = 0.1) => shot(T0(i) - o, fn);
 const SS = (ids, fn) => ids.forEach((i) => S(i, (t, lt) => fn(t, lt, i)));
 const seg = () => window.SEG || 0;
 const V = (cx, cy, z, m = 0, zoom = 0.05) => [cx, cy, z, m, zoom];
-function zap(t, x, y, o = {}) {
-  return placed(
-    x,
-    y,
-    ZAP(
-      Object.assign(
-        {
-          h: 330,
-          blink: idleBlink(t, 1),
-          talk: talkAmt(t, "Z"),
-          expr: "happy",
-        },
-        o,
-      ),
-    ),
-  );
+function zapYear(t) {
+  let k = 0;
+  for (let q = 0; q < TLINES.length; q++) if (TLINES[q].t0 - 0.3 <= t) k = q;
+  const lab = (typeof LAB !== "undefined" && LAB[TLINES[k].sec]) || "DAY 1";
+  const n = parseFloat(lab.split(" ")[1]) || 0;
+  return lab.startsWith("YEAR") ? n : lab.startsWith("MONTH") ? n / 12 : 0;
 }
+function zapBuild(y) {
+  const b = clamp(y / 10);
+  return { buff: b, wide: 0.82 + 0.75 * b, armW: 0.75 + 1.45 * b, legW: 0.85 + 2.0 * b, h: 320 + 30 * b, legC: b > 0.3 ? "#1d2440" : "#0d0b12" };
+}
+function zap(t, x, y, o = {}) {
+  if (!t && typeof window !== "undefined" && window.__T) t = window.__T;
+  const yr = o.year !== undefined ? o.year : zapYear(t);
+  return placed(x, y, ZAP(Object.assign(zapBuild(yr), { blink: idleBlink(t, 1), talk: talkAmt(t, "Z"), expr: "happy" }, o)));
+}
+
 // ---- power level over time ----
 const PW = [
   [63, 6],
@@ -116,7 +116,7 @@ function pushup(x, y, h, ph, o = {}) {
   const r = h * 0.15,
     cx = hx + h * 0.1,
     cy = hy - h * 0.06;
-  s += `<g transform="translate(${F1(cx)} ${F1(cy)})">${o.hair ? o.hair(r) : ""}<circle r="${F1(r)}" fill="url(#headG)"/>`;
+  s += `<g transform="translate(${F1(cx)} ${F1(cy)})">${o.hair ? o.hair(r) : ""}<circle r="${F1(r)}" fill="${o.skin || "url(#headG)"}"/>`;
   if (o.tuft)
     s += `<path d="M${F1(-r * 0.1)} ${F1(-r * 0.9)} l${F1(r * 0.3)} ${F1(-r * 0.45)} l${F1(-r * 0.15)} 0 l${F1(r * 0.3)} ${F1(-r * 0.5)} l${F1(-r * 0.55)} ${F1(r * 0.6)} l${F1(r * 0.2)} 0 l${F1(-r * 0.2)} ${F1(r * 0.4)}Z" fill="#ffd21f"/>`;
   const sh = o.strain;
@@ -221,7 +221,7 @@ S(1, (t, lt) => {
       goku(t, 1250, 860, POSE.cheer).svg;
   else
     w =
-      canyon(t, "sunset") +
+      trainField(t, "sunset") +
       zap(t, 960, 860, {
         sit: true,
         expr: "sad",
@@ -246,14 +246,14 @@ S(1, (t, lt) => {
 S(2, (t, lt) => {
   const j = seg(),
     ts = T0(2);
-  let w = canyon(t, "dusk");
+  let w = city(t, "dusk", 0.6);
   const run = clamp(lt / 1.5);
   w +=
     zap(t, lerp(300, 820, run), 870, {
       run: 1,
       walk: lt * 14,
       expr: "angry",
-      tuftC: "#ffe25a",
+      tuftC: "#ffe25a", year: 10,
     }).svg + aura(lerp(300, 820, run), 870, 330, t, "#ffe25a", 0.7);
   w +=
     aura(lerp(1620, 1100, run), 870, 380, t, "#ffd84a", 0.9) +
@@ -292,7 +292,7 @@ S(2, (t, lt) => {
 // ================= s01 the shortcut =================
 SS([3, 4, 5, 6, 7, 8], (t, lt, i) => {
   const j = seg();
-  let w = canyon(t);
+  let w = city(t);
   const walk = i === 3;
   const zx = walk ? 600 + lt * 40 : 760;
   const quake =
@@ -364,7 +364,7 @@ SS([3, 4, 5, 6, 7, 8], (t, lt, i) => {
 // ================= s02 three seconds =================
 SS([9, 10, 11, 12, 13, 14, 15, 16, 17], (t, lt, i) => {
   const j = seg();
-  let w = canyon(t);
+  let w = city(t);
   const gx = 1000,
     gy = 870;
   let gp = POSE.stand,
@@ -490,7 +490,7 @@ SS([18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30], (t, lt, i) => {
     w += `<text x="960" y="360" text-anchor="middle" ${FONT} font-size="120" fill="#ffd21f">POWER 5</text><text x="960" y="470" text-anchor="middle" ${FONT} font-size="64" fill="#fff">= 5 CHICKENS</text>`;
     return { w, views: [V(960, 540, 1, 0, 0.03)], hud: HU6(t, i) };
   }
-  let w = canyon(t) + crater(1000, 875, 380);
+  let w = city(t) + crater(1000, 875, 380);
   const gx = 1080,
     zx = 760;
   const scan = i === 23 || i === 24;
@@ -609,7 +609,7 @@ SS([33, 34, 35, 36, 37, 38, 39, 40, 41], (t, lt, i) => {
     pushup(x, y, h, 0.5 + 0.5 * Math.sin(lt * 7), {
       top: "#ff8a1c",
       shoe: "#2a56c8",
-      hair: hairGoku(false),
+      hair: hairGoku(false), skin: SKIN,
       armW: 1.8,
     });
   if (i === 33) {
@@ -825,7 +825,7 @@ SS([42, 43, 44, 45, 46, 47, 48], (t, lt, i) => {
 });
 // ================= s07 day three =================
 SS([49, 50, 51, 52, 53, 54, 55, 56, 57, 58], (t, lt, i) => {
-  let w = canyon(t, "sunset");
+  let w = trainField(t, "sunset");
   w += `<path d="M640 880 Q700 760 860 770 Q980 780 1000 880Z" fill="#b8805a"/>`;
   const sitZ = (o) =>
     zap(t, 820, 800, Object.assign({ sit: true, dir: 1 }, o)).svg;
@@ -1327,7 +1327,7 @@ SS([93, 94, 95, 96, 97, 98, 99, 100, 101], (t, lt, i) => {
     w += pushup(1100, 900, 340, 0.5 + 0.5 * Math.sin(lt * 8), {
       top: "#2a4fc0",
       shoe: "#f6f3ea",
-      hair: hairVeg,
+      hair: hairVeg, skin: SKIN,
       armW: 1.5,
     });
     w += zap(t, 600, 880, { sq: 0.85, expr: "shock" }).svg;
@@ -1357,7 +1357,7 @@ SS([93, 94, 95, 96, 97, 98, 99, 100, 101], (t, lt, i) => {
           pushup(1100, 900, 340, 0.5 + 0.5 * Math.sin(lt * 8), {
             top: "#2a4fc0",
             shoe: "#f6f3ea",
-            hair: hairVeg,
+            hair: hairVeg, skin: SKIN,
             armW: 1.5,
           }),
           "",

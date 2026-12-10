@@ -55,7 +55,7 @@ const hairVeg = (r) =>
 const dots6 = (r) => {
   let s = "";
   for (let i = 0; i < 6; i++)
-    s += `<circle cx="${F1(((i % 3) - 1) * r * 0.24)}" cy="${F1(-r * 0.8 + Math.floor(i / 3) * r * 0.2)}" r="${F1(r * 0.07)}" fill="#f0c49a"/>`;
+    s += `<circle cx="${F1(((i % 3) - 1) * r * 0.24)}" cy="${F1(-r * 0.8 + Math.floor(i / 3) * r * 0.2)}" r="${F1(r * 0.07)}" fill="#b5703f"/>`;
   return s;
 };
 const turban = (r) =>
@@ -82,90 +82,19 @@ const armor = (h, c) =>
   `<path d="M${F1(-0.085 * h)} ${F1(-0.69 * h + c)} Q0 ${F1(-0.71 * h + c)} ${F1(0.085 * h)} ${F1(-0.69 * h + c)} L${F1(0.075 * h)} ${F1(-0.53 * h + c)} Q0 ${F1(-0.5 * h + c)} ${F1(-0.075 * h)} ${F1(-0.53 * h + c)}Z" fill="#f6f3ea" stroke="#d9c06a" stroke-width="${F1(0.006 * h)}"/>`;
 const cape = (h, c) => `<path d="M${F1(-0.085 * h)} ${F1(-0.68 * h + c)} L${F1(-0.19 * h)} ${F1(-0.03 * h)} L${F1(-0.12 * h)} ${F1(-0.03 * h)} L${F1(-0.075 * h)} ${F1(-0.55 * h + c)}Z M${F1(0.085 * h)} ${F1(-0.68 * h + c)} L${F1(0.19 * h)} ${F1(-0.03 * h)} L${F1(0.12 * h)} ${F1(-0.03 * h)} L${F1(0.075 * h)} ${F1(-0.55 * h + c)}Z" fill="#f4f1ea"/><path d="M${F1(-0.12 * h)} ${F1(-0.69 * h + c)} h${F1(0.24 * h)}" stroke="#e8e4d8" stroke-width="${F1(0.04 * h)}" stroke-linecap="round"/>`;
 // ---- presets (all heads stay black) ----
-const GOKU = (p) =>
-  Object.assign(
-    {
-      h: 360,
-      top: "#ff8a1c",
-      dark: "#c0520a",
-      wide: 1.55, armW: 1.9,
-      belt: "#2a56c8",
-      shoe: "#2a56c8",
-      hairB: hairGoku(p && p.ss),
-      hairF: bangsGoku(p && p.ss),
-      logo: giLogo,
-      browC: "#fff",
-    },
-    p,
-  );
-const KRILLIN = (p) =>
-  Object.assign(
-    {
-      h: 260,
-      top: "#ff8a1c",
-      dark: "#c0520a",
-      belt: "#2a56c8",
-      shoe: "#2a56c8",
-      hairF: dots6,
-      logo: giLogo,
-    },
-    p,
-  );
-const VEGETA = (p) =>
-  Object.assign(
-    {
-      h: 330,
-      top: "#2a4fc0",
-      dark: "#162a70",
-      wide: 1.3, armW: 1.5,
-      shoe: "#f6f3ea",
-      hairB: hairVeg,
-      logo: armor,
-      browC: "#fff",
-      expr: "angry",
-    },
-    p,
-  );
-const PICCOLO = (p) =>
-  Object.assign(
-    {
-      h: 420,
-      top: "#6a3ab0",
-      dark: "#3a1a70",
-      shoe: "#7a4a2a",
-      hairB: turban,
-      belt: "#3ab0c8",
-      logo: cape,
-      expr: "neutral",
-    },
-    p,
-  );
-const GOHAN = (p) =>
-  Object.assign(
-    {
-      h: 340,
-      top: "#7a4ac8",
-      dark: "#45238a",
-      belt: "#e04a3a",
-      shoe: "#5a3a20",
-      hairB: gohanHair,
-      glasses: true,
-    },
-    p,
-  );
-const TRUNKS = (p) =>
-  Object.assign(
-    {
-      h: 340,
-      top: "#3a4a6a",
-      dark: "#1e2840",
-      jacket: true,
-      shoe: "#e0c040",
-      hairB: bowlHair("#b9a0e8"),
-      logo: swordBack,
-    },
-    p,
-  );
+const SKIN = "#ffd3ab", SKIND = "#e9a57c";
+const hairCap = (col, rim, bottom = -0.45) => (r) => `<path d="M${F1(-r * 0.98)} ${F1(-r * 0.15)} Q${F1(-r * 1.08)} ${F1(-r * 1.12)} 0 ${F1(-r * 1.12)} Q${F1(r * 1.08)} ${F1(-r * 1.12)} ${F1(r * 0.98)} ${F1(-r * 0.15)} L${F1(r * 0.8)} ${F1(-r * 0.5)} L${F1(r * 0.62)} ${F1(r * bottom)} L${F1(r * 0.42)} ${F1(-r * 0.62)} L${F1(r * 0.18)} ${F1(r * (bottom + 0.05))} L0 ${F1(-r * 0.66)} L${F1(-r * 0.22)} ${F1(r * (bottom + 0.08))} L${F1(-r * 0.42)} ${F1(-r * 0.64)} L${F1(-r * 0.62)} ${F1(r * bottom)} L${F1(-r * 0.8)} ${F1(-r * 0.5)}Z" fill="${col}" stroke="${rim}" stroke-width="${F1(r * 0.035)}" stroke-linejoin="round"/>`;
+const gokuFront = (ss) => hairCap(ss ? "#ffd84a" : "#16121c", ss ? "#fff3a0" : "#3a3450", -0.3);
+const vegFront = (r) => `<path d="M${F1(-r * 0.97)} ${F1(-r * 0.2)} Q${F1(-r * 1.05)} ${F1(-r * 1.1)} 0 ${F1(-r * 1.12)} Q${F1(r * 1.05)} ${F1(-r * 1.1)} ${F1(r * 0.97)} ${F1(-r * 0.2)} L${F1(r * 0.75)} ${F1(-r * 0.5)} L${F1(r * 0.35)} ${F1(-r * 0.62)} L0 ${F1(-r * 0.38)} L${F1(-r * 0.35)} ${F1(-r * 0.62)} L${F1(-r * 0.75)} ${F1(-r * 0.5)}Z" fill="#16121c" stroke="#3a3450" stroke-width="${F1(r * 0.035)}"/>`;
+const specs = (r, h) => `<g fill="none" stroke="#2a2a3a" stroke-width="${F1(h * 0.006)}"><rect x="${F1(-0.088 * h)}" y="${F1(-0.03 * h)}" width="${F1(0.065 * h)}" height="${F1(0.05 * h)}" rx="${F1(0.012 * h)}"/><rect x="${F1(0.023 * h)}" y="${F1(-0.03 * h)}" width="${F1(0.065 * h)}" height="${F1(0.05 * h)}" rx="${F1(0.012 * h)}"/><path d="M${F1(-0.023 * h)} ${F1(-0.01 * h)} h${F1(0.046 * h)}"/></g>`;
+const both = (...fs) => (r, h) => fs.map((q) => q(r, h)).join("");
+const ZF = { headS: 0.8, skin: SKIN, skinD: SKIND, buff: 1, handC: SKIN, armC: SKIN, shoulderC: undefined };
+const GOKU = (p) => Object.assign({}, ZF, { h: 380, top: "#ff8a1c", dark: "#c0520a", wide: 1.75, armW: 2.4, legC: "#ff8a1c", legW: 3.4, belt: "#2a56c8", shoe: "#2a56c8", neckC: "#2a56c8", shoulderC: "#ff8a1c", hairB: hairGoku(p && p.ss), hairF: gokuFront(p && p.ss), logo: giLogo, iris: p && p.ss ? "#2aa86a" : "#2a2018", browC2: p && p.ss ? "#e0b030" : undefined }, p);
+const KRILLIN = (p) => Object.assign({}, ZF, { h: 290, top: "#ff8a1c", dark: "#c0520a", wide: 1.45, armW: 2.0, buff: 0.8, legC: "#ff8a1c", legW: 2.8, belt: "#2a56c8", shoe: "#2a56c8", neckC: "#2a56c8", shoulderC: "#ff8a1c", hairF: dots6, logo: giLogo }, p);
+const VEGETA = (p) => Object.assign({}, ZF, { h: 350, top: "#2a4fc0", dark: "#162a70", wide: 1.6, armW: 2.1, armC: "#2a4fc0", handC: "#f6f3ea", legC: "#2a4fc0", legW: 3.0, shoe: "#f6f3ea", hairB: hairVeg, hairF: vegFront, logo: armor, expr: "angry", shoulderC: "#f6f3ea" }, p);
+const PICCOLO = (p) => Object.assign({}, ZF, { h: 440, top: "#6a3ab0", dark: "#3a1a70", skin: "#74c862", skinD: "#3f8a3a", armC: "#74c862", handC: "#74c862", pointEar: true, wide: 1.55, armW: 2.2, buff: 0.9, legC: "#6a3ab0", legW: 3.0, shoe: "#7a4a2a", belt: "#3ab0c8", hairF: turban, logo: cape, expr: "neutral", iris: "#2a2018", shoulderC: "#f4f1ea" }, p);
+const GOHAN = (p) => Object.assign({}, ZF, { h: 360, top: "#7a4ac8", dark: "#45238a", wide: 1.6, armW: 2.2, buff: 0.9, legC: "#7a4ac8", legW: 3.0, belt: "#e04a3a", shoe: "#5a3a20", hairB: gohanHair, hairF: both(hairCap("#16121c", "#3a3450", -0.4), specs), shoulderC: "#7a4ac8" }, p);
+const TRUNKS = (p) => Object.assign({}, ZF, { h: 360, top: "#3a4a6a", dark: "#1e2840", jacket: true, wide: 1.45, armW: 2.0, buff: 0.75, armC: "#3a4a6a", legC: "#2a2a36", legW: 2.6, shoe: "#e0c040", hairF: bowlHair("#b9a0e8"), logo: swordBack, iris: "#3a6ad0", shoulderC: "#3a4a6a" }, p);
 function goku(t, x, y, o = {}) {
   return placed(
     x,
@@ -239,7 +168,7 @@ const POSE = {
   punch: { aR: 1.57, eR: 0, aL: 2.4, eL: 1.5 },
   kame: { aL: 1.2, eL: 0.4, aR: 1.0, eR: 0.5 },
   beam: { aL: 1.5, eL: 0.05, aR: 1.62, eR: -0.05 },
-  arms: { aL: 2.6, eL: 2.2, aR: -2.6, eR: -2.2 },
+  arms: { aL: -0.55, eL: 1.5, aR: 0.55, eR: -1.5 },
   cheer: { aL: -2.7, eL: -0.3, aR: 2.7, eR: 0.3 },
   wave: { aR: 2.6, eR: 0.6 },
   point: { aR: 1.6, eR: 0 },
@@ -387,6 +316,7 @@ function trainField(t, mode = "day") {
   s += `<path d="M1700 760 L1800 560 L1850 620 L1950 480 L2100 760Z" fill="#9aa0b8"/>`;
   for (let i = 0; i < 14; i++)
     s += `<path d="M${F1(rnd(i + 3) * 2600 - 400)} ${F1(880 + rnd(i + 7) * 300)} l8 -26 l8 26" fill="#5fa850"/>`;
+  s += fieldDecor(t, mode);
   if (mode === "dawn")
     s += `<rect x="-800" y="-400" width="3520" height="1840" fill="#ff8ab0" opacity=".08"/>`;
   if (mode === "sunset")
@@ -394,12 +324,14 @@ function trainField(t, mode = "day") {
   return s;
 }
 function gravityRoom(t, g = 10, warn = 0) {
+  if (typeof window !== "undefined") window.__TXT = 1;
   let s = `<rect x="-800" y="-400" width="3520" height="1840" fill="#d8dce8"/>`;
   s += `<path d="M-800 -400 H2720 V200 Q960 -40 -800 200Z" fill="#c4c9da"/>`;
   for (let i = 0; i < 8; i++)
     s += `<rect x="${-300 + i * 340}" y="120" width="12" height="640" fill="#b8bdd0"/>`;
   s += `<rect x="-800" y="760" width="3520" height="680" fill="#9aa0b8"/><ellipse cx="960" cy="900" rx="900" ry="120" fill="#8a90a8"/>`;
   s += `<circle cx="960" cy="-40" r="120" fill="#fff" opacity=".9"/><circle cx="960" cy="-40" r="200" fill="#fff" opacity=".2"/>`;
+  s += gravDecor(t);
   s += gravDial(1620, 380, g, 0.9, warn);
   if (warn)
     s += `<rect x="-800" y="-400" width="3520" height="1840" fill="#ff2a3a" opacity="${F2(0.12 + 0.1 * Math.sin(t * 12))}"/>`;
@@ -424,6 +356,7 @@ function dino(x, y, s = 1, t = 0, dir = 1) {
   return `<g transform="translate(${F1(x)} ${F1(y)}) scale(${dir * s} ${s})"><path d="M-160 -120 Q-260 -100 -320 -40 Q-230 -90 -150 -80Z" fill="#4a9a5a"/><ellipse cx="0" cy="-140" rx="170" ry="90" fill="#5ab86a"/><path d="M110 -190 Q170 -330 260 -320 Q330 -300 320 -250 Q250 -230 170 -170Z" fill="#5ab86a"/><circle cx="270" cy="-290" r="12" fill="#111"/><path d="M230 -255 h80" stroke="#2a6a3a" stroke-width="6"/><path d="M-50 -60 v${60 + st}" stroke="#4a9a5a" stroke-width="44" stroke-linecap="round"/><path d="M60 -60 v${60 - st}" stroke="#4a9a5a" stroke-width="44" stroke-linecap="round"/>${[-80, -20, 40].map((q) => `<path d="M${q} -225 l20 -40 l20 40" fill="#e0703a"/>`).join("")}</g>`;
 }
 function arena(t, crowdOn = 1) {
+  if (typeof window !== "undefined") window.__TXT = 1;
   let s = skyGrad("#6fc0ff", "#e2f4ff");
   s += `<path d="M-800 520 Q960 300 2720 520 V760 H-800Z" fill="#c86a4a"/>`;
   if (crowdOn)
