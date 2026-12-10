@@ -1,7 +1,7 @@
 {
-  "model": "sonnet",
+  "model": "sonnet[1m]",
   "advisorModel": "opus",
-  "autoCompactWindow": 200000,
+  "autoCompactWindow": 1000000,
   "hooks": {
     "PostToolUse": [
       {
