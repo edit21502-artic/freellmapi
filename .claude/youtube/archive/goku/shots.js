@@ -179,69 +179,38 @@ const zapC =
 
 // ================= s00 hook =================
 S(0, (t, lt) => {
-  // power 5 badge, Zap tiny; then Goku splits a mountain
-  const j = seg();
-  let w, views;
-  if (j === 0) {
-    w = trainField(t, "day") + zap(t, 960, 860, { expr: "worried" }).svg;
-    views = [V(960, 620, 1.5)];
+  let w, views, ov = "", shake = 0, flash = 0;
+  if (lt < 1.9) {
+    // tiny thin Zap in the city, giant POWER 5
+    w = city(t) + zap(t, 960, 880, { expr: "worried", year: 0 }).svg;
+    views = [V(960, 640, 1.9 - lt * 0.25, 0, 0)];
+    ov += popText(960, 300, "POWER: 5", (lt - 0.15) / 2.2, 150, "#ffd21f", -3);
   } else {
-    w =
-      canyon(t) +
-      mesa(1050, 760, 600, 360, "#d98a5a", "#a85a3a") +
-      goku(t, 700, 860, POSE.punch).svg +
-      impact(1080, 560, t, T0(0) + 2.2, 1.6) +
-      rocksFly(1150, 700, t, T0(0) + 2.2, 14);
-    views = [V(960, 540, 1)];
+    // Goku splits a mountain with one punch
+    const k = lt - 1.9;
+    w = canyon(t) + mesa(1050, 760, 600, 360, "#d98a5a", "#a85a3a");
+    if (k > 0.5) w += `<path d="M1340 400 L1300 560 L1360 620 L1310 760" stroke="#5a3020" stroke-width="16" fill="none"/>`;
+    w += aura(720, 880, 380, t, "#ffd84a", 0.9) + goku(t, lerp(560, 760, clamp(k / 0.4)), 880, Object.assign({ expr: "angry", ss: true }, k > 0.35 ? POSE.punch : POSE.guard)).svg;
+    w += impact(1050, 560, t, T0(0) + 1.9 + 0.45, 1.8) + rocksFly(1150, 700, t, T0(0) + 2.35, 16);
+    views = [k < 0.9 ? V(760, 600, 1.7, 0, 0) : V(960, 540, 1, 0, 0.06)];
+    ov += popText(1350, 260, "GOKU", (k - 0.2) / 2, 120, "#ff9a3a", 4) + popText(1350, 400, "10 YEARS", (t - WT(0, /ten/i)) / 1.8, 100, "#fff", -3);
+    shake = k > 0.45 && k < 1.2 ? 9 : 0;
+    flash = flashK(t, T0(0) + 2.35) * 0.6;
   }
-  const ov = popText(
-    960,
-    230,
-    "POWER: 5",
-    (t - WT(0, /five/)) / 2.2,
-    130,
-    "#ffd21f",
-    -3,
-  );
-  return {
-    w,
-    views: [views[0], views[0]],
-    hud: HP("DAY 1", 5),
-    ov,
-    shake: j ? 6 : 0,
-  };
+  return { w, views: [views[0]], hud: HP(lt < 1.9 ? "DAY 1" : "YEAR 10", lt < 1.9 ? 5 : 50000000), ov, shake, flash };
 });
 S(1, (t, lt) => {
-  const j = seg();
-  let w;
-  if (j % 2 === 0)
-    w =
-      gravityRoom(t, 10) +
-      zap(t, 900, 870, { sq: 0.45, expr: "strain" }).svg +
-      goku(t, 1250, 860, POSE.cheer).svg;
-  else
-    w =
-      trainField(t, "sunset") +
-      zap(t, 960, 860, {
-        sit: true,
-        expr: "sad",
-        holdR: `<rect x="-40" y="-60" width="80" height="70" rx="14" fill="#e0703a"/>`,
-      }).svg;
-  const ov = popText(
-    960,
-    260,
-    "DAY 3: I QUIT?",
-    (t - WT(1, /quit/)) / 2,
-    110,
-    "#ff6a6a",
-    3,
-  );
-  return {
-    w,
-    views: [V(960, 600, 1.2), V(960, 620, 1.5)],
-    hud: HP(j % 2 ? "DAY 3" : "YEAR 1", 5),
-    ov,
-  };
+  let w, views, ov = "";
+  if (lt < 1.1) {
+    w = gravityRoom(t, 10) + zap(t, 900, 880, { sq: 0.4, expr: "strain", year: 0 }).svg + goku(t, 1130, 880, POSE.cheer).svg;
+    views = [V(1000, 720, 1.9, 0, 0.1)];
+    ov += popText(900, 380, "10x GRAVITY", lt / 1.2, 90, "#ff6a6a", -4);
+  } else {
+    w = trainField(t, "sunset") + zap(t, 900, 820, { sit: true, expr: "sad", tear: true, year: 0, aR: 1.3, eR: 0.5 }).svg + `<g transform="translate(1080 890)"><rect x="-55" y="-70" width="110" height="90" rx="20" fill="#e0703a"/><rect x="-35" y="-90" width="70" height="30" rx="12" fill="none" stroke="#b04a2a" stroke-width="10"/></g>`;
+    views = [V(960, 660, 1.9, 0, 0.08)];
+    ov += popText(1250, 330, "DAY 3: QUIT?", (lt - 1.1) / 1.6, 120, "#ff6a6a", 3);
+  }
+  return { w, views, hud: HP(lt < 1.1 ? "YEAR 1" : "DAY 3", 5), ov };
 });
 S(2, (t, lt) => {
   const j = seg(),
