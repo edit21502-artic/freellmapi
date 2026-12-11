@@ -1,0 +1,508 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #000;
+      }
+      #c {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1920px;
+        height: 1080px;
+      }
+      #vig {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse at 50% 50%,
+          rgba(0, 0, 0, 0) 55%,
+          rgba(0, 0, 0, 0.55) 100%
+        );
+        pointer-events: none;
+      }
+      #sub {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 92px;
+        text-align: center;
+        font:
+          500 46px Inter,
+          Arial,
+          sans-serif;
+        color: #fff;
+        text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
+        white-space: pre-line;
+        line-height: 1.2;
+      }
+      .bar {
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 60px;
+        background: #000;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="c" width="1920" height="1080"></canvas>
+    <div id="vig"></div>
+    <div id="sub"></div>
+    <div class="bar" style="top: 0"></div>
+    <div class="bar" style="bottom: 0"></div>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./node_modules/three/build/three.module.js",
+          "three/addons/": "./node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module">
+      import * as THREE from "three";
+      import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
+      import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
+      import { BokehPass } from "three/addons/postprocessing/BokehPass.js";
+      import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
+      import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+      import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
+
+      const W = 1920,
+        H = 1080;
+      const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+      const lerp = (a, b, k) => a + (b - a) * k;
+      const eio = (x) => {
+        x = clamp(x);
+        return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+      };
+
+      const renderer = new THREE.WebGLRenderer({
+        canvas: document.getElementById("c"),
+        antialias: true,
+        preserveDrawingBuffer: true,
+      });
+      renderer.setSize(W, H, false);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.25;
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      const scene = new THREE.Scene();
+      scene.background = new THREE.Color("#2a1208");
+      const cam = new THREE.PerspectiveCamera(30, W / H, 0.05, 60);
+      const comp = new EffectComposer(renderer);
+      comp.addPass(new RenderPass(scene, cam));
+      const bokeh = new BokehPass(scene, cam, {
+        focus: 2.7,
+        aperture: 0.006,
+        maxblur: 0.012,
+      });
+      comp.addPass(bokeh);
+      comp.addPass(
+        new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), 0.32, 0.6, 0.88),
+      );
+      comp.addPass(new OutputPass());
+
+      const mat = (c, r = 0.85, o = {}) =>
+        new THREE.MeshStandardMaterial(
+          Object.assign({ color: c, roughness: r, metalness: 0 }, o),
+        );
+      const mesh = (g, m) => {
+        const o = new THREE.Mesh(g, typeof m === "string" ? mat(m) : m);
+        o.castShadow = true;
+        o.receiveShadow = true;
+        return o;
+      };
+      const rbox = (w, h, d, m, r = 0.06) =>
+        mesh(
+          new RoundedBoxGeometry(
+            w,
+            h,
+            d,
+            5,
+            Math.min(r, w / 2 - 0.001, h / 2 - 0.001, d / 2 - 0.001),
+          ),
+          m,
+        );
+      const put = (o, x, y, z, ry = 0, rz = 0, rx = 0) => {
+        o.position.set(x, y, z);
+        o.rotation.set(rx, ry, rz);
+        scene.add(o);
+        return o;
+      };
+
+      // ---------------- SVG -> texture ----------------
+      function svgTex(svg, w, h) {
+        return new Promise((res) => {
+          const img = new Image();
+          img.onload = () => {
+            const c = document.createElement("canvas");
+            c.width = w;
+            c.height = h;
+            c.getContext("2d").drawImage(img, 0, 0, w, h);
+            const t = new THREE.CanvasTexture(c);
+            t.colorSpace = THREE.SRGBColorSpace;
+            t.anisotropy = 8;
+            res(t);
+          };
+          img.src =
+            "data:image/svg+xml;charset=utf-8," +
+            encodeURIComponent(
+              `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${svg}</svg>`,
+            );
+        });
+      }
+      const OL = "#22160f";
+      // a lit flat card (2D cutout inside the 3D world)
+      function card(tex, w, h, ox = 0, oy = 0) {
+        const m = new THREE.MeshStandardMaterial({
+          map: tex,
+          transparent: true,
+          alphaTest: 0.4,
+          roughness: 0.95,
+          metalness: 0, emissiveMap: tex, emissive: new THREE.Color("#ffbf8a"), emissiveIntensity: 0.55,
+          side: THREE.DoubleSide,
+        });
+        const g = new THREE.PlaneGeometry(w, h);
+        g.translate(ox, oy, 0);
+        const o = new THREE.Mesh(g, m);
+        o.castShadow = true;
+        o.receiveShadow = false;
+        o.customDepthMaterial = new THREE.MeshDepthMaterial({
+          depthPacking: THREE.RGBADepthPacking,
+          map: tex,
+          alphaTest: 0.4,
+        });
+        return o;
+      }
+
+      // ---------------- character art (Zap) ----------------
+      const ART = {
+        head: `<defs><radialGradient id="hg" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#f6f0ea"/><stop offset="1" stop-color="#dcd0c6"/></radialGradient></defs><circle cx="256" cy="256" r="232" fill="url(#hg)" stroke="${OL}" stroke-width="16"/>
+         <circle cx="256" cy="256" r="216" fill="none" stroke="#000" stroke-opacity=".05" stroke-width="22"/>`,
+        tuft: `<path d="M120 250 L178 150 L150 150 L214 40 L96 182 L132 182 L92 250Z" fill="#ffd23a" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/>`,
+        faceSmug: `
+    <path d="M150 160 Q190 140 232 152" stroke="${OL}" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <path d="M300 150 Q345 136 384 156" stroke="#e8b400" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M150 222 Q190 208 232 222" stroke="${OL}" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <path d="M160 224 Q192 262 224 224Z" fill="${OL}"/>
+    <path d="M300 222 Q340 208 380 222" stroke="${OL}" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <path d="M310 224 Q342 262 372 224Z" fill="${OL}"/>
+    <ellipse cx="150" cy="292" rx="34" ry="18" fill="#ff8f86" opacity=".45"/><ellipse cx="392" cy="292" rx="34" ry="18" fill="#ff8f86" opacity=".45"/>`,
+        mouthOpen: `<path d="M206 318 Q268 312 330 300 Q318 384 260 384 Q214 384 206 318Z" fill="#3a0f12" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/>
+              <path d="M214 322 Q268 316 324 306 L320 324 Q266 334 216 338Z" fill="#fff"/>
+              <path d="M232 366 Q262 346 300 362 Q284 382 258 380 Q240 378 232 366Z" fill="#e0505a"/>`,
+        mouthSmile: `<path d="M214 330 Q268 360 322 318" stroke="${OL}" stroke-width="13" fill="none" stroke-linecap="round"/>`,
+        neck: `<rect x="40" y="0" width="48" height="128" rx="8" fill="#fbf8f4" stroke="${OL}" stroke-width="10"/>`,
+        torso: `<path d="M70 70 Q60 40 110 34 L402 34 Q452 40 442 70 L470 480 Q256 500 42 480Z" fill="#33b3aa" stroke="${OL}" stroke-width="14" stroke-linejoin="round"/>
+          <path d="M150 36 Q256 150 362 36" fill="#279a92" stroke="${OL}" stroke-width="12"/>
+          <path d="M180 40 Q256 110 332 40" fill="none" stroke="#1d7c76" stroke-width="10"/>
+          <path d="M226 110 V230 M286 110 V250" stroke="#fff6ea" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="226" cy="236" r="10" fill="#fff6ea" stroke="${OL}" stroke-width="4"/><circle cx="286" cy="256" r="10" fill="#fff6ea" stroke="${OL}" stroke-width="4"/>
+          <text x="256" y="400" text-anchor="middle" font-family="Arial" font-weight="900" font-size="110" fill="#ffd23a" stroke="${OL}" stroke-width="8" paint-order="stroke">?</text>
+          <path d="M84 90 L66 460" stroke="#7fe0d8" stroke-width="14" opacity=".45" stroke-linecap="round"/>`,
+        arm: `<rect x="14" y="10" width="100" height="300" rx="50" fill="#33b3aa" stroke="${OL}" stroke-width="12"/><rect x="34" y="40" width="16" height="230" rx="8" fill="#7fe0d8" opacity=".55"/>`,
+        handPoint: `<path d="M118 252 Q60 250 56 196 Q54 156 90 148 L112 148 L112 46 Q112 20 134 20 Q156 20 156 46 L156 160 Q196 160 200 200 Q204 252 150 256Z" fill="#fbf8f4" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/>
+              <path d="M112 156 Q132 150 156 160 M86 196 Q118 186 150 196 M84 222 Q118 214 150 224" stroke="${OL}" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <path d="M60 200 Q32 178 40 150 Q50 132 70 150" fill="#fbf8f4" stroke="${OL}" stroke-width="9"/>`,
+        handOpen: `<path d="M70 250 Q40 200 50 150 L50 70 Q50 50 66 50 Q82 50 82 70 L84 130 L88 40 Q88 20 106 20 Q124 20 124 40 L122 126 L130 36 Q130 18 148 18 Q166 18 166 38 L160 130 L172 66 Q174 48 190 50 Q206 54 204 72 L192 180 Q186 246 128 256Z" fill="#fbf8f4" stroke="${OL}" stroke-width="10" stroke-linejoin="round"/>
+             <path d="M84 130 V150 M122 126 V148 M160 130 V150" stroke="${OL}" stroke-width="5"/>
+             <path d="M54 160 Q24 140 26 110 Q30 92 48 104" fill="#fbf8f4" stroke="${OL}" stroke-width="9"/>`,
+      };
+
+      // ---------------- build set: cozy bedroom ----------------
+      async function build() {
+        const wall = put(
+          mesh(new THREE.PlaneGeometry(9, 5), mat("#c96d36", 0.95)),
+          0,
+          2.0,
+          -1.35,
+        );
+        const wallR = put(
+          mesh(new THREE.PlaneGeometry(4, 5), mat("#b55f2e", 0.95)),
+          2.7,
+          2.0,
+          -0.2,
+          -Math.PI / 2.2,
+        );
+        // headboard + bed
+        put(
+          rbox(3.0, 1.35, 0.16, mat("#8a4524", 0.7), 0.07),
+          -0.1,
+          0.95,
+          -1.18,
+        );
+        put(
+          rbox(3.0, 0.22, 0.12, mat("#a2582e", 0.6), 0.05),
+          -0.1,
+          1.66,
+          -1.16,
+        );
+        put(rbox(3.0, 0.42, 2.6, mat("#ecd8bd", 0.9), 0.12), -0.1, 0.42, 0.1);
+        // pillows (soft rounded boxes)
+        const pil = mat("#f2dcc0", 0.95);
+        put(rbox(1.3, 0.75, 0.34, pil, 0.16), -0.95, 1.05, -0.88, 0.12, 0.06);
+        put(rbox(1.2, 0.7, 0.32, pil, 0.16), 0.55, 1.02, -0.92, -0.12, -0.05);
+        put(
+          rbox(1.25, 0.58, 0.3, mat("#8f9a62", 0.95), 0.15),
+          -0.15,
+          0.86,
+          -0.55,
+          0.02,
+          -0.04,
+        );
+        put(
+          rbox(0.6, 0.5, 0.24, mat("#e07a32", 0.9), 0.12),
+          -1.45,
+          0.8,
+          -0.1,
+          0.5,
+          0.2,
+        );
+        // blanket (front) with folds
+        put(rbox(3.2, 0.22, 1.55, mat("#e6a062", 0.95), 0.1), -0.05, 0.76, 0.62);
+        for (let i = 0; i < 5; i++) {
+          const s = mesh(
+            new THREE.SphereGeometry(0.35, 24, 16),
+            mat("#e09a5c", 0.95),
+          );
+          s.scale.set(1.4, 0.32, 1.0);
+          put(s, -1.2 + i * 0.6, 0.84, 0.5 + (i % 2) * 0.3);
+        }
+        // window + curtains (right)
+        const night = put(
+          mesh(
+            new THREE.PlaneGeometry(1.3, 1.9),
+            mat("#1a2350", 1, { emissive: "#1a2a6a", emissiveIntensity: 0.6 }),
+          ),
+          1.9,
+          1.75,
+          -1.32,
+        );
+        for (let i = 0; i < 30; i++) {
+          const c = ["#ff9fb8", "#9fc0ff", "#ffffff", "#ffd27a"][i % 4];
+          const s = mesh(
+            new THREE.CircleGeometry(0.05 + (i % 4) * 0.02, 20),
+            mat(c, 1, {
+              emissive: c,
+              emissiveIntensity: 1.2,
+              transparent: true,
+              opacity: 0.55,
+            }),
+          );
+          s.castShadow = false;
+          put(
+            s,
+            1.3 + ((i * 0.37) % 1.2),
+            0.85 + ((i * 0.53) % 1.8),
+            -1.31 + i * 0.0005,
+          );
+        }
+        const curtG = new THREE.PlaneGeometry(0.75, 3.2, 40, 1);
+        const pa = curtG.attributes.position;
+        for (let i = 0; i < pa.count; i++)
+          pa.setZ(i, Math.sin(pa.getX(i) * 26) * 0.05);
+        curtG.computeVertexNormals();
+        put(
+          mesh(curtG, mat("#2c4a36", 0.9, { side: THREE.DoubleSide })),
+          1.05,
+          1.85,
+          -1.2,
+        );
+        put(
+          mesh(curtG.clone(), mat("#2c4a36", 0.9, { side: THREE.DoubleSide })),
+          2.75,
+          1.85,
+          -1.2,
+        );
+        // nightstand, lamp, books, mug
+        put(
+          rbox(0.75, 0.62, 0.55, mat("#8a3f22", 0.7), 0.04),
+          1.5,
+          0.31,
+          -0.65,
+        );
+        put(
+          mesh(
+            new THREE.CylinderGeometry(0.12, 0.14, 0.32, 32),
+            mat("#2f6e54", 0.35, {
+              emissive: "#1a4a34",
+              emissiveIntensity: 0.3,
+            }),
+          ),
+          1.5,
+          0.78,
+          -0.75,
+        );
+        const shade = put(
+          mesh(
+            new THREE.CylinderGeometry(0.17, 0.3, 0.3, 40, 1, true),
+            mat("#ff9a3a", 0.9, {
+              emissive: "#ff8a2a",
+              emissiveIntensity: 0.9,
+              side: THREE.DoubleSide,
+            }),
+          ),
+          1.5,
+          1.08,
+          -0.75,
+        );
+        shade.castShadow = false;
+        put(rbox(0.32, 0.06, 0.24, "#a83a32", 0.01), 1.3, 0.65, -0.5, 0.2);
+        put(rbox(0.3, 0.06, 0.22, "#3a5aa0", 0.01), 1.31, 0.71, -0.5, 0.1);
+        put(
+          mesh(
+            new THREE.CylinderGeometry(0.07, 0.065, 0.13, 24),
+            mat("#f0e6d6", 0.5),
+          ),
+          1.7,
+          0.68,
+          -0.45,
+        );
+        // string lights along the top
+        for (let i = 0; i < 26; i++) {
+          const x = -3.2 + i * 0.26,
+            y = 2.2 - 0.12 * Math.sin((i / 25) * Math.PI * 2) ** 2;
+          const b = mesh(
+            new THREE.SphereGeometry(0.035, 12, 8),
+            mat("#fff3c4", 1, { emissive: "#ffd78a", emissiveIntensity: 4 }),
+          );
+          b.castShadow = false;
+          put(b, x, y, -1.25);
+        }
+        // lights
+        scene.add(new THREE.HemisphereLight("#ffad66", "#4a2010", 0.75));
+        const lamp = new THREE.PointLight("#ffa04a", 2.6, 6, 1.6);
+        lamp.position.set(1.5, 1.05, -0.8);
+        lamp.castShadow = true;
+        lamp.shadow.mapSize.set(1024, 1024);
+        scene.add(lamp);
+        const key = new THREE.DirectionalLight("#ffb46e", 2.4);
+        key.position.set(-1.5, 2.6, 3.2);
+        key.castShadow = true;
+        key.shadow.mapSize.set(2048, 2048);
+        key.shadow.camera.left = -3;
+        key.shadow.camera.right = 3;
+        key.shadow.camera.top = 3;
+        key.shadow.camera.bottom = -2;
+        key.shadow.radius = 6;
+        scene.add(key);
+        const rim = new THREE.DirectionalLight("#7a86ff", 0.5);
+        rim.position.set(2.5, 2, -1);
+        scene.add(rim);
+        const string = new THREE.PointLight("#ffd28a", 1.4, 4, 1.5);
+        string.position.set(-0.5, 2.3, -0.9);
+        scene.add(string);
+
+        // ---------------- Zap cutout rig ----------------
+        const T = {};
+        const S = 0.0011; // world units per texture px
+        T.head = await svgTex(ART.head, 512, 512);
+        T.tuft = await svgTex(ART.tuft, 256, 256);
+        T.face = await svgTex(ART.faceSmug, 512, 512);
+        T.mOpen = await svgTex(ART.mouthOpen, 512, 512);
+        T.mSmile = await svgTex(ART.mouthSmile, 512, 512);
+        T.neck = await svgTex(ART.neck, 128, 128);
+        T.torso = await svgTex(ART.torso, 512, 512);
+        T.arm = await svgTex(ART.arm, 128, 320);
+        T.hPoint = await svgTex(ART.handPoint, 256, 280);
+        T.hOpen = await svgTex(ART.handOpen, 256, 280);
+        const zap = new THREE.Group();
+        zap.position.set(-0.3, 0.68, 0.05);
+        scene.add(zap);
+        const torso = card(T.torso, 0.62, 0.62, 0, 0.27);
+        zap.add(torso);
+        const neck = card(T.neck, 0.11, 0.11, 0, 0.04);
+        neck.position.set(0, 0.53, -0.002);
+        zap.add(neck);
+        const headG = new THREE.Group();
+        headG.position.set(0, 0.6, 0.004);
+        zap.add(headG);
+        const head = card(T.head, 0.6, 0.6, 0, 0.27);
+        headG.add(head);
+        const tuft = card(T.tuft, 0.24, 0.24, 0.03, 0.66);
+        tuft.position.z = 0.0015;
+        headG.add(tuft);
+        const face = card(T.face, 0.6, 0.6, 0.03, 0.27);
+        face.position.z = 0.002;
+        headG.add(face);
+        const mouth = card(T.mOpen, 0.6, 0.6, 0.03, 0.27);
+        mouth.position.z = 0.003;
+        headG.add(mouth);
+        // arms: shoulder -> elbow -> wrist groups
+        function makeArm(side, hand) {
+          const sh = new THREE.Group();
+          sh.position.set(side * 0.24, 0.46, side > 0 ? 0.01 : -0.01);
+          zap.add(sh);
+          const up = card(T.arm, 0.11, 0.27, 0, -0.12);
+          sh.add(up);
+          const el = new THREE.Group();
+          el.position.set(0, -0.24, 0.001);
+          sh.add(el);
+          const fo = card(T.arm, 0.1, 0.25, 0, -0.11);
+          el.add(fo);
+          const wr = new THREE.Group();
+          wr.position.set(0, -0.23, 0.002);
+          el.add(wr);
+          const h = card(hand, 0.17, 0.19, 0.005, -0.06);
+          h.rotation.z = Math.PI;
+          wr.add(h);
+          return { sh, el, wr, h };
+        }
+        const R = makeArm(1, T.hPoint),
+          L = makeArm(-1, T.hOpen);
+        window.RIG = { zap, headG, face, mouth, R, L, T };
+      }
+
+      // ---------------- animation ----------------
+      const subs = [
+        [0.6, 1.9, "Hey, get comfy."],
+        [2.0, 4.5, "Tonight, what if nobody\ncould ever touch you?"],
+      ];
+      window.renderAt = (t) => {
+        const { zap, headG, mouth, R, L, T } = window.RIG;
+        // idle: breathing + head bob (cutout puppet feel)
+        zap.position.y = 0.68 + Math.sin(t * 2.2) * 0.004;
+        headG.rotation.z = Math.sin(t * 1.3) * 0.04 + 0.05;
+        headG.position.y = 0.6 + Math.sin(t * 2.2 + 0.4) * 0.006;
+        // right arm: raised, finger pointing up beside the head
+        R.sh.rotation.z = 1.9 + Math.sin(t * 1.7) * 0.03;
+        R.el.rotation.z = 1.95;
+        R.wr.rotation.z = -0.25 + Math.sin(t * 2.4) * 0.06;
+        // left arm resting forward on the blanket
+        L.sh.rotation.z = -0.35;
+        L.el.rotation.z = 0.9;
+        L.wr.rotation.z = 0.2;
+        const talk = 0.5 + 0.5 * Math.sin(t * 15);
+        mouth.material.map = talk > 0.45 ? T.mOpen : T.mSmile;
+        mouth.material.needsUpdate = true;
+        // camera: slow push-in
+        const k = eio(t / 4.4);
+        cam.position.set(
+          lerp(0.8, 0.72, k),
+          lerp(1.5, 1.48, k),
+          lerp(2.9, 2.6, k),
+        );
+        cam.lookAt(lerp(0.42, 0.36, k), lerp(1.36, 1.36, k), -0.3);
+        bokeh.uniforms.focus.value = cam.position.distanceTo(
+          new THREE.Vector3(-0.3, 1.35, 0.05),
+        );
+        comp.render();
+        const s = subs.find((q) => t >= q[0] && t <= q[1]);
+        document.getElementById("sub").textContent = s ? s[2] : "";
+        return true;
+      };
+      build().then(() => {
+        window.ready = true;
+      });
+    </script>
+  </body>
+</html>
